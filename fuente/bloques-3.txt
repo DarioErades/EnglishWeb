@@ -1,0 +1,612 @@
+# B1+ | pasiva | La pasiva
+> Usa la pasiva cuando importa **lo que pasa**, no quién lo hace: **be + participio**. El tiempo lo lleva *be*: *is made, was made, is being made, has been made, will be made, can be made*.
+> El inglés la usa mucho más que el español. Nuestro «se» suele ser una pasiva: «Se habla inglés» = *English **is spoken***.
+> Quien lo hace va con **by**, solo si aporta algo: *It was painted by Goya*.
+> *Be born* es pasiva: *I **was born** in Elche*.
++ This bridge was built in 1920. = Este puente se construyó en 1920.
++ My car is being repaired. = Me están arreglando el coche.
++ The results will be published tomorrow. = Los resultados se publicarán mañana.
+! I born in Madrid. | I was born in Madrid | Siempre *was* o *were born*.
+! The window was broke by a ball. | The window was broken by a ball | Hace falta el participio: *broken*.
+g This cheese ___ in the north of Italy. | is made / makes / is making / made | Hecho general en pasiva.
+g The thieves ___ last night. | were arrested / arrested / are arrested / have arrested | Pasado, y no lo hicieron ellos.
+g We can't use the lift. It ___. | 's being repaired / 's repairing / repairs / 's been repairing | Pasiva continua: está en ello.
+g All the tickets ___ already. | have been sold / have sold / were selling / has been sold | Present perfect pasivo, plural.
+g The museum ___ by thousands of people every year. | is visited / visits / is visiting / visited | *By* marca quién.
+g This form must ___ in black ink. | be completed / complete / been completed / to be completed | Modal + *be* + participio.
+h The first email was ___ (send) in 1971. | sent | Participio de *send*.
+h The new hospital ___ (open) next year by the mayor. | will be opened / is going to be opened / is being opened | Futuro pasivo.
+f Este libro fue escrito en 1950. | This book was written in 1950
+f Me robaron la bici ayer. | My bike was stolen yesterday || Yesterday my bike was stolen || [Someone|Somebody] stole my bike yesterday
+f Aquí se habla inglés. | English is spoken here
+f Están construyendo un hotel nuevo. | A new hotel is being built || They['re| are] building a new hotel
+f La reunión ha sido cancelada. | The meeting has been [cancelled|called off]
+f ¿Dónde se hacen estos coches? | Where are these cars made
+f No me invitaron a la boda. | I [wasn't|was not] invited to the wedding || They didn't invite me to the wedding
+f Te llamarán mañana. | You['ll| will] be [called|phoned] tomorrow || They['ll| will] [call|phone|ring] you tomorrow
+p This novel was written ___ a doctor. | by / from / for | Agente: **by**.
+p The bottle was filled ___ water. | with / of / by | *Filled **with***, pero *full **of***.
+p The hills are covered ___ snow. | in / of / for | *Covered **in*** o *with*.
+p Bread is made ___ flour. | from / by / for | Material transformado: *made **from***.
+p The meeting will be held ___ Room 4. | in / at / on | Salas: **in**.
+v to build = construir = They want to build a new stadium.
+v law = ley = The law was changed last year.
+v to publish = publicar = They will publish the results tomorrow.
+v damage = daños, dañar = The storm caused a lot of damage.
+v factory = fábrica = These shoes are made in a small factory.
+v award = premio = She was given an award for her work.
+v to injure = herir, lesionar = Try not to injure your back.
+v to seem = parecer = It doesn't seem fair to me.
+L News in one minute
+C: Good evening. Here is the news in one minute.
+C: A painting which was stolen from a museum in Leeds eleven years ago has been found in a garage. It was discovered by a couple who had just bought the house. The painting, which is valued at half a million pounds, will be returned to the museum next week.
+C: Train services in the south are still being affected by yesterday's storm. More than forty trees were blown down, and passengers are being asked not to travel unless it is necessary. Nobody has been injured.
+C: And finally, the oldest swimming pool in the city is going to be reopened in June. It was closed in 2009, and was nearly turned into a car park. Local people raised the money to save it, and the first swim will be free.
+? Where was the painting found? | In a garage / In a museum / In a garden
+? What are train passengers told to do? | Travel only if they have to / Take a bus instead / Wait until June
+? Who saved the swimming pool? | People from the area / The city council / A car park company
+R From rubbish to shoes
+~ Every minute, tonnes of plastic are thrown into the sea. Most of it is never seen again, but a small part is now being turned into something useful: shoes. The plastic is collected on beaches by local workers, washed, cut into tiny pieces and melted. After that, it is made into thread.
+~ The idea was first tested about ten years ago, and since then millions of pairs have been produced. Each pair contains the plastic of around eleven bottles. The box is made from recycled paper too.
+~ Not everybody is convinced. Critics say that the problem won't be solved by buying more things, even if they are green. "The best shoe is the one that is already in your wardrobe," one campaigner told us. Even the companies admit that the sea can't be cleaned by fashion alone.
+? What happens after the plastic is melted? | It becomes thread. / It is washed. / It is cut up.
+? What do critics think? | Buying more isn't the answer. / The shoes are poor quality. / The shoes are too expensive.
+? What do the companies accept? | Shoes can't fix the problem by themselves. / Their boxes aren't recycled. / They were wrong to start.
+t They are painting my house this week. | BEING | My house ___ this week. | is being painted
+t Somebody has stolen my phone. | BEEN | My phone ___. | has been stolen
+t People grow a lot of rice in Valencia. | GROWN | A lot of rice ___ Valencia. | is grown in
+S Describe cómo se hace algo que conoces bien (una paella, un partido, un vídeo) paso a paso, usando la pasiva cuando puedas.
+W Escribe una noticia breve sobre algo que ha pasado en tu ciudad, real o inventado. Usa al menos cinco pasivas (120-140 palabras).
+
+# B1+ | indirecto | Contar lo que dijo otro
+> Al contar en pasado, el verbo da **un paso atrás**: *I'm tired* → *He said he **was** tired*; *I'll call* → *She said she **would** call*; *I've finished* → *He said he **had** finished*; *can* → *could*.
+> **Say** sin persona, **tell** con persona: *She said that…*, *She told **me** that…*
+> En las preguntas indirectas el orden es de afirmación, **sin do ni did**: *She asked me where I **lived***. Si es de sí o no, usa **if**: *He asked if I was OK*.
+> Cambian también las palabras de tiempo: *tomorrow* → *the next day*, *here* → *there*.
++ She said she was busy. = Dijo que estaba ocupada.
++ He told me he would help. = Me dijo que ayudaría.
++ They asked me what I wanted. = Me preguntaron qué quería.
+! He asked me what did I want. | He asked me what I wanted | Orden de afirmación, sin *did*.
+! She said me that she was ill. | She told me [that |]she was ill || She said [that |]she was ill | *Tell* + persona.
+g "I'm hungry." She said she ___ hungry. | was / is being / has been / be | Un paso atrás.
+g He ___ me that the bank was closed. | told / said / talked / explained | *Tell* + persona.
+g They asked me where ___. | I worked / did I work / I did work / do I work | Orden de afirmación.
+g "I'll pay." He said he ___ pay. | would / will to / had / is | *Will* → *would*.
+g She wanted to know ___ I had eaten. | if / that / what if / do | Pregunta de sí o no.
+g "I've lost my keys." Tom said that he ___ his keys. | had lost / has losing / lose / was lost | *Have* → *had*.
+h Ana said she ___ (can) swim very well. | could | *Can* → *could*.
+h The policeman asked me what my name ___. | was | Orden de afirmación.
+f Dijo que estaba cansado. | He said [that |]he was tired
+f Me dijo que me llamaría. | [He|She] told me [that |][he|she][ would|'d] [call|phone|ring] me || [He|She] said [that |][he|she][ would|'d] [call|phone|ring] me
+f Me preguntó dónde vivía. | [He|She] asked me where I lived
+f Le dije que no podía ir. | I told [him|her] [that |]I couldn't [go|come]
+f Me preguntaron si tenía experiencia. | They asked me [if|whether] I had [any |]experience
+f Dijo que ya había comido. | [He|She] said [that |][he|she][ had|'d] already eaten
+f ¿Qué te dijo? | What did [he|she] [tell|say to] you
+f No sé dónde está la estación. | I don't know where the station is | Pregunta indirecta: *where the station is*.
+p He explained the problem ___ me. | to / at / — | *Explain something **to** someone*.
+p She complained ___ the noise. | about / of / for | *Complain **about***.
+p I read it ___ the internet. | on / in / at | **On the internet**, on TV, on the radio.
+p He was accused ___ lying. | of / for / about | *Accuse **of***.
+p I'll talk to her ___ the phone tonight. | on / in / at | **On the phone**.
+v rumour = rumor = There's a rumour that the school is closing.
+v to lie = mentir = Don't lie to me.
+v to admit = admitir = You have to admit that it's funny.
+v to deny = negar = He will probably deny everything.
+v to complain = quejarse = Customers often complain about the price.
+v whether = si (en preguntas indirectas) = I don't know whether he's coming.
+v to mention = mencionar = Did she mention the party?
+v truth = verdad = Tell me the truth.
+L He said, she said
+A: Have you spoken to Ben? He told me he was leaving the band.
+B: What? He told me yesterday that he loved the band!
+A: Well, he called me this morning and said he'd had enough. He said nobody listened to his ideas.
+B: That's not fair. I asked him what he thought about the new song, and he said it was great.
+A: He told Lucy it sounded like a washing machine.
+B: Ha! OK. Did he say when he was leaving?
+A: He said he would play the concert on Saturday, and then he'd decide.
+B: Right. I'll talk to him. Did he mention the money?
+A: Yes. He asked whether we were going to pay him for the summer.
+B: Ah. Now I understand. I promised I would do it in September.
+A: It's December, Tom.
+? What did Ben say this morning? | He wanted to leave. / He loved the new song. / He had lost his money.
+? What did Ben tell Lucy about the song? | That it sounded awful / That it was great / That it was his idea
+? What is probably the real problem? | He hasn't been paid. / He doesn't like Lucy. / He can't play on Saturday.
+R The telephone game
+~ There is a children's game in which a message is whispered from one person to the next. The last player says it aloud, and everybody laughs, because "Send reinforcements, we're going to advance" has become "Send three and fourpence, we're going to a dance". That example is a very old joke, but the effect is real.
+~ In the 1930s a psychologist called Frederic Bartlett asked people to read a strange story and retell it later. He found that they didn't just forget parts. They changed them. They said that canoes were boats, and they removed anything that didn't make sense to them.
+~ Something similar happens with rumours. When a friend tells you that someone said something, you hear a version that has already been repaired several times. So before you get angry, it might be worth asking the first person what they actually said.
+? Why does the message change in the game? | Each person passes on what they think they heard. / The players lie on purpose. / The message is too short.
+? What did Bartlett discover? | People adapt stories to make sense to them. / People remember strange stories best. / People forget everything quickly.
+? What does the writer advise? | Check with the original source / Never listen to friends / Repeat messages slowly
+t "Where do you live?" he asked me. | LIVED | He asked me ___. | where I lived
+t "I will help you," Sara told me. | WOULD | Sara said ___ me. | she would help / that she would help
+t "Are you ready?" she asked us. | IF | She asked us ___ ready. | if we were
+S Cuenta una conversación que tuviste esta semana: qué dijo la otra persona, qué te preguntó y qué respondiste.
+W Escribe un correo contando a un amigo una discusión o una reunión: quién dijo qué, qué preguntaron y cómo acabó (130-150 palabras).
+
+# B1+ | pasado | Used to, be used to y would
+> **Used to** + verbo: algo que hacías antes y ya no. *I used to smoke*. Negativa y pregunta: *I didn't **use** to…*, *Did you **use** to…?*
+> **Be used to** + *-ing* o sustantivo: estar acostumbrado. *I'm used to getting up early*. **Get used to** es acostumbrarse.
+> **Would** también cuenta costumbres pasadas, pero solo con **acciones**, no con estados: *We would play for hours*, pero *I used to have a dog*.
+> Para «suelo hacer» en presente no hay *use to*: di *I usually…*
++ I used to live in Granada. = Antes vivía en Granada.
++ I'm not used to driving at night. = No estoy acostumbrado a conducir de noche.
++ You'll get used to it. = Te acostumbrarás.
+! I use to go to the gym on Mondays. | I usually go to the gym on Mondays | En presente: *usually*.
+! I'm used to get up early. | I'm used to getting up early | *Be used to* + *-ing*.
+g I ___ have long hair when I was a teenager. | used to / use to / was used to / would to | Costumbre o estado pasado.
+g She's Spanish, so she ___ to having dinner late. | is used / used / uses / is use | Está acostumbrada.
+g It took me months to get used to ___ on the left. | driving / drive / drove / be driving | *Get used to* + *-ing*.
+g Did you ___ play here as a child? | use to / used to / using to / be used to | Con *did*: *use*.
+g When we were kids, my grandad ___ tell us stories every night. | would / will / is used to / was used | Acción repetida.
+g I ___ a motorbike, but I sold it. | used to have / would have / am used to have / use to have | *Have* es un estado: no *would*.
+h I'm not used to ___ (eat) so much. | eating | *Be used to* + *-ing*.
+h There ___ to be a cinema here. | used | «Antes había».
+f Antes jugaba al fútbol todos los días. | I used to play football every day
+f No estoy acostumbrado a este calor. | I'm not used to this heat || I'm not used to it being this hot
+f ¿Antes fumabas? | Did you use to smoke
+f Suelo desayunar en casa. | I usually have breakfast at home
+f Antes había un parque aquí. | There used to be a park here
+f Te acostumbrarás a trabajar de noche. | You['ll| will] get used to working [at night|nights]
+f Antes no me gustaba el café. | I [didn't use|never used] to like coffee
+f Está acostumbrada a viajar sola. | [She's|She is] used to [travelling|traveling] [alone|on her own|by herself]
+p I'm not used ___ the cold. | to / at / with | *Used **to***.
+p ___ the past, people wrote more letters. | In / On / At | **In the past**.
+p We used to meet ___ Saturday afternoons. | on / in / at | Con día: **on**.
+p My grandparents lived ___ a farm. | on / in / at | **On a farm**.
+p ___ the age of six, I could read. | At / In / On | *At the age of*.
+v childhood = infancia = I had a happy childhood.
+v habit = hábito, costumbre = It's a bad habit.
+v no longer = ya no = She no longer works here.
+v teenager = adolescente = As a teenager, I was very shy.
+v to remember = recordar, acordarse = Do you remember our first teacher?
+v countryside = campo = They live in the countryside.
+v lifestyle = estilo de vida = He has a healthy lifestyle.
+v to quit = dejar, abandonar = She wants to quit her job.
+L Before the internet
+A: Grandpa, what did you use to do without a phone?
+B: Oh, we managed. If I wanted to see my friends, I'd just walk to the square. Somebody was always there.
+A: And if nobody was there?
+B: Then I'd sit and wait. We were used to waiting. You're not used to waiting for anything.
+A: That's true. How did you meet Grandma?
+B: She used to work in the bakery. I would buy bread every morning, even when we had plenty at home.
+A: Ha! Did she notice?
+B: Of course. One day she said, "Either your family eats a lot, or you want to ask me something."
+A: And what did you say?
+B: Nothing. I ran away! But I came back the next day.
+A: Do you miss those times?
+B: Some things. Not the cold. We didn't use to have heating, and I never got used to that.
+? How did he use to find his friends? | He went to the square. / He phoned them. / He waited at the bakery.
+? Why did he buy bread every day? | To see a girl / Because his family was large / Because it was cheap
+? What doesn't he miss? | Cold houses / Waiting for people / The bakery
+R The city that said goodbye to cars
+~ Until 1999, the centre of Pontevedra, in Galicia, used to be full of traffic. Around fourteen thousand cars would cross its main street every day, more than the number of people who lived there. Shop windows were grey with smoke, and parents wouldn't let their children walk to school alone.
+~ Then a new mayor decided to close the centre to most vehicles. At first, many shop owners were furious. They were used to customers who parked at the door, and they thought they would lose everything. It didn't happen. People got used to walking, and they began to stop and buy.
+~ Today children play where cars used to park, and visitors come from other countries to see how it was done. "People ask if it was difficult," one resident says. "The difficult thing is remembering how we used to live before."
+? What was the centre like before 1999? | It had very heavy traffic. / It had few shops. / Nobody lived there.
+? Why were shop owners angry? | They expected to lose customers. / They had to move. / Their windows were dirty.
+? What does the resident mean? | The old situation now seems strange. / The change was a mistake. / Nobody remembers the mayor.
+t I lived in Bilbao, but I don't now. | USED | I ___ in Bilbao. | used to live
+t Getting up early is normal for me. | USED | I am ___ up early. | used to getting
+t He doesn't work here any more. | LONGER | He ___ here. | no longer works
+S ¿Cómo era tu vida cuando tenías diez años? Qué hacías, qué te gustaba, y a qué te has acostumbrado desde entonces.
+W Cómo ha cambiado tu barrio o tu forma de divertirte desde que eras niño. Usa used to, would y be used to (130-150 palabras).
+
+= 6
+C An unusual school | The school where I {used} to study has {been} turned into a hotel. Last month I {was} invited to spend a night there. At reception I was asked {if/whether} I had stayed before. "Yes," I said, "for six years." The receptionist told {me} that my old classroom was now a bar. I am not used {to} drinking coffee under a blackboard, but I have to admit {that} the coffee was good. We {would/could} never have been allowed to eat in there!
+F Fame | Being famous has its {advantages:ADVANTAGE}, but most stars complain about the lack of {privacy:PRIVATE}. An {actress:ACT} once told a journalist that {strangers:STRANGE} had followed her into a dentist's. {Unfortunately:FORTUNATE}, the law offers little {protection:PROTECT}. Her {solution:SOLVE} was surprising: she moved to a tiny island, where she says nobody finds her {interesting:INTEREST} at all.
+S Cuenta una noticia que te haya llamado la atención: qué pasó, qué dijeron los protagonistas y cómo eran las cosas antes.
+W Ensayo: "Life was better before mobile phones. Do you agree?" Incluye dos ideas y una propia (140-190 palabras).
+
+# B2 | condicionales | Tercer condicional y mixtos
+> **Tercer condicional**, para imaginar un pasado distinto: *If + had + participio, would have + participio*. *If I **had known**, I **would have come***.
+> **Mixto**: causa en el pasado y efecto ahora. *If I **had studied** medicine, I **would be** a doctor now*.
+> *Might have* y *could have* sirven para resultados menos seguros: *We could have won*.
+> Ojo: nunca *would have* detrás de *if*. En contracción, *I'd* es *had* en la parte del *if* y *would* en la otra.
++ If you had told me, I would have helped you. = Si me lo hubieras dicho, te habría ayudado.
++ If I hadn't missed the bus, I wouldn't have been late. = Si no hubiera perdido el autobús, no habría llegado tarde.
++ If we had saved more, we'd have a house now. = Si hubiéramos ahorrado más, ahora tendríamos casa.
+! If I would have known, I would have called. | If I[ had|'d] known[,|] I[ would|'d] have called | *Had* en la parte del *if*.
+! If he had drove slowly, nothing would have happened. | If he[ had|'d] driven slowly[,|] nothing would have happened | Participio: *driven*.
+g If I had seen you, I ___ hello. | would have said / would say / had said / said | Resultado pasado.
+g If she ___ harder, she would have passed. | had trained / would have trained / trained / has trained | Pasado irreal.
+g If I hadn't eaten so much, I ___ ill now. | wouldn't feel / wouldn't have felt / didn't feel / won't feel | *Now*: condicional mixto.
+g We ___ the match if our best player hadn't been injured. | might have won / might win / may win / had won | Posibilidad pasada.
+g What would you have done if you ___ me? | had been / would have been / have been / would be | Pasado irreal.
+g If I ___ English as a child, I'd speak it perfectly now. | had learnt / learnt to / would learn / have learnt | Causa pasada, efecto ahora.
+h If they'd left earlier, they wouldn't ___ missed the flight. | have | *Would have* + participio.
+h If I ___ (know) it was your birthday, I'd have bought you a present. | had known / 'd known | Pasado irreal.
+f Si hubiera tenido tiempo, habría ido. | If I[ had|'d] had time[,|] I[ would|'d] have [gone|come] || I[ would|'d] have [gone|come] if I[ had|'d] had time
+f Si no hubiera llovido, habríamos ido a la playa. | If it hadn't rained[,|] we[ would|'d] have gone to the beach || We[ would|'d] have gone to the beach if it hadn't rained
+f ¿Qué habrías hecho tú? | What would you have done
+f Si me hubieras escuchado, no estarías en este lío. | If you[ had|'d] listened to me[,|] you wouldn't be in this mess
+f Podríamos haber ganado. | We could have won
+f Si hubiera nacido en Londres, hablaría inglés perfectamente. | If I[ had|'d] been born in London[,|] I[ would|'d] speak [perfect English|English perfectly]
+f No te habría llamado si no fuera importante. | I wouldn't have [called|phoned|rung] you if it [weren't|wasn't] important
+f Si no me hubieras ayudado, no habría terminado a tiempo. | If you hadn't helped me[,|] I wouldn't have finished [on|in] time || I wouldn't have finished [on|in] time if you hadn't helped me
+p The train left exactly ___ time. | on / in / at | *On time* = puntual.
+p We arrived just ___ time for dinner. | in / on / at | *In time* = con tiempo suficiente.
+p It was my fault. I did it ___ mistake. | by / for / on | *By mistake*.
+p ___ the end, we decided to stay. | In / At / On | *In the end* = finalmente; *at the end of* = al final de.
+p If I'd been ___ your place, I'd have done the same. | in / at / on | *In your place*.
+v to blame = culpar = Don't blame me for this.
+v mistake = error = It was the biggest mistake of my life.
+v to turn out = resultar (al final) = It might turn out better than you think.
+v otherwise = si no, de lo contrario = Leave now, otherwise you'll be late.
+v outcome = resultado, desenlace = Nobody expected this outcome.
+v to prevent = evitar, impedir = We could prevent many accidents.
+v guilty = culpable = I still feel guilty about it.
+v narrow = estrecho = It was a narrow street.
+L The job I didn't get
+A: You look thoughtful. What's up?
+B: I've just seen a photo of the company I nearly worked for. They've opened an office in Tokyo.
+A: The one that interviewed you three years ago?
+B: Yes. If I hadn't overslept that morning, I'd probably be in Japan now.
+A: Or you'd be stuck in an office until ten every night.
+B: Maybe. But I can't help thinking about it. I'd set two alarms, and I slept through both.
+A: Listen, if you'd got that job, you wouldn't have met Clara.
+B: That's true. We met in the queue at the job centre.
+A: There you go. And you wouldn't have started your own business either.
+B: OK, OK. You're right. It turned out well in the end.
+A: So what's the lesson?
+B: Buy a louder alarm clock.
+? Why didn't the speaker get the job? | They were asleep at the time of the interview. / They refused to move to Tokyo. / They didn't have enough experience.
+? What good thing came from it? | Meeting Clara / Working in Japan / Earning more money
+? How does the speaker feel at the end? | At peace with what happened / Very regretful / Angry with the company
+R The man who saved the world by waiting
+~ On the night of 26 September 1983, a Soviet officer called Stanislav Petrov was watching a screen near Moscow. Suddenly it announced that five American missiles were on their way. His orders were clear: he had to inform his superiors immediately.
+~ Petrov hesitated. Five missiles made no sense to him. If the United States had wanted to start a war, he thought, they would have sent hundreds. The system was also new, and he didn't fully trust it. So he reported a false alarm and waited. If he had been wrong, he would have known within minutes. Nothing happened. The computers had been confused by sunlight on some clouds.
+~ What would have happened if another officer had been on duty? Petrov himself often said he had just been the right person at the right time. He wasn't given a medal. In fact, he was criticised for not filling in the paperwork.
+? Why did Petrov doubt the warning? | An attack with so few missiles seemed unlikely. / He had been told to ignore it. / He could see the sky.
+? What caused the mistake? | Reflected sunlight / A bored officer / A broken screen
+? How did his superiors react? | They complained about his paperwork. / They gave him a medal. / They made him famous.
+t I didn't go because I was ill. | GONE | If I hadn't been ill, ___. | I would have gone / I'd have gone / I could have gone
+t She didn't call because she lost my number. | WOULD | She ___ if she hadn't lost my number. | would have called / would have called me
+t You didn't take a map, so now we're lost. | TAKEN | If you ___ a map, we wouldn't be lost. | had taken / 'd taken
+S Piensa en una decisión importante de tu vida. ¿Qué habría pasado si hubieras elegido otra cosa? ¿Cómo serías ahora?
+W Cuenta un error del que aprendiste. Explica qué pasó, qué habrías hecho de otra manera y cómo sería tu vida ahora (140-170 palabras).
+
+# B2 | modales | Deducir y lamentar: must have, should have
+> Deducciones sobre el **presente**: **must** (seguro que sí), **can't** (seguro que no), **might / may / could** (quizá). *He must be tired. It can't be true.*
+> Sobre el **pasado**: modal + **have + participio**. *She must have left. They can't have seen us. I might have lost it.*
+> **Should have** = debería haber (y no lo hice). **Needn't have** = no hacía falta y lo hiciste.
+> Lo contrario de *must* deductivo es **can't**, no *mustn't*. En el habla, *must have* suena «mustav», nunca se escribe *must of*.
++ You must be joking! = ¡Estarás de broma!
++ I must have left my phone at home. = Me habré dejado el móvil en casa.
++ You shouldn't have said that. = No deberías haber dicho eso.
+! It mustn't be true. | It can't be true | Deducción negativa: *can't*.
+! You should have went to the doctor. | You should have gone to the doctor | Participio: *gone*.
+g The lights are off. They ___ out. | must be / can't be / should have / must to be | Seguro que sí.
+g He ___ the exam. He didn't even open a book! | can't have passed / mustn't have passed / must have passed / shouldn't pass | Seguro que no.
+g I feel sick. I ___ so much cake. | shouldn't have eaten / mustn't have eaten / can't have eaten / needn't eat | Arrepentimiento.
+g I'm not sure where Ana is. She ___ in the library. | might be / must be / can't be / should have been | Posibilidad.
+g You ___ have bought milk. We've got three bottles. | needn't / couldn't / mustn't / can't | No hacía falta.
+g Someone ___ my umbrella. It was here a minute ago. | must have taken / must take / can't have taken / should have taken | Deducción pasada.
+h You should ___ told me before. | have | *Should have* + participio.
+h That ___ be Peter. He's in Brazil! | can't / cannot / couldn't | Seguro que no.
+f Debes de estar cansado. | You must be tired
+f Deberías haberme llamado. | You should have [called|phoned|rung] me
+f No puede ser verdad. | It can't be true || That can't be true
+f Puede que haya perdido el tren. | [He|She] [might|may|could] have missed the train
+f Me habré dejado las llaves en el coche. | I must have left my keys in the car || I must have left the keys in the car
+f No deberíamos haber venido. | We [shouldn't|should not] have come
+f No pueden haber llegado ya. | They can't have arrived [yet|already] || They can't have got [here|there] [yet|already]
+f Podría estar en su habitación. | [He|She|It] [could|might|may] be in [his|her] [room|bedroom]
+p There must be something wrong ___ the engine. | with / in / of | *Wrong **with***.
+p She must be ___ her thirties. | in / on / at | *In her thirties*.
+p He can't have done it ___ purpose. | on / by / in | *On purpose*.
+p They must be ___ their way home. | on / in / at | *On the way*.
+p The answer ___ this question might surprise you. | to / of / for | *Answer **to***.
+v clue = pista = The police don't have a clue.
+v evidence = pruebas (incontable) = There's no evidence against him.
+v to guess = adivinar, suponer = Can you guess who called?
+v suspicious = sospechoso = He looks very suspicious.
+v obviously = obviamente = She was obviously upset.
+v witness = testigo = The only witness was a child.
+v to hide = esconder = Where did you hide the present?
+v likely = probable = It's likely to rain later.
+L The missing cake
+A: Who's eaten the cake? It was on this table ten minutes ago!
+B: It can't have been me. I've been in the garden.
+A: Well, someone must have come in. The window's open.
+B: It might have been the kids.
+A: They can't have done it. They're at swimming until six.
+B: What about your brother? He's on a diet. He must be starving.
+A: Mark? He could have, but his car isn't here.
+B: Hang on. Look at the floor. Are those footprints?
+A: They're tiny. Oh no. Where's the dog?
+B: He's under the bed. And he looks very guilty.
+A: You should have closed the kitchen door!
+B: Me? You shouldn't have left a chocolate cake on a low table!
+A: Chocolate? Quick, call the vet!
+? Why can't the children be responsible? | They're not at home. / They don't like cake. / They're on a diet.
+? What is the clue that solves the mystery? | Small footprints / An open window / Mark's car
+? Why do they need to phone the vet? | Chocolate is bad for dogs. / The dog has cut its foot. / The dog has disappeared.
+R The ship without a crew
+~ On 4 December 1872, sailors on the *Dei Gratia* saw a ship moving strangely in the Atlantic. When they went on board, they found nobody. The *Mary Celeste* still had plenty of food and water, and the crew's belongings were in their cabins. The only lifeboat was gone.
+~ What can have happened? Pirates can't have attacked, because nothing valuable was missing. Some people have suggested that the captain, who was travelling with his wife and little daughter, might have gone mad, but there is no evidence for it.
+~ The most likely explanation involves the cargo: more than 1,700 barrels of alcohol. Some had leaked. The captain may have smelled the gas and feared an explosion, so he must have ordered everyone into the lifeboat until the danger passed. If so, he made a terrible mistake. The rope could have broken, leaving ten people to watch their ship sail away.
+? Why is a pirate attack unlikely? | Valuable things were still there. / There were no pirates then. / The ship was too fast.
+? What was the ship carrying? | Alcohol / Food / Gas
+? According to the text, why did they probably leave the ship? | They thought it might explode. / It was sinking. / The captain had gone mad.
+t I'm sure he has forgotten. | MUST | He ___ forgotten. | must have
+t It was a mistake to sell the house. | SHOULD | We ___ sold the house. | should not have
+t Perhaps they took the wrong road. | MIGHT | They ___ the wrong road. | might have taken / might have gone down
+S Cuenta un misterio (real o de una película) y especula: qué debe de haber pasado, qué no puede haber pasado y qué deberían haber hecho.
+W Llegas a casa y la puerta está abierta y la luz encendida. Escribe la historia: qué piensas que ha podido pasar y qué descubres (140-170 palabras).
+
+# B2 | deseos | Wish, if only y would rather
+> **Wish + pasado** = ojalá fuera distinto ahora: *I wish I **had** more time*. **Wish + had + participio** = ojalá hubiera: *I wish I **had studied** more*.
+> **Wish + would** = que otro cambie de actitud (queja): *I wish you **would** listen*. No se usa contigo mismo.
+> **If only** es lo mismo con más emoción.
+> **I'd rather** + verbo sin *to*: preferiría. Si es sobre otra persona, va en pasado: *I'd rather you **didn't** smoke*. **It's time** también pide pasado: *It's time we **left***.
++ I wish I could fly. = Ojalá pudiera volar.
++ I wish I hadn't said that. = Ojalá no hubiera dicho eso.
++ I'd rather stay at home. = Preferiría quedarme en casa.
+! I wish I would be taller. | I wish I [were|was] taller | Sobre ti mismo: pasado.
+! I'd rather to walk. | I'd rather walk | Sin *to*.
+g I wish I ___ speak Chinese. | could / can / would / will | Deseo sobre el presente.
+g I failed. I wish I ___ harder. | had worked / worked / would work / have worked | Deseo sobre el pasado.
+g I wish the neighbours ___ so much noise. | wouldn't make / won't make / don't make / not make | Queja sobre otros.
+g I'd rather you ___ here. | didn't smoke / don't smoke / not smoke / won't smoke | *I'd rather you* + pasado.
+g It's time we ___ home. | went / go to / will go / have gone | *It's time* + pasado.
+g ___ I had listened to you! | If only / I wish that if / Only if / Unless | «Ojalá».
+h I wish it ___ (be) Friday today. | were / was | Presente irreal.
+h I'd rather ___ (stay) in than go out tonight. | stay | *Would rather* sin *to*.
+f Ojalá tuviera más tiempo. | [I wish|If only] I had more time
+f Ojalá no hubiera comprado este coche. | [I wish|If only] I hadn't bought this car
+f Preferiría ir en tren. | I[ would|'d] rather [go by train|take the train] || I[ would|'d] prefer to [go by train|take the train]
+f Ojalá pudieras venir. | [I wish|If only] you could come
+f Ya es hora de que nos vayamos. | It['s| is] time we [left|went] || It['s| is] time for us to [leave|go]
+f Ojalá dejara de llover. | I wish it would stop raining || If only it would stop raining
+f Preferiría que no se lo dijeras a nadie. | I[ would|'d] rather you didn't tell [anyone|anybody]
+f Ojalá te hubiera conocido antes. | [I wish|If only] I[ had|'d] met you [before|earlier|sooner]
+p I'd prefer tea ___ coffee. | to / than / that | *Prefer A **to** B*.
+p I'd rather walk ___ wait for the bus. | than / to / that | *Would rather … **than***.
+p I wish I lived ___ an island. | on / in / at | *On an island*.
+p He's always dreamt ___ becoming a pilot. | of / in / with | *Dream **of***, nunca *with*.
+p I'm tired ___ waiting. | of / to / for | *Tired **of** + -ing*.
+v to wish = desear = I wish I had a garden.
+v disappointed = decepcionado = I was disappointed with the film.
+v shy = tímido = He's too shy to sing in public.
+v jealous = celoso, envidioso = I'm so jealous of your hair!
+v to complain about = quejarse de = They complain about everything.
+v upset = disgustado = She was upset about the news.
+v instead of = en vez de = I'll have rice instead of chips.
+v to put up with = aguantar, tolerar = I can't put up with this noise.
+L Flatmates again
+A: Leo, can we talk? I wish you wouldn't leave your drums in the hall.
+B: Sorry. I'd rather keep them in my room, but there's no space.
+A: And the music at night. I know you said you'd never practise here.
+B: I wish I hadn't said that. I've got a concert next week and I'm terrified.
+A: I understand, but I start work at seven. I'd rather you practised before nine.
+B: OK. That's fair. Is there anything else?
+A: Well, if only you'd wash a plate now and then.
+B: Fine! But can I say something too? I wish you'd stop labelling your food. It's a bit much. "Kate's egg number four"?
+A: Somebody ate number three, Leo.
+B: Ah. Yes. I wish I'd bought more eggs.
+A: Look, it's time we made some rules. Together.
+B: Good idea. I'll make some tea. With your milk, if you don't mind.
+? What does Kate ask about the drums at night? | To play them earlier in the evening / To sell them / To keep them in the hall
+? Why is Leo nervous? | He's going to perform soon. / He has to move out. / He has an exam.
+? Who probably ate Kate's egg? | Leo / A guest / Kate herself
+R The top five regrets
+~ Bronnie Ware spent several years caring for people in the last weeks of their lives. She asked them about their regrets, and wrote down the answers. The list she published has been read by millions.
+~ Few people wished they had earned more money. Nobody said, "If only I had spent more time in the office." The most common regret was: "I wish I'd had the courage to live a life true to myself, not the life others expected of me." Many also wished they had stayed in touch with their friends, and that they had let themselves be happier.
+~ It would be easy to read this and feel sad. Ware would rather you didn't. Her point is that most of these things can still be changed by the reader. It may be time you called that friend you have been thinking about since the second paragraph.
+? What do we learn about work in the list? | Nobody wished they had worked more. / Most people regretted changing jobs. / People wanted to earn more.
+? What was the most frequent regret? | Living according to other people's expectations / Losing touch with friends / Not travelling enough
+? What effect does the writer hope to have? | Readers will act on something now. / Readers will feel sorry for the patients. / Readers will buy the book.
+t I regret not learning to swim. | WISH | I ___ to swim. | wish I had learnt / wish I had learned / wish I'd learnt / wish I'd learned
+t I'd prefer to eat at home. | RATHER | I'd ___ at home. | rather eat
+t We should leave now. | TIME | It's ___. | time we left / time to leave / time for us to leave
+S Di tres cosas que te gustaría que fueran distintas ahora, dos que ojalá hubieras hecho y una costumbre ajena que te molesta.
+W Carta a tu yo de hace diez años: qué ojalá hubieras sabido, qué volverías a hacer y qué preferirías haber evitado (150-180 palabras).
+
+= 7
+C The one that got away | In 1977 Ronald Wayne was a founder of a small company. If he had {kept} his share, he {would} be one of the richest people in the world today. {Instead}, he sold it after twelve days for eight hundred dollars. People think he {must} regret it, but he says he doesn't. "If I had stayed, I {might/could/would} have become the richest man in the cemetery," he once joked. Many of us {wish} we could change the past. He would {rather} sleep well. The company, by the {way}, was called Apple.
+F Detective work | A good detective needs {patience:PATIENT} and {curiosity:CURIOUS}. The first {explanation:EXPLAIN} is often wrong, so it is {essential:ESSENCE} to look again. In one famous case, an {apparently:APPARENT} {innocent:INNOCENCE} neighbour was caught because of a {careless:CARE} mistake: he described the colour of a door that nobody had mentioned. His {behaviour:BEHAVE} had been perfect until then.
+S Habla de una oportunidad que dejaste pasar. ¿Qué habría pasado? ¿Qué deberías haber hecho? ¿Ojalá…?
+W Ensayo de examen: "Is it better to take risks or to play safe in life?" Notas: money, happiness y una idea tuya (140-190 palabras).
+
+# B2 | pasado | Past perfect y contar historias
+> **Past perfect** (had + participio) para lo que pasó **antes** de otro momento pasado: *When I arrived, the film **had started***.
+> **Past perfect continuo** (had been + -ing) para lo que venía durando: *I was tired because I **had been driving** for hours*.
+> No abuses: si cuentas las cosas en orden, basta el pasado simple. Con *before* y *after* es opcional.
+> Úsalo con **by the time, already, never … before, as soon as**.
++ By the time we got there, they had left. = Cuando llegamos, ya se habían ido.
++ I had never seen snow before. = Nunca antes había visto nieve.
++ She had been waiting for an hour. = Llevaba una hora esperando.
+! When I arrived, the train already left. | When I arrived[,|] the train had already left | Anterior a *arrived*: *had left*.
+! I was tired because I was working all day. | I was tired because I had been working all day || I was tired because I[ had|'d] worked all day | Duraba desde antes.
+g When we got to the cinema, the film ___. | had already started / has already started / already starts / was already start | Antes de llegar.
+g I didn't recognise her because she ___ her hair. | had cut / has cut / cuts / was cutting | Antes de verla.
+g They ___ for two hours when the car broke down. | had been driving / have been driving / were drive / are driving | Duración hasta ese momento.
+g By the time he was thirty, he ___ in six countries. | had lived / has lived / lives / was living in | *By the time* + pasado.
+g She opened the door, ___ in and sat down. | walked / had walked / was walking / has walked | Secuencia en orden: simple.
+g It was the first time I ___ on a plane. | had been / was been / have been / am | *It was the first time* + past perfect.
+h The ground was wet because it had ___ raining. | been | Continuo.
+h I realised I ___ (forget) my passport. | had forgotten / 'd forgotten | Antes de darse cuenta.
+f Cuando llegué, ya se habían ido. | When I [arrived|got there][,|] they[ had|'d] already [left|gone]
+f Nunca había visto tanta gente. | I[ had|'d] never seen so many people
+f Llevaba dos horas esperando cuando llamó. | I[ had|'d] been waiting [for |]two hours when [he|she] [called|phoned|rang]
+f Me di cuenta de que había perdido la cartera. | I realised [that |]I[ had|'d] lost my wallet
+f No tenía hambre porque ya había comido. | I [wasn't|was not] hungry because I[ had|'d] already eaten
+f Estaba nervioso porque nunca había hablado en público. | I was nervous because I[ had|'d] never spoken in public
+f Antes de salir, cerró todas las ventanas. | Before [leaving|going out|he left|she left], [he|she] [closed|shut] all the windows
+f Era la primera vez que volaba. | It was the first time [I|he|she][ had|'d] flown || It was [my|his|her] first time [flying|on a plane]
+p ___ first I didn't like him, but now we're friends. | At / In / On | *At first* = al principio.
+p He died ___ the age of ninety. | at / in / with | *At the age of*.
+p I was ___ my way to work when I saw her. | on / in / at | *On my way*.
+p She got married ___ an early age. | at / in / on | *At an early age*.
+p We had met ___ chance in Rome. | by / for / in | *By chance* = por casualidad.
+v by the time = para cuando = It was dark by the time we arrived.
+v eventually = finalmente, con el tiempo = Eventually, they found a hotel.
+v to faint = desmayarse = I thought I was going to faint.
+v to approach = acercarse = A strange man began to approach us.
+v frightened = asustado = The dog was frightened by the noise.
+v to escape = escapar = Nobody could escape from the island.
+v relief = alivio = What a relief! It wasn't serious.
+v meanwhile = mientras tanto = Meanwhile, the others had started eating.
+L A night in the lift
+C: This happened about five years ago. I'd been working late, and by the time I left the office everyone else had gone home. I got into the lift on the ninth floor, and somewhere around the fourth it just stopped.
+C: At first I wasn't worried. I pressed the alarm, but nobody answered. Then I looked for my phone and realised I'd left it on my desk. That's when I started to panic a little.
+C: I'd been sitting on the floor for about an hour when I heard somebody singing. It was the cleaner. He'd forgotten his keys and had come back to get them. I shouted, he shouted, and eventually he called the fire brigade.
+C: The funny thing is that he stayed there the whole time, telling me jokes through the door. We'd worked in the same building for three years and had never spoken. He was the best man at my wedding last summer.
+? Why couldn't the speaker phone for help? | The phone was in the office. / The battery was dead. / There was no signal.
+? Why was the cleaner there? | He had returned for something. / He was starting work. / He heard the alarm.
+? What do we learn at the end? | They became close friends. / They never met again. / The cleaner got married.
+R The letter in the bottle
+~ In 1999 a fisherman called Steve Gowan was working off the coast of Essex when he pulled a green bottle out of the sea. It had been closed carefully with a rubber cap. Inside were two pieces of paper dated 9 September 1914.
+~ They had been written by Thomas Hughes, a twenty-six-year-old soldier who was crossing the Channel to fight in France. He had written a letter to his wife and, for fun, had thrown it overboard. Twelve days later, he was killed. The bottle had been lying on the seabed for almost eighty-five years.
+~ His wife had died in 1979. But Gowan discovered that the couple had had a daughter, Emily, who was living in New Zealand. She had been only two when her father left. Gowan flew there and handed her the letter himself. She was eighty-six, and she had never had anything from him before.
+? When was the message written? | On the way to war / After a battle / On his wedding day
+? Why couldn't the letter be given to his wife? | She had already died. / She had moved to New Zealand. / Nobody knew her name.
+? How old was the daughter when her father left? | Two / Twenty-six / Eighty-six
+t The film started before we arrived. | HAD | When we arrived, the film ___. | had already started / had started
+t I had never eaten octopus before. | FIRST | It was the ___ eaten octopus. | first time I had / first time I'd
+t She started work at six and was still working at noon. | BEEN | By noon she ___ for six hours. | had been working
+S Cuenta la historia de cómo se conocieron dos personas (tus padres, unos amigos…). Usa had + participio para lo que había pasado antes.
+W Historia de examen que empiece así: "As soon as I opened the envelope, I knew my life had changed." (150-180 palabras).
+
+# B2 | conectores | Although, despite, however y compañía
+> **Although / even though** + frase: *Although it was late, we went out*. **Despite / in spite of** + sustantivo o *-ing*: *Despite the rain, despite being tired*. Nunca *despite of*.
+> **However** empieza frase y lleva coma: *It was cheap. However, it broke.* **Whereas / while** comparan.
+> Causa: **because** + frase, **because of / due to** + sustantivo. Consecuencia: **so, therefore, as a result**.
+> Finalidad: **so that** + frase, **in order to** + verbo: *I left early so that I wouldn't miss it*.
++ Although he's rich, he isn't happy. = Aunque es rico, no es feliz.
++ Despite the cold, they swam. = A pesar del frío, se bañaron.
++ The match was cancelled due to the storm. = El partido se canceló debido a la tormenta.
+! Despite of the rain, we played. | Despite the rain[,|] we played || In spite of the rain[,|] we played | *Despite* no lleva *of*.
+! Although it was cold, but we went out. | Although it was cold[,|] we went out || It was cold[,|] but we went out | *Although* o *but*, no los dos.
+g ___ it was expensive, I bought it. | Although / Despite / However / In spite of | Sigue una frase.
+g ___ feeling ill, she went to work. | Despite / Although / Even / However | Sigue *-ing*.
+g The hotel was lovely. ___, the food was awful. | However / Although / Despite / Whereas | Frase nueva con coma.
+g Flights were delayed ___ the fog. | because of / because / so / although | Sigue un sustantivo.
+g I wrote it down ___ I wouldn't forget. | so that / in order to / because of / for | Finalidad + frase.
+g My sister loves football, ___ I can't stand it. | whereas / despite / so that / due to | Contraste entre dos personas.
+h In ___ of the traffic, we arrived on time. | spite | *In spite of*.
+h He took a taxi in ___ to arrive on time. | order | *In order to*.
+f Aunque estaba cansado, fui a entrenar. | [Although|Even though|Though] I was tired[,|] I went [to training|training|to train] || I went [to training|training|to train] [although|even though|though] I was tired
+f A pesar de la lluvia, jugamos el partido. | [Despite|In spite of] the rain[,|] we played the [match|game] || We played the [match|game] [despite|in spite of] the rain
+f Hablé despacio para que me entendieran. | I spoke slowly so [that |]they [could|would] understand me
+f Llegamos tarde por culpa del tráfico. | We [were|arrived] late because of the traffic || We [were|arrived] late due to the traffic
+f Es caro. Sin embargo, merece la pena. | It['s| is] expensive[.|,] However, it['s| is] worth it
+f A pesar de tener dinero, no es feliz. | [Despite|In spite of] having money[,|] [he|she] [isn't|is not|'s not] happy
+f A mí me gusta el mar, mientras que él prefiere la montaña. | I like the sea[,|] [whereas|while] he prefers the mountains
+f No solo es barato, sino que también es bueno. | [Not only is it cheap[,|] but it's also good|It's not only cheap[,|] but also good]
+p The delay was due ___ bad weather. | to / of / for | *Due **to***.
+p ___ spite of his age, he runs marathons. | In / On / At | *In spite of*.
+p As ___ me, I'd rather stay. | for / to / of | *As for me* = en cuanto a mí.
+p ___ general, I agree with you. | In / On / By | *In general*.
+p ___ the other hand, it's more expensive. | On / In / At | *On the other hand*.
+v although = aunque = Although it was late, we kept talking.
+v therefore = por lo tanto = It was raining; therefore, we stayed in.
+v whereas = mientras que = I'm tall, whereas my brother is short.
+v due to = debido a = The delay was due to an accident.
+v to be worth = merecer la pena, valer = The museum may be worth a visit.
+v drawback = inconveniente = The main drawback is the price.
+v furthermore = además (formal) = Furthermore, the hotel has a pool.
+v regardless of = sin importar = Everyone pays the same, regardless of age.
+L City bikes: a debate
+A: I think the new bike lanes are a disaster. Although they look nice, they've made the traffic much worse.
+B: I see your point. However, we've only had them for three months. It takes time.
+A: Time? My delivery drivers lose an hour a day because of them.
+B: Despite that, the number of accidents has fallen by a third. Surely that's worth something?
+A: Of course it is. But they could have put them on quieter streets, so that businesses didn't suffer.
+B: The trouble is that people won't use them if they don't go where people work.
+A: Even so, half of them are empty in winter.
+B: Whereas in spring they're full. Look, in spite of the problems, seventy per cent of residents want to keep them.
+A: Seventy per cent of the people who answered.
+B: Fair enough. Then let's agree on this: they should have asked the shop owners first.
+A: Finally! Something we agree on.
+? What is the first speaker's main complaint? | Their business is losing time. / The lanes are ugly. / There are more accidents.
+? What benefit does the second speaker mention? | Fewer accidents / Cheaper transport / Less pollution
+? What do they agree on? | Shop owners should have been consulted. / The lanes should be removed. / The survey was fair.
+R Is boredom good for you?
+~ Nobody likes being bored. In one well-known experiment, people were left alone in a room for up to fifteen minutes with nothing but a button that gave them an electric shock. Although they had said they would pay to avoid the shock, many of them pressed the button rather than sit and think.
+~ In spite of its bad reputation, boredom may be useful. Researchers in England asked volunteers to copy numbers from a phone book before doing a creative task. They came up with more ideas than the group who had started immediately. Because the mind has nothing to do, it begins to wander, and as a result it makes unexpected connections.
+~ However, there is a problem. Whereas our grandparents had no choice, we carry a cure for boredom in our pockets. We reach for the phone so that we never have to feel it. Perhaps we should let ourselves be bored once in a while, despite how unpleasant it feels.
+? What does the first experiment show? | People find it hard to be alone with their thoughts. / People enjoy pain. / People were paid to be bored.
+? Why did the phone book group do better? | Their minds had been free to wander. / They were more intelligent. / They had more time.
+? What does the writer say about phones? | They stop us from ever being bored. / They make us more creative. / They are worse than phone books.
+t Although it was raining, they went out. | SPITE | They went out ___ rain. | in spite of the
+t The match was cancelled because it snowed. | DUE | The match was cancelled ___ snow. | due to the / due to
+t He's tired but he keeps running. | DESPITE | ___, he keeps running. | Despite being tired / Despite his tiredness
+S Defiende y ataca una idea durante un minuto: "Universities should be free for everyone". Usa however, although, whereas y on the other hand.
+W Ensayo: "Should cars be banned from city centres?" Usa al menos seis conectores distintos (150-190 palabras).
+
+# B2 | phrasal | Phrasal verbs que salen siempre
+> Un phrasal verb es verbo + partícula con significado propio: *give up* = rendirse. Apréndelos como una palabra.
+> **Separables**: el objeto puede ir en medio: *turn off the light* o *turn the light off*. Si es un **pronombre**, va en medio **obligatoriamente**: *turn **it** off*, nunca *turn off it*.
+> **Inseparables**: *look after, look for, get over, run into*. El objeto va siempre detrás: *look after **her***.
+> Los de tres partes tampoco se separan: *look forward to, put up with, run out of, get on with*.
++ I need to put it off until Monday. = Necesito aplazarlo hasta el lunes.
++ We've run out of milk. = Nos hemos quedado sin leche.
++ She gets on well with her boss. = Se lleva bien con su jefe.
+! Turn off it, please. | Turn it off[,|] please | El pronombre va en medio.
+! I'm looking after my keys. I can't find them. | I'm looking for my keys[.|,] I can't find them | *Look for* = buscar; *look after* = cuidar.
+g The meeting has been ___ until next week. | put off / put up / put on / put out | Aplazar.
+g I ___ an old friend in the supermarket yesterday. | ran into / ran out / ran over it / ran off | Encontrarse por casualidad.
+g We've ___ of petrol. | run out / run away / run over / run into | Quedarse sin algo.
+g It took her months to ___ the flu. | get over / get on / get by it / get off | Recuperarse.
+g If you don't know the word, ___. | look it up / look up it / look it after / look for up it | Buscar en un diccionario: pronombre en medio.
+g They had an argument, but they've ___ now. | made up / made out / made off / made it out | Hacer las paces.
+h I can't come up ___ any good ideas. | with | *Come up with* = ocurrírsele a uno.
+h Could you turn the music ___? It's too loud. | down / off | Bajar el volumen o apagar.
+f Nos hemos quedado sin pan. | We['ve| have] run out of bread
+f ¿Te llevas bien con tus compañeros? | Do you get [on|along] [well |]with your [colleagues|classmates|teammates|workmates|flatmates]
+f Apágalo, por favor. | [Turn|Switch] it off[,|] please || Please [turn|switch] it off
+f No te rindas. | Don't give up
+f Me encontré con Marta en el metro. | I [ran|bumped] into Marta on the [underground|metro|subway|tube]
+f Han aplazado el partido. | They['ve| have] [put off|postponed] the [match|game] || The [match|game] has been [put off|postponed]
+f Mi hermana cuida de los niños. | My sister [looks after|takes care of|is looking after] the [children|kids]
+f Tengo que averiguar a qué hora empieza. | I [have|need] to find out what time it [starts|begins]
+p I don't get ___ with my cousin. | on / in / at | *Get **on** with*.
+p She takes ___ her mother: they're both stubborn. | after / to / from | *Take **after*** = parecerse a.
+p Can you pick me ___ at six? | up / on / out | *Pick **up*** = recoger.
+p The plane took ___ an hour late. | off / up / out | *Take **off*** = despegar.
+p Hold ___ a minute, I'm coming. | on / in / at | *Hold **on*** = esperar un momento.
+v to put off = aplazar, posponer = Don't put off your homework.
+v to run out of = quedarse sin = We're going to run out of time.
+v to get on with = llevarse bien con = I get on with my flatmates.
+v to find out = averiguar, enterarse = How did you find out?
+v to come up with = ocurrírsele (una idea) = We need to come up with a plan.
+v to get over = superar, recuperarse de = You'll get over it.
+v to set up = montar, crear = She wants to set up her own company.
+v to work out = hacer ejercicio, resolver, salir bien = Let's work out how much it costs.
+L The business idea
+A: Right, I've come up with an idea. Don't laugh.
+B: Go on.
+A: You know how people always run out of coffee on Sunday mornings, when they really don't want to go out?
+B: Yes, it happens to me all the time.
+A: So we set up a service that drops it off at your door. In ten minutes.
+B: Hmm. Have you worked out how much it would cost?
+A: Not exactly. But I've looked into it, and nobody else is doing it here.
+B: Maybe there's a reason. Who's going to get up at seven on a Sunday to deliver coffee?
+A: I was hoping you would.
+B: No chance! You know I can't get up before ten.
+A: OK, OK. I'll take care of the mornings if you deal with the website.
+B: Now you're talking. But let's find out if people want it before we give up our jobs.
+? What would the business do? | Bring coffee to people's homes / Open a café on Sundays / Sell coffee machines
+? What hasn't been calculated yet? | The cost / The number of competitors / The opening hours
+? What will the second person do? | Take care of the website / Deliver in the morning / Leave their job now
+R How to get over a bad habit
+~ We all have something we would like to give up: biting our nails, checking the phone in bed, putting off important tasks. Most of us rely on willpower. We throw away the biscuits, hold out for a week, and then end up eating a whole packet on Friday night.
+~ According to many psychologists, it is easier to replace a habit than to get rid of it. First, find out what sets it off. Do you bite your nails when you're bored, or when you're stressed? Then come up with something else to do at that moment. If boredom is the trigger, pick up a pen and draw.
+~ Finally, make the bad habit harder to carry out. Leave the phone in another room; don't take up smoking breaks with colleagues who smoke. And if you slip up, don't beat yourself up. People who forgive themselves are more likely to get back on track than those who call the whole thing off.
+? What is the problem with willpower? | It usually fails after a while. / It is expensive. / It makes people bored.
+? What should you do first? | Identify the trigger / Throw things away / Ask a friend for help
+? What does the text say about failing once? | You should be kind to yourself and continue. / It means the method is wrong. / You should start with another habit.
+t They postponed the wedding until May. | PUT | They ___ until May. | put off the wedding / put the wedding off
+t I have a good relationship with my boss. | GET | I ___ my boss. | get on well with / get along well with / get on with / get along with
+t There's no sugar left. | RUN | We have ___ sugar. | run out of
+S Cuenta cómo sería montar un negocio con un amigo. Usa al menos cinco: set up, come up with, find out, run out of, get on with, give up.
+W Correo a un amigo que lo ha dejado con su pareja o ha suspendido: anímale con phrasal verbs (get over, give up, cheer up, work out…) (140-170 palabras).
+
+= 8
+C Learning from mistakes | By the {time} she was thirty, Lena had {been} fired from four jobs. {Although/Though} she was good at her work, she never got {on} with her bosses. In {spite} of this, she didn't give {up}. She set up her own company {so} that nobody could fire her again. {However}, she soon discovered that being the boss wasn't easy either.
+F Remote places | The {inhabitants:INHABIT} of Tristan da Cunha live on one of the most {isolated:ISOLATE} islands on Earth. The {nearest:NEAR} city is more than 2,400 kilometres away. There is no airport, so {visitors:VISIT} arrive by ship after a journey of about a week. Despite the {difficulty:DIFFICULT} of getting there, tourists describe an {incredibly:INCREDIBLE} warm welcome. {Surprisingly:SURPRISE}, few young people express any {desire:DESIRABLE} to leave.
+S ¿Qué ventajas e inconvenientes tiene trabajar para uno mismo? Defiende una postura y responde a un argumento contrario.
+W Artículo para una revista: "A habit that changed my life". Cuenta la historia y da consejos (150-190 palabras).

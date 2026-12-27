@@ -1,0 +1,620 @@
+# C1 | inversion | Inversión: Never have I seen…
+> Para dar énfasis o sonar formal, un adverbio **negativo o restrictivo** va al principio y detrás se invierte el orden, como en una pregunta: *I have never seen this* → ***Never have I seen** this*.
+> Funciona con **never, rarely, seldom, not only, no sooner, hardly, little, under no circumstances, on no account, only then, only when, not until**.
+> Si no hay auxiliar, pon do, does o did: *Rarely **does he** complain*.
+> **Hardly … when**, **No sooner … than**. En condicionales formales: *Had I known* = If I had known; *Should you need* = If you need; *Were I to* = If I were to.
++ Not only did he lie, but he also stole the money. = No solo mintió, sino que además robó el dinero.
++ Hardly had we left when it started to snow. = Apenas nos habíamos ido cuando empezó a nevar.
++ Had I known, I would have come earlier. = De haberlo sabido, habría venido antes.
+! Never I have been so happy. | Never have I been so happy || I have never been so happy | Auxiliar delante del sujeto.
+! Not only she sings, but she also dances. | Not only does she sing, but she also dances | Hace falta *does*.
+g Rarely ___ such a good performance. | have I seen / I have seen / I saw / did I saw | Inversión con auxiliar.
+g No sooner had we sat down ___ the lights went out. | than / when / that / then | *No sooner … than*.
+g Under no circumstances ___ this door. | should you open / you should open / you open / do you opening | Restrictivo: inversión.
+g Only when I got home ___ my mistake. | did I realise / I realised / I did realise / realised I | La inversión va en la parte principal.
+g ___ I known about the strike, I would have driven. | Had / If / Have / Should | *Had I known* = *If I had known*.
+g Little ___ that everyone was watching. | did he know / he knew / knew he / he did know | *Little* + inversión.
+h Not until the next day ___ we hear the news. | did | *Did* + sujeto + verbo.
+h ___ you require assistance, please call reception. | Should | *Should you* = *If you should*.
+f Nunca había visto nada igual. (empieza por Never) | Never [had|have] I seen anything like it || Never [had|have] I seen anything like [that|this]
+f No solo llegó tarde, sino que además se fue pronto. (empieza por Not only) | Not only did [he|she] [arrive|come] late[,|] but [he|she] also left early
+f Apenas había empezado la película cuando se fue la luz. (Hardly) | Hardly had the [film|movie] [started|begun] when the [lights|power|electricity] went [out|off]
+f De haberlo sabido, te habría avisado. (Had) | Had I known[,|] I[ would|'d] have [told|warned|let] you[| know]
+f Bajo ningún concepto debes firmar eso. (Under no circumstances) | Under no circumstances should you sign [that|it|this]
+f Rara vez come fuera. (Rarely) | Rarely does [he|she] eat out
+f Solo entonces entendí lo que pasaba. (Only then) | Only then did I [understand|realise] what was happening || Only then did I [understand|realise] what was going on
+f Si necesitas algo, llámame. (Should) | Should you need anything[,|] [call|phone|ring] me
+p ___ no account should you touch the wires. | On / In / Under | *On no account*.
+p ___ no circumstances will we accept this. | Under / On / In | *Under no circumstances*.
+p ___ no time did he apologise. | At / In / On | *At no time*.
+p He took advantage ___ the situation. | of / from / on | *Take advantage **of***.
+p She has a talent ___ languages. | for / of / with | *Talent **for***.
+v seldom = rara vez = We seldom eat meat.
+v circumstances = circunstancias = Under the circumstances, it was a good result.
+v to undergo = someterse a, sufrir = He had to undergo an operation.
+v scarcely = apenas = There was scarcely any food left.
+v thoroughly = a fondo, completamente = Read the contract thoroughly.
+v breakthrough = avance decisivo = It was a breakthrough in cancer research.
+v to overcome = superar = She managed to overcome her fear.
+v strike = huelga = The train drivers are on strike.
+L An evening at the theatre
+C: I've been reviewing theatre for twenty years, and rarely have I left a building so confused. Not only did the play last four hours, but it was performed almost entirely in the dark.
+C: Hardly had the audience sat down when an actor began throwing bread at the front row. At no point were we told why. Only during the interval did I discover, from a man selling ice cream, that the bread represented time.
+C: And yet I must be fair. In the final scene, a single candle was lit, and the leading actress, who had scarcely spoken all evening, began to sing. Never have I heard a silence like the one that followed. Had I left at the interval, as my husband did, I would have missed the finest five minutes of the year.
+C: So should you go? Under no circumstances if you're hungry. But if you're patient, then yes. Take a coat. And, perhaps, some butter.
+? What confused the critic at first? | The meaning of the bread / The price of the ticket / The language of the play
+? What made the evening worthwhile? | The closing song / The interval / The lighting in Act One
+? What is the critic's overall view? | Mostly hard work, but with a brilliant ending / A complete failure / Perfect from start to finish
+R The day the ice broke
+~ Seldom has a polar expedition gone so wrong and ended so well. In 1914 Ernest Shackleton sailed south with twenty-seven men, hoping to cross Antarctica on foot. Not until they were within a hundred miles of land did the ice close around the ship. For ten months the *Endurance* drifted, trapped, before it was finally crushed.
+~ Little did the outside world know that the crew were camping on floating ice. When it began to break up, they took to three small boats and reached Elephant Island. Only then did Shackleton make his boldest decision: to sail 1,300 kilometres across the worst sea in the world to fetch help.
+~ No sooner had he arrived in South Georgia than he had to climb its unmapped mountains to reach a whaling station. Every one of his men was rescued. Had he reached the Pole, he might be remembered less. In March 2022, the wreck of the *Endurance* was found, remarkably intact, three thousand metres down.
+? What was the original aim? | To cross Antarctica / To map South Georgia / To find a wreck
+? What was Shackleton's boldest decision? | Going for help in a small boat / Camping on the ice / Abandoning his men
+? What does the writer suggest about his fame? | It owes more to the rescue than success would have brought. / It is undeserved. / It began only in 2022.
+t I have never eaten such good food. | EATEN | Never ___ such good food. | have I eaten
+t As soon as he arrived, the phone rang. | SOONER | No ___ than the phone rang. | sooner had he arrived
+t If you need more time, let us know. | SHOULD | ___ more time, let us know. | Should you need / Should you require
+S Cuenta la mejor actuación, partido o concierto que hayas visto, con al menos tres inversiones: Never have I…, Not only did…, Hardly had…
+W Reseña crítica y con estilo de un espectáculo o una película. Usa tres inversiones sin que suenen forzadas (180-220 palabras).
+
+# C1 | participio | Frases de participio: Having finished…
+> Una frase de participio acorta dos acciones con el **mismo sujeto** y suena a inglés escrito cuidado.
+> **-ing** (a la vez o causa): ***Feeling** tired, I went to bed*. **Having + participio** (antes): ***Having finished** my work, I left*. **Participio** (pasiva): ***Built** in 1900, the house needs repairs*.
+> Negativa: ***Not knowing** what to say, he smiled*. También tras conector: *while waiting, after seeing, when asked*.
+> Error típico, el **sujeto colgado**: *Walking down the street, a dog bit me*. Aquí parece que paseaba el perro.
++ Not having any money, we walked home. = Como no teníamos dinero, volvimos andando.
++ Having seen the film, I didn't want to read the book. = Tras haber visto la película, no quise leer el libro.
++ Asked about the money, he refused to answer. = Cuando le preguntaron por el dinero, se negó a contestar.
+! Having not a car, I took the bus. | Not having a car[,|] I took the bus | *Not* delante de *-ing*.
+! Been told the news, she cried. | Having been told the news[,|] she cried || When told the news[,|] she cried || On being told the news[,|] she cried | Pasiva anterior: *having been told*.
+g ___ the exam, she went out to celebrate. | Having passed / Passed / Having pass / To have passed | Acción anterior.
+g ___ from the top of the hill, the village looks tiny. | Seen / Seeing / Having seen / To seeing | El pueblo *es visto*: pasiva.
+g ___ what to do, I called my father. | Not knowing / Knowing not / Not known / Don't knowing | Negativa.
+g He hurt his back while ___ the piano. | moving / moved / to move / having moved | *While* + *-ing*.
+g ___ in simple English, the book is ideal for learners. | Written / Writing / Having written / To write | El libro *está escrito*.
+g ___ by the noise, the baby started to cry. | Frightened / Frightening / Having frightened / To frighten | Pasiva.
+h When ___ (ask) about his age, he always lies. | asked | *When asked*.
+h ___ (live) abroad for years, he spoke four languages. | Having lived | Causa anterior.
+f Al no tener dinero, se quedó en casa. | Not having [any |]money[,|] [he|she] stayed [at |]home || Having no money[,|] [he|she] stayed [at |]home
+f Habiendo terminado el trabajo, se fue a casa. | Having finished [the|his|her] work[,|] [he|she] went home
+f Sintiéndome mal, me acosté. | Feeling [ill|sick|unwell][,|] I went to bed
+f Construido en 1850, el puente aún se usa. | Built in 1850[,|] the bridge is still [in use|used|being used]
+f Se hizo daño jugando al tenis. | [He|She] [hurt|injured] [himself|herself] [while |]playing tennis || [He|She] got hurt [while |]playing tennis
+f Sin saber qué decir, sonrió. | Not knowing what to say[,|] [he|she] smiled
+f Visto desde lejos, parece un castillo. | Seen from [a distance|far away|afar][,|] it looks like a castle
+f Tras haber vivido en Italia, habla bien italiano. | Having lived in Italy[,|] [he|she] speaks [good Italian|Italian well] || After [living|having lived] in Italy[,|] [he|she] speaks [good Italian|Italian well]
+p Judging ___ his accent, he's Scottish. | by / of / on | *Judging **by*** o *from*.
+p ___ arriving, please go to reception. | On / In / At | *On* + *-ing* = al.
+p He was charged ___ theft. | with / of / for | *Charge **with***, pero *accuse of*.
+p The team is made up ___ volunteers. | of / by / with | *Made up **of***.
+p She's an expert ___ tax law. | in / of / at | *Expert **in*** u *on*.
+v fed up with = estar harto de = I'm getting fed up with the rain.
+v reluctant = reacio = He was reluctant to talk about it.
+v overwhelmed = desbordado, abrumado = I felt overwhelmed by the work.
+v to gather = reunir, deducir = People began to gather in the square.
+v stubborn = terco = He's as stubborn as his father.
+v to abandon = abandonar = They had to abandon the car.
+v ashamed = avergonzado = I'm ashamed of what I did.
+v widespread = extendido, generalizado = There is widespread support for the plan.
+L The writer's advice
+A: Having published twelve novels, do you still find it hard to begin?
+B: Terribly. Faced with a blank page, I suddenly remember I have to clean the fridge.
+A: And how do you get past that?
+B: By lying to myself. I say I'm only writing a letter to a friend. Having written a page or two, I forget to be afraid.
+A: Your first book was rejected thirty times.
+B: Thirty-one. Encouraged by my sister, who's extremely stubborn, I sent it out once more. Reading those letters now, I'm rather grateful. They were right about the ending.
+A: You changed it?
+B: Completely. Not wanting to admit it, of course. I told everyone I'd had a dream.
+A: What would you say to someone starting out?
+B: Read a lot, finish things, and don't show your work to anyone while still in love with it.
+? How does she overcome the blank page? | She pretends it isn't a novel. / She cleans the fridge. / She calls her sister.
+? How does she view the rejections now? | They were justified in part. / They were unfair. / They were funny.
+? What is her last piece of advice about? | Waiting before sharing your writing / Writing to a friend / Changing the ending
+R Lost and found in the desert
+~ Taking part in his first desert marathon in 1994, the Italian police officer Mauro Prosperi was in seventh place when a sandstorm hit. Refusing to stop, he kept running for hours. When the wind dropped, there was nobody in sight. He had run in the wrong direction.
+~ Having only half a bottle of water left, he took shelter in an abandoned Muslim shrine, where he survived by eating bats. Convinced that he would die there, he wrote a farewell note to his wife. Then, having decided that he wanted to live, he set off again, walking only at dawn and dusk and licking the dew off the rocks.
+~ Found by a nomad family after nine days, he had lost about sixteen kilos and had crossed into Algeria. Asked whether he would ever run again, he did not hesitate. Four years later he was back at the starting line. Some people, it seems, never learn. Others simply hate leaving things unfinished.
+? What was his first mistake? | Continuing during the storm / Drinking all his water / Leaving the shrine
+? What changed inside the shrine? | He decided to try to survive. / He met a family. / He found water.
+? How did he respond to the experience? | He took part again. / He gave up running. / He moved to Algeria.
+t Because I didn't want to wake her, I left quietly. | WANTING | ___ wake her, I left quietly. | Not wanting to
+t After he had lost his job, he moved to Leeds. | HAVING | ___, he moved to Leeds. | Having lost his job
+t When people see it from above, the island looks like a fish. | SEEN | ___, the island looks like a fish. | Seen from above
+S Cuenta una aventura o un viaje complicado enlazando acciones con participios: Not knowing…, Having missed…, Feeling…
+W Relato breve en estilo literario sobre alguien que se pierde. Usa al menos cinco frases de participio (180-220 palabras).
+
+# C1 | subjuntivo | Suggest, insist y el subjuntivo inglés
+> Tras **suggest, recommend, insist, demand, propose, request**, y tras **it's essential / vital / important that**, se usa la forma base para todas las personas: *I suggest that he **go***. En el habla británica también *should go*.
+> Nunca *suggest **me** to go*. Correcto: *She suggested **that I go*** o *She suggested **going***.
+> Negativa: *They insisted that she **not** be told*. Con *be*: *It's vital that he **be** informed*.
+> Fórmulas fijas: *if need be, be that as it may, so be it, as it were*.
++ I recommend that he see a specialist. = Recomiendo que vea a un especialista.
++ It's essential that everyone be on time. = Es esencial que todos sean puntuales.
++ She suggested we meet at six. = Sugirió que quedáramos a las seis.
+! She suggested me to take the train. | She suggested [that |]I [should |]take the train || She suggested taking the train | *Suggest* no lleva *me to*.
+! The doctor recommended him rests. | The doctor recommended [that |]he [should |]rest | *That* + sujeto + forma base.
+g The judge ordered that he ___ released. | be / is being / to be / will be | Subjuntivo.
+g I suggest ___ a taxi. | that we take / us to take / we to take / to take us | *Suggest that*.
+g It is vital that she ___ this medicine every day. | take / to take / taking / is take | Forma base, sin *-s*.
+g They insisted that the meeting ___ postponed. | not be / not to be / don't be / not being | Negativa: *not* + forma base.
+g My teacher recommended ___ more novels. | reading / me to reading / to reading / read | *Recommend* + *-ing*.
+g The union demanded that wages ___ raised. | be / to be / being / will | Subjuntivo pasivo.
+h It's important that he ___ (know) the truth. | know / should know / knows | Las tres existen; en estilo formal, *know*.
+h We'll sell the car if need ___. | be | Fórmula fija: si hace falta.
+f Sugirió que fuéramos en coche. | [He|She] suggested [that |]we [should |][go by car|drive] || [He|She] suggested [going by car|driving]
+f Te recomiendo que leas este libro. | I recommend [that |]you [should |]read this book || I recommend reading this book || I recommend this book[| to you]
+f Es esencial que llegues a tiempo. | It['s| is] essential [that |]you [should |][be|arrive] on time || It['s| is] essential for you to [be|arrive] on time
+f Insistió en que me quedara a cenar. | [He|She] insisted [that |]I [should |]stay for dinner || [He|She] insisted on me staying for dinner || [He|She] insisted on my staying for dinner
+f El médico recomendó que descansara. | The doctor recommended [that |][I|he|she] [should |]rest
+f Exigieron que se les pagara. | They demanded [that |]they [should |]be paid || They demanded to be paid
+f ¿Qué sugieres que hagamos? | What do you suggest [that |]we [should |]do
+f Propongo que lo dejemos para mañana. | I [suggest|propose] [that |]we [should |]leave it [until|till|for] tomorrow
+p He insisted ___ paying for everything. | on / in / to | *Insist **on***.
+p There's no demand ___ this product. | for / of / to | *Demand **for***.
+p The report is based ___ interviews. | on / in / at | *Based **on***.
+p It is essential ___ our success. | to / of / at | *Essential **to*** o *for*.
+p She objected ___ being called "dear". | to / against / for | *Object **to** + -ing*.
+v to demand = exigir = Customers demand better service.
+v to urge = instar, animar con fuerza = I urge you to reconsider.
+v vital = vital, imprescindible = It's vital that you be there.
+v requirement = requisito = Experience is not a requirement.
+v to ensure = asegurar, garantizar = Please ensure that the door is closed.
+v proposal = propuesta = They rejected our proposal.
+v to outline = resumir, esbozar = Let me outline the plan.
+v guideline = directriz, pauta = Follow the safety guideline on page two.
+L The committee meeting
+A: Right, let's begin. The council has demanded that we reduce our costs by ten per cent. Suggestions?
+B: I propose that we close the library on Mondays. It's the quietest day.
+A: The parents won't like it. They insisted last year that it be open all week.
+B: Then I'd suggest we ask for volunteers. There are plenty of retired teachers around here.
+C: If I may, I'd recommend looking at the heating first. It's on all summer.
+A: All summer? Who's responsible for that?
+C: Nobody, apparently. It's essential that someone be put in charge.
+B: Would you be willing?
+C: I was afraid you'd suggest that.
+A: Excellent. I propose that Martin deal with the heating and that we leave the library as it is. All in favour? Good.
+C: May I ask that this not be mentioned to my wife? I promised her I'd do less this year.
+? Why must they cut spending? | The council requires it. / The library is empty. / The heating is broken.
+? What waste does Martin point out? | Heating used in summer / Too many books / Paid volunteers
+? What does Martin ask for at the end? | Discretion / A salary / More time
+R Should voting be compulsory?
+~ In Australia, the law requires that every adult citizen turn up at a polling station. Those who don't may be fined around twenty dollars. As a result, participation has hardly ever dropped below ninety per cent since 1924. Supporters elsewhere recommend that other democracies follow the example.
+~ Their argument is simple: if only half the population votes, politicians will care about only half the population. It is vital, they insist, that the poor and the young be heard, since these are the groups most likely to stay at home.
+~ Opponents object to being told that a right is a duty. They demand that the freedom not to vote be respected, and warn that people with no interest may tick the first box they see. Some propose a compromise: that ballots include the option "none of the above". It would at least ensure that boredom, too, be counted.
+? What happens to Australians who don't vote? | They may have to pay a small amount. / They lose their right to vote. / Nothing at all.
+? Who benefits most, according to supporters? | Groups that usually vote less / Politicians / Older people
+? What is the tone of the last sentence? | Slightly humorous / Angry / Frightened
+t "Why don't we take a break?" said Paul. | SUGGESTED | Paul ___ a break. | suggested that we take / suggested we take / suggested taking / suggested we should take / suggested that we should take
+t You must be there at nine. | ESSENTIAL | It is ___ there at nine. | essential that you be / essential for you to be / essential you be / essential that you are
+t They wanted us to leave immediately and wouldn't accept a no. | INSISTED | They ___ immediately. | insisted that we leave / insisted we leave / insisted on us leaving / insisted on our leaving
+S Reunión de vecinos: propón tres mejoras para tu edificio con I suggest that…, It's essential that…, I'd recommend… y responde a una objeción.
+W Propuesta (proposal) formal para mejorar tu universidad, club o empresa: situación, tres medidas y conclusión (200-240 palabras, C1 Advanced Part 2).
+
+= 11
+C The power of silence | Rarely {do} we stop to listen to nothing. {Having} spent a week in a monastery, I can confirm that silence is hard work. No {sooner} had I arrived {than} my phone was taken away. It was suggested that I {be/should be} patient. Not {until} the third day {did} I stop reaching for my pocket. Had I {known} how well I would sleep, I would have gone years ago.
+F Climate decisions | The {effectiveness:EFFECT} of climate policy depends on public {acceptance:ACCEPT}. When measures seem {unfair:FAIR}, people resist them, however {reasonable:REASON} they may be. {Researchers:RESEARCH} recommend that governments give clear {explanations:EXPLAIN} before raising prices. {Transparency:TRANSPARENT}, they argue, is not a luxury but a {necessity:NECESSARY}.
+S C1 parte 2: compara dos formas de viajar (sola y en grupo). Especula sobre cómo se siente la gente y por qué la elige.
+W Ensayo C1: tu ciudad tiene dinero para una sola cosa: transporte, vivienda o cultura. Discute dos y decide cuál es más importante (220-260 palabras).
+
+# C1 | pasiva | It is said that… / He is said to…
+> Para informar sin decir quién lo afirma, dos estructuras: **It is said that** *he is rich* = *He **is said to be** rich*. Vale con *say, think, believe, know, expect, report, consider*.
+> Si lo que se cuenta es **anterior**, usa **to have + participio**: *He is believed **to have left** the country*. Si está en curso: *to be living*.
+> En pasado: *He **was thought to be** dead*.
+> Parecidos: **seem / appear to**, **supposedly**, **allegedly**. *Be supposed to* también significa «se supone que debes».
++ She is said to speak ten languages. = Se dice que habla diez idiomas.
++ The painting is believed to have been stolen. = Se cree que el cuadro fue robado.
++ You're supposed to wear a tie. = Se supone que tienes que llevar corbata.
+! It is said that he to be a genius. | It is said that he is a genius || He is said to be a genius | O *that* + frase, o sujeto + *to*.
+! He is believed to leave the country last week. | He is believed to have left the country last week | Anterior: *to have left*.
+g The president is ___ to resign next week. | expected / expecting / expect / been expected | Pasiva de *expect*.
+g The thief is thought ___ through the window. | to have entered / that entered / to entered / having entered | Anterior: *to have* + participio.
+g ___ that the company is in trouble. | It is reported / He is reported / There reports / Is reported | Sujeto vacío *it*.
+g She is said ___ in a castle at the moment. | to be living / to have lived / living / that she lives | En curso.
+g You're not ___ to park here. | supposed / suppose / supposing / supposedly | «Se supone que no».
+g The fire is believed ___ by a cigarette. | to have been caused / to have caused / to be causing / that was caused | Anterior y pasiva.
+h He is known to ___ (have) three passports. | have | *Known to* + verbo.
+h It is widely ___ (believe) that coffee is bad for you. | believed | *It is believed that*.
+f Se dice que es muy rico. | [He|She] is said to be very rich || It['s| is] said that [he|she][ is|'s] very rich
+f Se cree que el ladrón ha huido del país. | The thief is [believed|thought] to have [fled|left|escaped] the country || It is [believed|thought] that the thief has [fled|left] the country
+f Se espera que lleguen mañana. | They are expected to arrive tomorrow || They['re| are] expected tomorrow
+f Se supone que debes llamar antes. | You['re| are] supposed to [call|phone|ring] [first|before|beforehand|in advance]
+f Se sabe que fumar causa cáncer. | Smoking is known to cause cancer || It is known that smoking causes cancer
+f Parece haber un error. | There [seems|appears] to be [a mistake|an error]
+f Se pensaba que la Tierra era plana. | The [Earth|earth] was thought to be flat || It was thought that the [Earth|earth] was flat || The [Earth|earth] was believed to be flat
+f Se dice que el castillo fue construido en un año. | The castle is said to have been built in [a|one] year || It is said that the castle was built in [a|one] year
+p There is no evidence ___ this claim. | for / of it / at | *Evidence **for***.
+p The story was reported ___ the local press. | in / on / at | *In the press*, in the newspaper.
+p The victim died ___ a heart attack. | of / by / for | *Die **of***.
+p Police are looking ___ the case. | into / after / up | *Look **into*** = investigar.
+p He was found guilty ___ fraud. | of / for / with | *Guilty **of***.
+v allegedly = presuntamente = He allegedly stole two million euros.
+v claim = afirmación, afirmar = There's no proof for this claim.
+v to flee = huir = Thousands had to flee their homes.
+v source = fuente = Always check the source.
+v misleading = engañoso = The headline is misleading.
+v so-called = supuesto, así llamado = The so-called expert knew nothing.
+v to spread = extender(se), difundir = Rumours spread quickly.
+v outbreak = brote = There was an outbreak of flu at school.
+L Fact or fake?
+A: On today's programme, three stories. Only one of them is true. Dr Khan, are you ready?
+B: As I'll ever be.
+A: First. Napoleon is said to have been unusually short.
+B: False. He's believed to have been about one metre sixty-eight, which was average for his time. The rumour seems to have been spread by British cartoonists.
+A: Second. The Great Wall of China is supposed to be visible from the Moon.
+B: Also false, although it's been repeated for a century. Astronauts are reported to have looked for it without success, even from much closer.
+A: So the third must be true. Octopuses are known to have three hearts.
+B: That one's correct. Two of them pump blood to the gills. And it's thought that swimming tires them, because the main heart stops while they do it.
+A: So that's why they prefer to crawl!
+B: Exactly. They're considered to be extremely intelligent, so perhaps they know something about exercise that we don't.
+? Where did the rumour about Napoleon come from? | British drawings / His own soldiers / French historians
+? What have astronauts reported? | They couldn't see the wall. / They saw it clearly. / They saw it only from the Moon.
+? Why might octopuses avoid swimming? | It is tiring for them. / It attracts enemies. / They have only two hearts.
+R The village that never slept
+~ Between 2013 and 2016, around 150 people in Kalachi, a village in northern Kazakhstan, fell asleep without warning. Some are reported to have slept for six days. A few woke up believing that they had seen winged horses; others remembered nothing.
+~ At first the villagers were thought to be drinking bad vodka. When children were affected too, that theory was abandoned. Radiation from a nearby uranium mine was then considered to be the cause, but the levels turned out to be normal. Journalists arrived, and the so-called "Sleepy Hollow" became famous.
+~ In 2015 the government announced that the mine, which had been closed for decades, was to blame after all. It is believed to have been releasing carbon monoxide, which reduced the oxygen in the air. Most residents have since been moved. Not everyone is convinced, however. A few are said to have stayed on, claiming they have never slept better.
+? Why was the vodka theory dropped? | Children suffered as well. / The vodka was tested. / Nobody drank in the village.
+? What is the official explanation? | A gas from the old mine / Radiation / A virus
+? What is ironic about the last sentence? | Those who stayed praise their sleep. / Those who left can't sleep. / The mine has reopened.
+t People say that he is a millionaire. | SAID | He ___ a millionaire. | is said to be
+t They think the bird died of hunger. | HAVE | The bird is thought ___ of hunger. | to have died
+t We shouldn't use our phones here. | SUPPOSED | We ___ use our phones here. | aren't supposed to / are not supposed to / 're not supposed to
+S Cuenta dos rumores o leyendas urbanas y di si crees que son ciertos: It is said that…, He is believed to have…
+W Artículo que desmonte un bulo popular: qué se dice, de dónde parece haber salido y qué se sabe de verdad (200-240 palabras).
+
+# C1 | inversion | Énfasis: What I need is…, It was Ana who…
+> Las **cleft sentences** parten la frase para enfocar una parte.
+> **It is/was … who/that**: *It was **Ana** who called* (fue Ana, no otra). **What … is/was**: ***What I need** is a holiday*. **All (that) … is**: *All I want is some peace*.
+> **The thing / the reason / the place** funcionan igual: *The reason (why) I left was the noise*.
+> El auxiliar **do / does / did** refuerza en afirmativa: *I **do** like it! He **did** call*.
+> También *the very* (*the very same day*) y *at all, whatsoever* en negativas: *no doubt whatsoever*.
++ What surprised me was his reaction. = Lo que me sorprendió fue su reacción.
++ It was in Paris that they met. = Fue en París donde se conocieron.
++ I do understand, believe me. = Sí que lo entiendo, créeme.
+! It was in 2010 when I met her. | It was in 2010 that I met her | Tras *it was* + tiempo, lo cuidado es *that*.
+! That I need is time. | What I need is time | «Lo que» = *what*.
+g ___ annoys me is his attitude. | What / That / Which / It | «Lo que».
+g It was my brother ___ broke the window. | who / what / whose / he | Persona enfocada.
+g All I want ___ a bit of silence. | is / are / it is / be | *All* + frase + *is*.
+g I ___ lock the door! I'm absolutely sure. | did / was / have / do | Énfasis en pasado.
+g It wasn't until midnight ___ we got home. | that / when / than / which | *It wasn't until … that*.
+g The reason ___ I'm calling is to apologise. | why / because / for / what | *The reason why*.
+h There's no doubt ___ (en absoluto). | whatsoever / at all | Refuerza la negación.
+h What he did ___ lie to everybody. | was | *What … was* + verbo.
+f Lo que necesito es descansar. | What I need is [to rest|a rest|some rest|rest]
+f Fue mi padre quien me enseñó a conducir. | It was my [father|dad] [who|that] taught me [how |]to drive
+f Lo único que quiero es que seas feliz. | All I want is for you to be happy || The only thing [that |]I want is for you to be happy
+f Lo que no entiendo es por qué mintió. | What I don't understand is why [he|she] lied
+f ¡Sí que me gusta! | I do like it
+f No fue hasta el lunes cuando me enteré. | It wasn't until Monday that I found out
+f La razón por la que me fui fue el dinero. | The reason [why |that |]I left was [the |]money
+f Fue aquí donde nos conocimos. | It was here that we met || This is where we met
+p The two events are linked ___ each other. | to / at / of | *Linked **to*** (o *with*).
+p What matters ___ me is honesty. | to / for / at | *Matter **to***.
+p What I admire ___ her is her patience. | about / of / to | *Admire **about*** alguien.
+p He's obsessed ___ money. | with / of / for | *Obsessed **with***.
+p It had no effect ___ me. | on / in / to | *Effect **on***.
+v whatsoever = en absoluto = There's no reason whatsoever.
+v attitude = actitud = I love your attitude.
+v precisely = precisamente, exactamente = That's precisely what I mean.
+v to matter = importar = It doesn't matter to me.
+v to appreciate = agradecer, apreciar = I really appreciate your help.
+v dignity = dignidad = She lost with great dignity.
+v striking = llamativo = The similarity is striking.
+v to take for granted = dar por sentado = We take clean water for granted.
+L The resignation
+A: So it's true. You're leaving.
+B: I am. What I'd like is to tell the team myself, if you don't mind.
+A: Of course. Is it the money? Because if it is, we can talk.
+B: It isn't the money. It's the hours that are killing me, not the salary.
+A: You did say you were tired. I should have listened.
+B: What finally convinced me was my son. He drew a picture of the family at school, and I wasn't in it.
+A: Oh, Diane.
+B: When I asked him why, he said, "You were at work." It was that very evening that I wrote the letter.
+A: I do understand. More than you think. Look, all I ask is that you stay until March.
+B: February. And I leave at five.
+A: Done. You know, it's people like you that keep this place alive.
+B: Then perhaps what this place needs is fewer meetings.
+? What is Diane's main reason for leaving? | Working too many hours / A low salary / A conflict with the team
+? What made her decide? | Her child's drawing / A better offer / A conversation with her boss
+? What do they agree on? | She'll stay a little longer with shorter days. / She'll stay until March. / She'll get more money.
+R What a kingfisher taught an engineer
+~ It was a bird that solved one of Japan's noisiest problems. In the 1990s, the famous bullet trains were so fast that whenever they left a tunnel, they produced a boom which could be heard four hundred metres away. What the engineers needed was a new shape for the front of the train.
+~ Eiji Nakatsu, who led the project, happened to be a keen birdwatcher. What struck him was the kingfisher, which dives into water at great speed and scarcely makes a splash. The secret lies in its long, narrow beak. It was precisely that beak that his team copied. Not only did the noise drop, but the train also became ten per cent faster and used fifteen per cent less electricity.
+~ This approach is known as biomimicry. All it requires is that we look around before we start inventing. Nature, after all, has been doing research for nearly four billion years. What we take for granted in the garden may be exactly what somebody in a laboratory is looking for.
+? What was the problem with the trains? | Loud noise at tunnel exits / Accidents in tunnels / High ticket prices
+? Which feature was imitated? | A kingfisher's beak / A penguin's feet / An owl's eyes
+? What is biomimicry? | Taking design ideas from nature / Studying birds as a hobby / Making trains quieter
+t I only want some respect. | ALL | ___ some respect. | All I want is
+t Sarah found the solution, not Tim. | WHO | It ___ found the solution, not Tim. | was Sarah who
+t I didn't understand until the end. | UNTIL | It ___ the end that I understood. | was not until / wasn't until
+S Habla de lo que de verdad te importa en un trabajo o en la vida: What matters to me is…, It's … that…, All I want is…
+W Carta al director sobre algo que te indigna de tu ciudad. Usa énfasis con criterio: what, it is… that, do/did (200-240 palabras).
+
+# C1 | matices | Suavizar: tend to, be likely to, be bound to
+> El inglés culto evita afirmar de forma tajante. **Tend to** = soler; **be likely / unlikely to** = es (im)probable que; **be bound to** = seguro que; **may well** = es muy posible.
+> Educación: *I was wondering if you **could**…*, *I'm afraid…*, *It might be worth…*, *Would you mind…?* El pasado pone distancia, no tiempo.
+> Desacuerdo suave: *I see your point, but…*, *I'm not entirely convinced*, *That's not quite how I see it*.
+> **Registro**: no mezcles *gonna* o *a lot of* con *furthermore* y *therefore*. En formal: *many, much, a considerable number of*.
++ Prices tend to rise in summer. = Los precios suelen subir en verano.
++ She's bound to be late. = Seguro que llega tarde.
++ I was wondering if you could help me. = Quería saber si podrías ayudarme.
+! It's probable that he will to come. | He['s| is] likely to come || It's [likely|probable] that he['ll| will] come | *Likely to* + verbo.
+! I am agree, but no totally. | I agree, but not [totally|completely|entirely] || I don't [totally|completely|entirely] agree | *Agree* es verbo.
+g It's ___ to rain. Take a coat. | likely / probably / possible / surely | *Be likely to*.
+g He's so talented that he's ___ to succeed. | bound / bond / sure that / certainly | «Seguro que».
+g Children ___ to copy their parents. | tend / use / likely / bound | «Suelen».
+g I was ___ if you could send me the file. | wondering / wonder / asking me / wondered | Petición muy educada.
+g It might be ___ asking your teacher. | worth / worthy / worthwhile of / worthing | *Be worth* + *-ing*.
+g You may ___ be right. | well / good / much / likely | *May well* = es muy posible.
+h The plan is highly ___ (improbable) to work. | unlikely | *Highly unlikely to*.
+h I'm not ___ convinced. (del todo) | entirely / totally / completely / fully / wholly | Desacuerdo suave.
+f Los precios suelen subir en verano. | Prices tend to [go up|rise|increase] in [the |]summer
+f Seguro que lo descubre. | [He|She]['s| is] bound to find out
+f Es poco probable que ganen. | They['re| are] unlikely to win || It['s| is] unlikely [that |]they['ll| will] win
+f Quería saber si podrías ayudarme. | I was wondering [if|whether] you could help me
+f Me temo que no estoy de acuerdo. | I'm afraid I [don't agree|disagree]
+f Puede que valga la pena intentarlo. | It [might|may|could] be worth [trying|a try|a shot]
+f Entiendo tu punto de vista, pero no lo comparto. | I [see|understand|take] your point[ of view|][,|] but I don't [share it|agree|agree with it]
+f Es muy posible que tengas razón. | You may well be right || You might well be right
+p ___ my opinion, it's a mistake. | In / On / For | *In my opinion*, y *from my point of view*.
+p ___ my point of view, it's fair. | From / In / Under | *From my point of view*.
+p To some ___ , I agree with you. | extent / point of / grade | *To some extent* = hasta cierto punto.
+p I agree with you ___ a certain point. | up to / until / by | *Up to a point*.
+p She has a strong influence ___ him. | on / in / to | *Influence **on***.
+v to tend to = tender a, soler = I tend to wake up early.
+v bound to = seguro que (pasará) = It's bound to happen sooner or later.
+v to some extent = hasta cierto punto = To some extent, it's my fault.
+v arguably = posiblemente, se podría decir que = He's arguably the best player ever.
+v considerable = considerable = It took a considerable amount of time.
+v subtle = sutil = There's a subtle difference between them.
+v blunt = directo, brusco = Sorry to be blunt, but it's awful.
+v to imply = insinuar, implicar = What are you trying to imply?
+L What the British really mean
+A: Welcome back. With me is Sanna, who moved from Finland to Manchester and has written a very funny book about it.
+B: Thank you. Yes, my first year was full of misunderstandings. In Finland, we tend to say what we think.
+A: Whereas we'd rather die.
+B: Exactly! My boss read my first report and said it was "quite interesting". I was so proud. It took me months to learn that it meant "please start again".
+A: Oh dear. And did you ever get it wrong the other way round?
+B: All the time. A neighbour once said, "You must come for dinner some time." So I went. On the Tuesday.
+A: You didn't!
+B: She was very polite about it. They were in their pyjamas.
+A: So are the British dishonest, would you say?
+B: No, I'm not entirely convinced by that. I think you're trying to protect people. To some extent it's rather sweet. But if a doctor says "it might be worth doing another test", I do want to know whether to panic.
+A: And do you?
+B: Always. It's bound to be serious if they sound relaxed.
+? What did "quite interesting" really mean? | The report was poor. / The report was excellent. / The boss was curious.
+? What was Sanna's mistake with the neighbour? | Taking a polite phrase literally / Arriving in pyjamas / Forgetting the dinner
+? How does she judge British politeness? | It's mostly kind, though confusing. / It's dishonest. / It's better than Finnish honesty.
+R The trouble with being certain
+~ In the 1980s, the psychologist Philip Tetlock began asking experts to predict political events. Over nearly twenty years he collected some 28,000 forecasts. On average, the experts did only slightly better than chance. More striking still, the most famous ones, those who tended to appear on television, were likely to be among the worst.
+~ Why? Arguably because audiences reward confidence. A guest who says that a crisis "may well" happen "under certain conditions" is unlikely to be invited back. One who declares that disaster is bound to strike by Christmas makes for better television, and by Christmas nobody remembers.
+~ The best forecasters, whom Tetlock called "foxes", behaved differently. They changed their minds often, used words such as "however", and admitted what they did not know. To some extent this is a matter of language. A person who writes "it seems" rather than "it is" has left a door open, and it is through that door that new information tends to come in.
+? What did Tetlock discover about famous experts? | They predicted worse than others. / They were always right. / They refused to take part.
+? Why do TV programmes prefer confident guests? | They are more entertaining. / They are more accurate. / They cost less.
+? What does the "open door" represent? | Being ready to change your view / Lacking an opinion / Speaking informally
+t He will almost certainly win. | BOUND | He ___ win. | is bound to / 's bound to
+t I don't think they'll agree. | UNLIKELY | They ___. | are unlikely to agree / 're unlikely to agree
+t Could you possibly lend me your notes? | WONDERING | I ___ lend me your notes. | was wondering if you could
+S Debate: "Artificial intelligence will make people less intelligent". Da tu opinión con matices y rebate con educación un argumento contrario.
+W Correo formal rechazando una invitación o una oferta con mucho tacto y proponiendo una alternativa (200-240 palabras).
+
+= 12
+C Second languages | It is often {said/claimed} that bilingual people are more intelligent. They are {thought/believed/said} to be better at ignoring distractions, although recent studies are {not} entirely convinced. {What} is beyond doubt is that learning a language changes the brain. It wasn't {until} quite recently {that} scientists could see this happening. Older learners {tend} to worry that it is too late. They needn't: {all} it takes is time.
+F The art of negotiation | Negotiation is an {unavoidable:AVOID} part of life. The most common {misconception:CONCEPT} is that it requires {aggression:AGGRESSIVE}. In {reality:REAL}, the best negotiators show {flexibility:FLEXIBLE} and ask more questions than they answer. A {willingness:WILLING} to listen is {invaluable:VALUE}. Above all, they avoid {humiliating:HUMILIATE} the other side, since they are likely to meet again.
+S C1 parte 3 y 4: ¿qué influye más en el éxito: talento, suerte, esfuerzo o contactos? Matiza, compara y concluye.
+W Informe C1 sobre el uso del móvil entre jóvenes de tu entorno: datos que has observado, causas probables y recomendaciones (220-260 palabras).
+
+# C1 | condicionales | Condicionales sin if
+> No todo es *if*. **Provided / as long as** = siempre que; **unless** = a menos que; **suppose / supposing** = supón que; **otherwise** = si no; **in case** = por si acaso.
+> **But for** + sustantivo = de no ser por: *But for you, I'd have failed*.
+> **In case** no es *if*: *Take a coat **in case** it rains* (lo llevas ya). Y tras *in case* no se usa *will*.
+> **Even if** (aunque ocurra) no es **even though** (aunque de hecho ocurre). **If it weren't for / hadn't been for** = si no fuera / hubiera sido por.
++ You can go as long as you're back by ten. = Puedes ir siempre que vuelvas antes de las diez.
++ But for the rain, it would have been perfect. = De no ser por la lluvia, habría sido perfecto.
++ Take my number in case you get lost. = Apunta mi número por si te pierdes.
+! Take an umbrella in case it will rain. | Take an umbrella in case it rains | Tras *in case*, presente.
+! I'll go even though it rains tomorrow. | I['ll| will] go even if it rains tomorrow | Hipótesis: *even if*.
+g You can borrow it ___ you give it back. | as long as / unless / in case / even though | «Siempre que».
+g ___ your help, I'd never have finished. | But for / Unless / Provided / In case of | «De no ser por».
+g I'll take some cash in case the machine ___ working. | isn't / won't be / wouldn't be / not | Presente tras *in case*.
+g Leave now; ___ you'll miss it. | otherwise / unless / provided / in case | «Si no».
+g ___ you won a million euros. What would you do? | Suppose / Unless / Provided / Otherwise | «Supón que».
+g If it ___ for my sister, I'd be homeless. | weren't / isn't / hadn't / wouldn't be | *If it weren't for*.
+h I wouldn't do it ___ if you paid me. | even | *Even if* = ni aunque.
+h We'll be fine ___ that nobody panics. | provided / providing | «Siempre y cuando».
+f Puedes venir siempre que no hagas ruido. | You can come as long as you don't make [any |]noise || You can come [provided|providing] [that |]you don't make [any |]noise
+f Llévate un paraguas por si llueve. | Take an umbrella in case it rains
+f De no ser por ti, habría suspendido. | But for you[,|] I[ would|'d] have failed || If it [weren't|wasn't|hadn't been] for you[,|] I[ would|'d] have failed
+f Aunque me lo pidieras, no lo haría. | Even if you asked me[,|] I wouldn't do it || I wouldn't do it even if you asked me
+f Date prisa; si no, perderemos el tren. | Hurry up[;|,|.|] otherwise we['ll| will] miss the train || Hurry up or we['ll| will] miss the train
+f Suponiendo que tengas razón, ¿qué hacemos? | [Supposing|Suppose|Assuming] [that |]you['re| are] right[,|] what [do|should|shall] we do
+f No iré a menos que me inviten. | I [won't|will not] go unless [they invite me|I'm invited|I am invited]
+f Si no fuera por el ruido, me gustaría vivir aquí. | If it [weren't|wasn't] for the noise[,|] I[ would|'d] like to live here || But for the noise[,|] I[ would|'d] like to live here
+p ___ case of fire, use the stairs. | In / On / At | *In case of* + sustantivo.
+p I'll do it ___ one condition. | on / in / at | *On one condition*.
+p ___ the event of rain, the match will be moved. | In / On / At | *In the event of*.
+p He agreed ___ certain conditions. | under / at / by | *Under* (u *on*) *certain conditions*.
+p It's ___ to you whether you accept. | up / on / down | *It's **up** to you*.
+v provided that = siempre que = You can stay, provided that you help.
+v to assume = suponer, dar por hecho = I assume you've eaten.
+v reluctance = reticencia = She agreed with some reluctance.
+v setback = contratiempo = The injury was a serious setback.
+v to compromise = ceder, llegar a un acuerdo = Both sides had to compromise.
+v spare = de repuesto, libre = Have you got a spare key?
+v to rule out = descartar = Doctors want to rule out an infection.
+v feasible = viable = Is the plan feasible?
+L Negotiating a deal
+A: So, we like your design, but the price is higher than we expected.
+B: I could come down a little, provided you pay half in advance.
+A: Half? That's not feasible for us at the moment. What about thirty per cent?
+B: Suppose we said forty, and I included the first year of repairs?
+A: That's interesting. But what if we're not satisfied with the result?
+B: You can cancel at any stage, as long as you let me know in writing.
+A: And in case there are delays?
+B: I'd take five per cent off for every week. But for the holidays in August, I don't expect any.
+A: Hmm. My partner won't agree unless the logo is changed.
+B: Even if I told you it took me three weeks?
+A: Even if. He hates green.
+B: Fine, I can live without the green. Do we have a deal?
+A: On one condition: that I'm the one who tells him.
+? What does the designer want in exchange for a lower price? | Money up front / More time / A longer contract
+? What will happen if the work is late? | The price will go down. / The contract ends. / Nothing.
+? What does the designer give up? | The colour of the logo / Holidays in August / The first year of repairs
+R The seeds at the end of the world
+~ Supposing a disease destroyed the world's wheat, what would we eat? On an Arctic island belonging to Norway, inside a frozen mountain, there is an answer. The Svalbard Global Seed Vault holds more than a million samples of seeds from almost every country, kept at minus eighteen degrees in case the originals are lost.
+~ Even if the electricity failed, the ice would keep them cold for years. Any country may store seeds there free of charge, and nobody else may open its boxes unless it agrees. Politics is left at the door: boxes from North and South Korea stand side by side.
+~ The vault was opened in 2008, and few expected it to be needed so soon. But in 2015 scientists who had fled the war in Syria asked for their seeds back. But for the copies in the mountain, decades of research from Aleppo would have been gone for ever. They planted them, harvested them, and in 2017 returned new ones to the ice, just in case.
+? What is the purpose of the vault? | To keep a backup of the world's seeds / To grow plants in the Arctic / To sell seeds
+? What does the example of the two Koreas show? | Politics plays no part there. / The vault is nearly full. / Only rich countries take part.
+? What happened with the Syrian seeds? | They were used and later replaced. / They were lost. / They were sent to Norway in 2017 for the first time.
+t If you hadn't helped, we would have lost. | BUT | ___, we would have lost. | But for your help / But for you
+t You can go if you finish first. | LONG | You can go ___ finish first. | as long as you
+t I won't sign if they don't change the contract. | UNLESS | I won't sign ___ the contract. | unless they change
+S Negocia en voz alta: pides a tu jefe trabajar desde casa. Ofrece condiciones con provided that, as long as, otherwise, in case, even if.
+W Correo formal negociando las condiciones de un trabajo o de un alquiler. Pon al menos cuatro condiciones sin usar if (220-260 palabras).
+
+# C1 | comparativos | Comparaciones y colocaciones de C1
+> **The more…, the better**: dos comparativos encadenados. *The harder you work, the luckier you get.*
+> Graduar: **far / considerably / slightly / by far**. *It's by far the best. It's slightly more expensive. It's nowhere near as good as…*
+> *Twice as big as, three times as expensive as*. **As … as ever**. **Not so much X as Y** = no tanto X como Y.
+> A este nivel cuentan las **colocaciones**: *make a decision, do research, take a risk, heavy rain, strong coffee, highly unlikely, deeply sorry, bitterly cold, pay attention, raise awareness*.
++ The sooner we leave, the better. = Cuanto antes nos vayamos, mejor.
++ It's nowhere near as easy as it looks. = No es ni de lejos tan fácil como parece.
++ She's by far the best player. = Es con diferencia la mejor jugadora.
+! How more you practise, more you learn. | The more you practise[,|] the more you learn | *The* + comparativo en las dos partes.
+! We must do a decision. | We must make a decision | *Make a decision*.
+g The older I get, ___ I sleep. | the less / less / the fewer / the least | Doble comparativo, incontable.
+g The new model is ___ more expensive than the old one. | considerably / very / highly / by far the | Refuerzo formal.
+g This is ___ the worst film of the year. | by far / far / much more / so far as | Refuerza un superlativo.
+g His flat is twice ___ mine. | as big as / bigger as / as big than / so big than | *Twice as … as*.
+g She has ___ a lot of research on sleep. | done / made / taken / had | *Do research*.
+g It's not so much a job ___ a way of life. | as / than / but / like | *Not so much … as*.
+h You should ___ more attention in class. | pay | *Pay attention*.
+h We're ___ sorry for the inconvenience. (colocación con -ly) | deeply / terribly / extremely / truly / really | *Deeply sorry* es la más natural en formal.
+f Cuanto más leo, más aprendo. | The more I read[,|] the more I learn
+f Cuanto antes, mejor. | The sooner[,|] the better
+f Es con diferencia la mejor solución. | It['s| is] by far the best solution
+f Este piso es el doble de caro que el otro. | This [flat|apartment] is twice as expensive as the other [one|]
+f No es ni de lejos tan difícil como pensaba. | It['s| is] nowhere near as [difficult|hard] as I thought || It['s| is] nothing like as [difficult|hard] as I thought || It[ isn't|'s not] anywhere near as [difficult|hard] as I thought
+f Tomó la decisión de marcharse. | [He|She] made the decision to [leave|go] || [He|She] took the decision to [leave|go]
+f Está ligeramente mejor que ayer. | [He|She|It]['s| is] slightly better than yesterday
+f Cuanta más gente venga, mejor. | The more people [that |who |]come[,|] the better
+p She's superior ___ him in rank. | to / than / of | *Superior **to***, nunca *than*.
+p Compared ___ last year, sales are up. | to / than / at | *Compared **to*** o *with*.
+p This wine is similar ___ the other. | to / than / as | *Similar **to***.
+p The project was a success ___ far. | by / from / at | *By far*.
+p He's ahead ___ his time. | of / to / from | *Ahead **of***.
+v by far = con diferencia = It's by far my favourite.
+v slightly = ligeramente = I'm slightly taller than her.
+v to raise awareness = concienciar = The campaign aims to raise awareness.
+v to take into account = tener en cuenta = You must take the cost into account.
+v bitterly = amargamente, (frío) intensamente = It was bitterly cold.
+v to draw a conclusion = sacar una conclusión = It's too early to draw a conclusion.
+v notorious = tristemente célebre = The area is notorious for its traffic.
+v on the verge of = al borde de = The company is on the verge of collapse.
+L The marathon professor
+A: Professor Lund, your research suggests that slower runners may be better off than faster ones.
+B: Not exactly. What we found is that the benefits rise quickly at first and then level off. Five minutes a day is far better than nothing. Two hours a day isn't nearly as much better as you'd think.
+A: So the more you run, the longer you live, but only up to a point.
+B: Precisely. And you have to take into account that people who run a lot tend to be healthier anyway. It's notoriously hard to draw conclusions.
+A: Do you run yourself?
+B: Badly. I'm by far the slowest in my department.
+A: And what do you say to those who claim they have no time?
+B: I say that it's not so much a question of time as of shoes.
+A: Shoes?
+B: Leave them by the door. The easier it is to start, the more likely you are to do it. It's the same with learning languages, by the way.
+A: Leave the book by the door?
+B: Exactly. Preferably next to the shoes.
+? What did the research show? | Small amounts already bring large benefits. / Only fast running helps. / Running is dangerous.
+? Why is it difficult to be sure about the results? | Runners are often healthier to begin with. / There were too few runners. / The runners lied.
+? What is the point about the shoes? | Making it easy to begin / Buying good equipment / Running at home
+R Faster, higher, stranger
+~ The marathon world record has fallen by almost an hour since 1908. Are today's athletes simply better? The journalist David Epstein has argued that it is not so much the humans who have changed as the conditions. In 1936 Jesse Owens ran the hundred metres on cinders, having dug holes for his feet with a garden tool. On a modern track, analysis suggests, he would have finished surprisingly close to Usain Bolt.
+~ Bodies matter too, of course. The wider the range of people who can take part in sport, the more extreme the champions become. A century ago, coaches believed that an average build was best for everything. Now swimmers have ever longer bodies and marathon runners ever thinner legs.
+~ And then there is the mind. For years, four minutes was considered to be the limit for the mile. In 1954 Roger Bannister broke it; his record lasted just forty-six days. The story is often told to raise awareness of mental barriers. The conclusion to be drawn, however, may be slightly less romantic: he also had two excellent pacemakers.
+? What is Epstein's main point? | Better conditions explain much of the progress. / Modern athletes train less. / Jesse Owens was overrated.
+? How have athletes' bodies changed? | They are more specialised for each sport. / They are all more average. / They are smaller.
+? Why does the writer mention the pacemakers? | To question the purely mental explanation / To criticise Bannister / To explain the rules
+t If you practise more, you'll get better. | THE | The more you practise, ___ get. | the better you will / the better you'll / the better you
+t No other hotel here is nearly as good. | FAR | It is ___ hotel here. | by far the best
+t I thought it would be much harder. | NEAR | It was nowhere ___ I thought. | near as hard as / near as difficult as
+S Compara cómo aprendías inglés hace un año y ahora: considerably, nowhere near, the more… the more…, not so much… as…
+W Ensayo C1: "Success depends more on conditions than on talent." Discute con ejemplos y comparaciones precisas (220-260 palabras).
+
+# C1 | conectores | Estrategia de examen y repaso final
+> **Use of English**: lee el texto entero antes de rellenar. En la Part 4, comprueba tres cosas: palabra clave intacta, máximo de palabras y mismo significado.
+> **Writing**: planifica 5 minutos. Un párrafo, una idea. Enlaza con *Having said that, That being the case, Not only… but also, On balance*.
+> **Listening**: usa el tiempo para subrayar qué cambia entre las opciones. Suelen mencionarlas todas: busca la que responde.
+> **Speaking**: habla **con** tu pareja, no a su lado: *What do you reckon? I'd go along with that, but… Shall we move on to…?* Si no sabes una palabra, descríbela.
++ Having said that, there are some exceptions. = Dicho esto, hay algunas excepciones.
++ On balance, I'd say it's worth it. = En conjunto, diría que merece la pena.
++ I'd go along with that. = Estaría de acuerdo con eso.
+! In conclusion, I'm agree with this idea. | In conclusion, I agree with this idea | *Agree* es verbo hasta el último día.
+! It depends of the situation. | It depends on the situation | *Depend **on***.
+g I like the plan. Having ___ that, it's expensive. | said / told / spoken / say | *Having said that*.
+g ___ balance, the advantages are greater. | On / In / At / By | *On balance*.
+g She speaks as if she ___ everything. | knew / would know / is knowing / had know | *As if* + pasado irreal.
+g I'd rather you ___ me the truth. | told / tell to / will tell / have told | Repaso: *would rather* + pasado.
+g Not until I arrived ___ how big it was. | did I see / I saw / I did see / saw I | Repaso: inversión.
+g He's believed ___ in the 1980s. | to have moved / to move / that he moved / moving | Repaso: *to have* + participio.
+h I look forward to ___ (hear) from you. | hearing | Repaso: *to* preposición.
+h It's high time you ___ (start) looking for a job. | started | Repaso: *it's time* + pasado.
+f Dicho esto, entiendo a los que no están de acuerdo. | Having said that[,|] I understand [those|people] who [don't agree|disagree]
+f Depende de lo que quieras hacer. | It depends on what you want to do
+f Habla como si lo supiera todo. | [He|She] [talks|speaks] as [if|though] [he|she] knew everything
+f Tengo muchas ganas de saber de ti. | I look forward to hearing from you || I'm [really |]looking forward to hearing from you
+f No tendrías que haber venido si estabas enfermo. | You [shouldn't|should not] have come if you were [ill|sick]
+f En cuanto termine el examen, te llamaré. | As soon as I [finish|'ve finished|have finished] the exam[,|] I['ll| will] [call|phone|ring] you || I['ll| will] [call|phone|ring] you as soon as I [finish|'ve finished|have finished] the exam
+f Llevo un año preparándome para esto. | I['ve| have] been preparing for this for a year || I['ve| have] been getting ready for this for a year
+f Si hubiera sabido lo fácil que era, no me habría preocupado. | If I[ had|'d] known how easy it was[,|] I wouldn't have worried || Had I known how easy it was[,|] I wouldn't have worried
+p ___ conclusion, I believe we should act now. | In / On / To | *In conclusion*, pero *to conclude*.
+p ___ a whole, the results are positive. | As / In / On | *As a whole* o *on the whole*.
+p ___ addition, there are cheaper options. | In / On / By | *In addition*.
+p The exam lasts ___ three and four hours. | between / from / among | *Between … and*.
+p I'll be there ___ 9 a.m. sharp on Saturday. | at / in / on | Y para terminar: hora, **at**.
+v on balance = en conjunto, sopesándolo todo = On balance, it was a good year.
+v to stand out = destacar = Your essay needs to stand out.
+v to reckon = creer, calcular (coloquial) = I reckon we'll win.
+v thorough = minucioso = They did a thorough search.
+v to back up = respaldar = Back up your opinion with examples.
+v to rephrase = decir con otras palabras = Let me rephrase the question.
+v accurate = preciso, exacto = Is this information accurate?
+v to live up to = estar a la altura de = The film didn't live up to my expectations.
+L The night before
+A: It's tomorrow! I can't believe it. A whole year of this.
+B: How are you feeling?
+A: Terrified. What if my mind goes blank in the speaking?
+B: It won't. And even if it does, you say, "Let me think about that for a moment." It buys you five seconds and it sounds great.
+A: I keep mixing up "in" and "on". Still!
+B: So does everyone. Had you told me a year ago that you'd be complaining about prepositions in English, I'd have laughed.
+A: That's true. I could hardly order a coffee.
+B: Exactly. Look how far you've come. You've been speaking for five minutes without a mistake.
+A: Have I? Don't tell me that, or I'll start thinking about it.
+B: Right. Have you got everything ready?
+A: Passport, two pencils, water. I'm supposed to be there by half past eight.
+B: Then go to bed. The more you sleep, the better you'll do.
+A: You sound like my teacher.
+B: Good. Call me as soon as you finish.
+? What does the friend suggest for the speaking? | Using a phrase to gain time / Speaking more quickly / Memorising answers
+? What has changed in a year? | The student now speaks with ease. / The student has moved abroad. / The student has stopped worrying.
+? What is the friend's final advice about tonight? | Get some rest / Study prepositions / Check the documents
+R What nobody tells you about fluency
+~ Learners tend to imagine fluency as a door: on one side you struggle, on the other you don't. Those who have been through it describe something closer to a fog that lifts so slowly that you only notice when you look back. One day you realise that you have been watching a film for twenty minutes without reading the subtitles.
+~ Nor does it ever finish. Even native speakers come across words they have never seen, lose their thread and say "you know, the thing". What distinguishes a fluent speaker is not so much the absence of mistakes as the refusal to be stopped by them. They rephrase, they point, they carry on.
+~ An exam can measure some of this, and it is worth taking seriously. But whatever the certificate says, it will describe a single morning. The language itself is what you did on all the other days: fifteen minutes here, fifteen there, most of them unremarkable. Had you skipped any one of them, it would have made no difference whatsoever. Had you skipped them all, you would not be reading this.
+? How does the writer describe becoming fluent? | As a gradual, almost invisible process / As a sudden change / As something only children achieve
+? What characterises fluent speakers? | They keep going despite errors. / They never make mistakes. / They know every word.
+? What is the message of the last paragraph? | Regular small efforts are what count. / Exams are pointless. / Each day of study is decisive.
+t The hotel wasn't as good as we had hoped. | LIVE | The hotel didn't ___ our expectations. | live up to
+t I'd prefer you not to mention it. | RATHER | I'd ___ mention it. | rather you didn't / rather you did not
+t He started studying a year ago and he still studies. | BEEN | He ___ a year. | has been studying for / 's been studying for
+S Simulacro completo: preséntate, cuenta por qué aprendes inglés, compara dos formas de aprender y defiende cuál funciona mejor.
+W Tu año de inglés: cómo empezaste, qué fue lo más difícil, qué habrías hecho de otra manera y qué viene ahora (220-260 palabras).
+
+= 13
+C The last lap | People often ask {what} the hardest part of learning a language is. {On} balance, I'd say it is the middle. At first, {the} more you study, the more you notice. Then progress seems {to} stop. Had I {known} that this was normal, I would {have} worried less. Provided {that} you keep going, it passes. As {long} as you are still making mistakes, you are still learning.
+F Final words | {Consistency:CONSISTENT} beats talent. That may sound like an {exaggeration:EXAGGERATE}, but the evidence is {overwhelming:OVERWHELM}. Those who study in short, {regular:REGULARITY} sessions remember {considerably:CONSIDER} more than those who study {occasionally:OCCASION} for hours. So don't be {discouraged:COURAGE} by a bad day. {Perseverance:PERSEVERE} is, after all, a skill like any other.
+S Simulacro de speaking: dos minutos sin parar sobre un tema que te apasione, y después responde a la pregunta más difícil que te podrían hacer.
+W Simulacro cronometrado de 40 minutos: ensayo de 220-260 palabras sobre "Technology has made us more connected but less close".
