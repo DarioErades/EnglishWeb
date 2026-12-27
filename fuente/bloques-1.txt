@@ -15,12 +15,12 @@ g ___ your brother ___ to the gym every day? | Does ... go / Do ... go / Is ... 
 g This week I ___ from home because the office is closed. | 'm working / work / works / working | Situación temporal.
 h Ana never ___ (eat) meat. | eats | Rutina con *she*: -s.
 h Look! It ___ (snow) outside. | is snowing / 's snowing | *Look!* indica que pasa ahora.
-f Mi hermana trabaja los sábados. | My sister works on Saturdays
-f ¿Qué estás haciendo? | What are you doing
+f Mi hermana trabaja los sábados. | My sister works on Saturdays || My sister works [on|every] Saturday
+f ¿Qué estás haciendo? | What are you doing || What are you up to
 f No me gusta levantarme temprano. | I don't like [getting up|to get up|waking up|to wake up] early
-f Ella siempre llega tarde. | She['s| is] always late || She always [arrives|gets here|comes|gets there] late
+f Ella siempre llega tarde. | She['s| is] always late || She always [arrives|gets here|comes|gets there] late || She always [turns up|gets in|comes in] late
 f Estoy buscando mis llaves. | I'm looking for my keys
-f ¿A qué hora sales de casa? | What time do you leave [home|the house|your house]
+f ¿A qué hora sales de casa? | What time do you leave [home|the house|your house] || [When|At what time] do you leave [home|the house|your house]
 f Este mes estoy leyendo un libro en inglés. | This month I'm reading [a book in English|an English book] || I'm reading [a book in English|an English book] this month
 f Mi padre no come carne. | My [father|dad] [doesn't|does not] eat meat
 p The lesson starts ___ half past four. | at / in / on | Horas: **at**.
@@ -41,7 +41,7 @@ A: Hi, you must be Leo. I'm Kate. Come in!
 B: Thanks. Sorry I'm late. The bus was full, so I walked.
 A: No problem. I'm making some tea. Do you want one?
 B: Yes, please. So, what do you do, Kate?
-A: I'm a nurse. I work nights this month, so I sleep during the day.
+A: I'm a nurse. I'm working nights this month, so I'm sleeping during the day.
 B: Oh, so I shouldn't make noise in the morning.
 A: Exactly. I usually get home at eight and go straight to bed. What about you?
 B: I'm studying engineering, and I play in a band at weekends.
@@ -80,13 +80,13 @@ g How long ___ to get to work? | does it take you / it takes you / do you take i
 g Who are you ___? | talking to / talking / to talking / talk to | La preposición va al final.
 g ___ is it from here to the station? About two kilometres. | How far / How long / How much / How often | Distancia: *how far*.
 h What ___ your sister do? She's a vet. | does | Pregunta por la profesión.
-h How ___ do you train? Three times a week. | often | Frecuencia: *how often*.
+h How ___ do you train? Three times a week. | often / frequently | Frecuencia: *how often*.
 f ¿Dónde trabaja tu padre? | Where does your [father|dad] work
 f ¿Qué hiciste ayer? | What did you do yesterday
-f ¿Cuánto cuesta esto? | How much [does this cost|is this|does it cost|is it]
-f ¿A quién estás esperando? | Who are you waiting for || Whom are you waiting for
-f ¿Quién te dijo eso? | Who told you that || Who said that to you
-f ¿Cuánto tardas en llegar al trabajo? | How long does it take you to [get to|arrive at] work || How long do you take to get to work
+f ¿Cuánto cuesta esto? | How much [does this cost|is this|does it cost|is it] || What['s| is] the price of this || How much is this one
+f ¿A quién estás esperando? | Who are you waiting for || Whom are you waiting for || Who are you expecting
+f ¿Quién te dijo eso? | Who told you that || Who said that to you || Who told you this || Who told that to you
+f ¿Cuánto tardas en llegar al trabajo? | How long does it take you to [get to|arrive at] work || How long do you take to get to work || How long does it take you to [go to|reach] [|your ]work || How long do you take to [arrive at|go to] work || How much time does it take you to get to work || How long does it take to get to work
 f ¿Cómo es tu profesor nuevo? | What['s| is] your new teacher like | *What is … like?* pide una descripción.
 f ¿Por qué no viniste a la fiesta? | Why didn't you come to the party
 p I was born ___ 1998. | in / on / at | Años: **in**.
@@ -148,13 +148,13 @@ g He ___ every morning. | reads the newspaper in bed / reads in bed the newspape
 g ___ two messages for you yesterday. | There were / There was / They were / It had | Plural en pasado.
 h ___ was a problem with the car last week. | There | «Hubo un problema».
 h How far is ___ to the airport? | it | Distancias y tiempo: *it*.
-f Hay demasiado ruido aquí. | There['s| is] too much noise [here|in here]
-f Me gusta mucho la música. | I [like|love] music [very much|a lot] || I really like music || I love music
-f Ayer hizo mucho calor. | It was very hot yesterday || Yesterday it was very hot || It was really hot yesterday
-f A veces voy al trabajo en bici. | Sometimes I [go to work by bike|cycle to work|ride my bike to work] || I sometimes [go to work by bike|cycle to work|ride my bike to work] || I [go to work by bike|cycle to work] sometimes
-f Había mucha gente en la calle. | There were [a lot of|lots of|many] people [in|on] the street
-f Es fácil perderse en esta ciudad. | It['s| is] easy to get lost in this [city|town]
-f Casi nunca vemos la tele. | We hardly ever watch [TV|television] || We almost never watch [TV|television] | *Hardly ever* = casi nunca.
+f Hay demasiado ruido aquí. | There['s| is] too much noise [here|in here] || It['s| is] too noisy [here|in here] || There['s| is] too much noise in this place
+f Me gusta mucho la música. | I [like|love] music [very much|a lot] || I really like music || I love music || I [really love|like] music [so much|lots|] || I'm really into music || I['m| am] very fond of music
+f Ayer hizo mucho calor. | It was very hot yesterday || Yesterday it was very hot || It was really hot yesterday || It was [so|extremely] hot yesterday || Yesterday it was [really|so|extremely] hot || Yesterday was [very|really] hot
+f A veces voy al trabajo en bici. | Sometimes I [go to work by bike|cycle to work|ride my bike to work] || I sometimes [go to work by bike|cycle to work|ride my bike to work] || I [go to work by bike|cycle to work] sometimes || Sometimes I go to work [by bicycle|on my bike|on a bike] || I sometimes go to work [by bicycle|on my bike|on a bike] || I go to work [by bike|by bicycle|on my bike] sometimes || Sometimes I [bike|ride my bike|ride a bike] to work || I sometimes [bike|ride a bike] to work
+f Había mucha gente en la calle. | There were [a lot of|lots of|many] people [in|on] the street || There were [a lot of|lots of|many|so many|plenty of] people [in|on] the [street|streets] || The street was [full of people|very crowded|crowded]
+f Es fácil perderse en esta ciudad. | It['s| is] easy to get lost in this [city|town] || Getting lost in this [city|town] is easy
+f Casi nunca vemos la tele. | We hardly ever watch [TV|television] || We almost never watch [TV|television] || We [hardly ever|almost never|rarely|seldom] watch [the |]TV | *Hardly ever* = casi nunca.
 f Leí un artículo interesante en el tren ayer. | I read an interesting article on the train yesterday || Yesterday I read an interesting article on the train
 p There's some milk ___ the fridge. | in / on / at | Dentro de algo: **in**.
 p Your keys are ___ the table. | on / in / at | Sobre una superficie: **on**.
@@ -198,7 +198,7 @@ S Describe tu casa o tu habitación: qué hay, dónde está cada cosa, qué te g
 W Describe tu barrio a alguien que quiere mudarse allí: qué hay, qué falta y cómo es el ambiente (80 palabras).
 
 = 1
-C Living by the sea | I live {in/near} a small town by the sea. There {are} about six thousand people here in winter, but in summer {it} is very crowded. I usually get up {at} seven and go for a walk on the beach. It {takes} me twenty minutes to get to work by bike. In the evening I {often/usually/sometimes/always} meet my friends. We {don't} have a cinema, but we don't mind. What {do} people do for fun in your town?
+C Living by the sea | I live {in/near} a small town by the sea. There {are} about six thousand people here in winter, but in summer {it} is very crowded. I usually get up {at/around/about/before} seven and go for a walk on the beach. It {takes} me twenty minutes to get to work by bike. In the evening I {often/usually/sometimes/always/normally/generally} meet my friends. We {don't} have a cinema, but we don't mind. What {do} people do for fun in your town?
 F A great teacher | My English teacher is a very {friendly:FRIEND} person. She speaks {slowly:SLOW} and her lessons are always {interesting:INTEREST}. She is an excellent {listener:LISTEN} too. When I started, I was {unhappy:HAPPY} with my level, but now I feel more {confident:CONFIDENCE}. Learning a language isn't {impossible:POSSIBLE}; it just takes time. I {really:REAL} recommend her classes.
 S Habla de tu ciudad durante un minuto: dónde está, qué hay, qué haces allí normalmente y qué está cambiando.
 W Escribe un correo a un amigo inglés que viene a visitarte. Describe tu zona, explica cómo llegar a tu casa y pregúntale tres cosas (100-120 palabras).
@@ -214,21 +214,21 @@ W Escribe un correo a un amigo inglés que viene a visitarte. Describe tu zona, 
 ! I didn't went to class. | I didn't go to class | Tras *didn't*, forma base.
 ! We were went to the beach yesterday. | We went to the beach yesterday | El pasado simple afirmativo no lleva auxiliar.
 g I ___ my leg while I was playing football. | broke / was breaking / breaked / have broken | La acción corta interrumpe.
-g What ___ when the lights went out? | were you doing / did you do / you were doing / was you doing | Acción en marcha en ese momento.
+g A: What ___ when the lights went out? B: I was having a shower. | were you doing / did you do / you were doing / was you doing | La respuesta (*I was having a shower*) cuenta lo que ya estaba en marcha. *What did you do when…?* también es correcto, pero pregunta qué hiciste después: *I lit a candle*.
 g We ___ see the film because the cinema was full. | didn't / weren't / hadn't / don't | Negativa con *did*.
 g She ___ to music, so she didn't hear me. | was listening / listened / were listening / is listening | Estaba en ello.
 g I ___ a wallet in the street this morning. | found / finded / was finding / founded | *Find, found, found*.
 g ___ you enjoy the concert last night? | Did / Were / Have / Was | *Enjoy* es un verbo normal: *did*.
 h They ___ (buy) a new car last month. | bought | *Buy, bought, bought*.
-h While we ___ (wait) for the bus, it started to rain. | were waiting | *While* + continuo.
-f Estaba durmiendo cuando me llamaste. | I was [sleeping|asleep] when you [called|phoned|rang] [me|] || When you [called|phoned|rang] me[,|] I was [sleeping|asleep]
+h While we ___ (wait) for the bus, it started to rain. | were waiting / waited | Con *while*, lo normal es el continuo; *waited* también es correcto.
+f Estaba durmiendo cuando me llamaste. | I was [sleeping|asleep] when you [called|phoned|rang] [me|] || When you [called|phoned|rang] me[,|] I was [sleeping|asleep] || I was [sleeping|asleep] when you gave me a call || When you [called|phoned|rang][,|] I was [sleeping|asleep]
 f No vi a nadie en la playa. | I didn't see [anybody|anyone] [at|on] the beach || I saw [nobody|no one] [at|on] the beach
 f ¿Dónde aprendiste a cocinar? | Where did you learn to cook || Where did you learn how to cook
-f Perdimos el tren porque salimos tarde. | We missed the train because we left [late|too late] | Perder un transporte: *miss*, no *lose*.
-f Mientras ella estudiaba, yo hacía la cena. | While she was studying[,|] I was [making|cooking|preparing] dinner || I was [making|cooking|preparing] dinner while she was studying
-f Hacía sol, así que fuimos a pie. | It was sunny[,|] so we [walked|went on foot]
-f ¿Qué estabas haciendo ayer a las ocho? | What were you doing [yesterday at eight|at eight yesterday|at eight o'clock yesterday|yesterday at eight o'clock]
-f Conocí a mi mejor amigo en el colegio. | I met my best friend [at|in] school || I met my best friend at the school
+f Perdimos el tren porque salimos tarde. | We missed the train because we left [late|too late] || We missed the train because we [set off|went out|left home|left the house] [late|too late] | Perder un transporte: *miss*, no *lose*.
+f Mientras ella estudiaba, yo hacía la cena. | While she was studying[,|] I was [making|cooking|preparing] dinner || I was [making|cooking|preparing] dinner while she was studying || While she was studying[,|] I [made|cooked|prepared] [|the ]dinner || While she was studying[,|] I was [making|cooking|preparing] the dinner || While she studied[,|] I [made|cooked|prepared|was making|was cooking] dinner || I [made|cooked|prepared] dinner while she was studying
+f Hacía sol, así que fuimos a pie. | It was sunny[,|] so we [walked|went on foot] || It was sunny[,|] so we went [there |][on|by] foot || The sun was shining[,|] so we [walked|went on foot]
+f ¿Qué estabas haciendo ayer a las ocho? | What were you doing [yesterday at eight|at eight yesterday|at eight o'clock yesterday|yesterday at eight o'clock] || What were you doing [at 8 o'clock yesterday|yesterday around eight]
+f Conocí a mi mejor amigo en el colegio. | I met my best friend [at|in] school || I met my best friend at the school || I met my best friend [when I was at school|in primary school|at primary school]
 p The accident happened ___ Friday night. | on / in / at | Día + parte del día: **on**.
 p We met ___ a party. | at / in / on | Eventos: **at** a party, at a concert.
 p My grandparents got married ___ the 1960s. | in / on / at | Décadas: **in**.
@@ -280,22 +280,22 @@ W Cuenta tu último viaje o un día que salió mal. Usa pasado simple y continuo
 + I don't think he'll come. = No creo que venga.
 ! I will to call you tomorrow. | I[ will|'ll] call you tomorrow | *Will* + verbo sin *to*.
 ! I think that I don't will pass. | I don't think [|that ]I['ll| will] pass || I think I won't pass | Lo natural es negar *think*.
-g A: We have no bread. B: Don't worry, I ___ some. | 'll get / 'm going to get / get / 'm getting | Lo decides ahora mismo.
-g I've saved enough money. I ___ a motorbike. | 'm going to buy / 'll buy / buy / will to buy | Plan pensado antes.
+g A: Oh no, there's no bread! B: Really? I didn't know. I ___ some right now. | 'll get / 'm going to get / get / 'm getting | Lo decides ahora mismo.
+g I've already decided and I've saved the money: I ___ a motorbike. | 'm going to buy / 'll buy / buy / will to buy | Plan pensado antes.
 g Careful! You ___ that glass. | 're going to drop / will drop / drop / won't drop | Se ve que va a pasar.
 g I promise I ___ anyone. | won't tell / 'm not going to telling / don't tell / not will tell | Promesa: *will* o *won't*.
 g I think our team ___ the final. | will win / wins / is win / winning | Opinión con *I think*.
 g What ___ do when you finish your degree? | are you going to / will you to / do you go to / are you will | Preguntas por un plan.
-h It's cold in here. ___ I close the window? | Shall | Ofrecimiento en pregunta: *Shall I…?*
-h She ___ (not come) to the party because she's going to work that night. | isn't going to come / won't come / is not going to come / will not come | Las dos formas son posibles.
-f Te ayudaré con las maletas. | I['ll| will] help you with [your|the] [bags|suitcases|luggage]
-f Voy a dejar mi trabajo. | I'm going to [quit|leave] my job || I'm going to give up my job
+h It's cold in here. ___ I close the window? | Shall / Should / Can / Could / May | Para ofrecerte, lo típico es *Shall I…?* También valen *should*, *can* y *could*.
+h She ___ (not come) to the party because she's going to work that night. | isn't going to come / won't come / is not going to come / will not come / isn't coming / is not coming | *Isn't going to* si ya estaba decidido; *won't* también es correcto.
+f Te ayudaré con las maletas. | I['ll| will] help you with [your|the] [bags|suitcases|luggage] || I['ll| will] give you a hand with [your|the] [bags|suitcases|luggage] || I['ll| will] help you with [your|the] [cases|baggage]
+f Voy a dejar mi trabajo. | I'm going to [quit|leave] my job || I'm going to give up my job || I'm [quitting|leaving] my job || I'm going to [resign|quit]
 f No creo que llueva mañana. | I don't think it['ll| will] rain tomorrow || I don't think it's going to rain tomorrow
-f ¿Qué vas a hacer este fin de semana? | What are you going to do this weekend || What are you doing this weekend
-f Creo que le va a gustar el regalo. | I think [he|she][ will|'ll] like the [present|gift] || I think [he|she] is going to like the [present|gift]
-f Prometo que no llegaré tarde. | I promise [|that ]I [won't|will not] be late || I promise not to be late || I promise I won't arrive late
-f Mira esas nubes: va a llover. | Look at those clouds[:|,|] it['s| is] going to rain
-f Vale, tomaré la sopa. | OK[,|] I['ll| will] have the soup || All right[,|] I['ll| will] have the soup | En un restaurante decides en el momento: *I'll have…*
+f ¿Qué vas a hacer este fin de semana? | What are you going to do this weekend || What are you doing this weekend || What will you [do|be doing] this weekend || What are your plans for this weekend || What are you going to do at the weekend
+f Creo que le va a gustar el regalo. | I think [he|she][ will|'ll] like the [present|gift] || I think [he|she] is going to like the [present|gift] || I think [that |][he|she|they][ will|'ll] [like|love] the [present|gift] || I think [that |][he's|she's|they're] going to [like|love] the [present|gift]
+f Prometo que no llegaré tarde. | I promise [|that ]I [won't|will not] be late || I promise not to be late || I promise I won't arrive late || I promise that I won't [be|arrive|come] late || I promise not to arrive late || I[ won't|'ll not] be late[,|] I promise
+f Mira esas nubes: va a llover. | Look at those clouds[:|,|] it['s| is] going to rain || Look at [the|these] clouds[,|] it['s| is] going to rain
+f Vale, tomaré la sopa. | OK[,|] I['ll| will] have the soup || All right[,|] I['ll| will] have the soup || [OK|All right|Alright|Fine][,|] I['ll| will] [take|have|get|try] the soup || I'll have the soup then | En un restaurante decides en el momento: *I'll have…*
 p I'll see you ___ Monday morning. | on / in / at | Día + parte del día: **on**.
 p We're going to move house ___ September. | in / on / at | Meses: **in**.
 p I'll be ready ___ five minutes. | in / on / at | «Dentro de»: **in**.
@@ -334,7 +334,7 @@ R Will robots take our jobs?
 ? What worries the less optimistic experts? | The speed of the change / The price of robots / The danger of robots
 ? What is the writer's advice? | Keep learning. / Avoid machines. / Become a doctor.
 t I intend to look for a new flat. | GOING | I ___ for a new flat. | am going to look / 'm going to look
-t I don't plan to buy that car. | NOT | I ___ that car. | am not going to buy / 'm not going to buy
+t I don't plan to buy that car. | NOT | I ___ that car. | am not going to buy / 'm not going to buy / am not planning to buy / am not thinking of buying
 t Do you want me to open the window? | SHALL | ___ the window? | Shall I open
 S Cuenta tres planes que tienes para este año y tres predicciones sobre tu vida dentro de diez años.
 W Escribe tus propósitos para los próximos meses: qué vas a hacer, qué crees que será difícil y qué te prometes (80-100 palabras).
@@ -354,18 +354,18 @@ g Hurry up! The film ___ in ten minutes. | starts / will start to / is go to sta
 g Don't go out until the rain ___. | stops / will stop / is going to stop / stopped | Tras *until*, presente.
 g What time ___ tomorrow? My flight's at nine. | are you leaving / you leave / will you leaving / do you leaving | Plan personal cerrado.
 g Before you ___, turn off the lights. | leave / will leave / are leave / left | Tras *before*, presente.
-h I ___ (see) the dentist at four today. | am seeing / 'm seeing | Cita: presente continuo.
-h When she ___ (finish) her exams, she'll have a holiday. | finishes | Tras *when*, presente.
-f Te llamaré cuando termine. | I['ll| will] [call|phone|ring] you when I['m finished|'m done| finish| have finished] || When I [finish|'ve finished] I'll [call|phone|ring] you
-f Mañana ceno con unos amigos. | [Tomorrow |]I'm having dinner with [some friends|friends|some friends of mine] [|tomorrow] || I'm having dinner tomorrow with some friends
+h I ___ (see) the dentist at four today. | am seeing / 'm seeing / am going to see / 'm going to see | Cita: lo más natural es el presente continuo.
+h When she ___ (finish) her exams, she'll have a holiday. | finishes / has finished | Tras *when*, presente.
+f Te llamaré cuando termine. | I['ll| will] [call|phone|ring] you when I['m finished|'m done| finish| have finished] || When I [finish|'ve finished] I'll [call|phone|ring] you || I['ll| will] give you a call when I [finish|'ve finished|'m done] || When I['m done|'m finished] I'll [call|phone|ring] you
+f Mañana ceno con unos amigos. | [Tomorrow I'm|Tomorrow night I'm] having dinner with [some friends|friends|some friends of mine] || I'm having dinner with [some friends|friends|some friends of mine] tomorrow[| night] || I'm having dinner tomorrow[| night] with [some friends|friends] || [Tomorrow |]I'm going to have dinner with [some friends|friends] || I'm going to have dinner with [some friends|friends] tomorrow
 f El tren sale a las siete y media. | The train [leaves|departs] at [half past seven|seven thirty|7:30|7.30]
-f No saldré hasta que me llames. | I [won't|will not] [go out|leave] until you [call|phone|ring] me
-f En cuanto llegue, te mando un mensaje. | As soon as I [arrive|get there][,|] I['ll| will] [text you|send you a message|message you] || I['ll| will] [text you|send you a message|message you] as soon as I [arrive|get there]
-f ¿Vienes al partido el domingo? | Are you coming to the [match|game] on Sunday
-f Cenaremos antes de que empiece la película. | We['ll| will] have dinner before the [film|movie] starts || We['re| are] having dinner before the film starts
-f Si tengo tiempo, pasaré por tu casa. | If I have time[,|] I['ll| will] [come by|drop by|stop by|pass by|come round to|go to] your [house|place]
+f No saldré hasta que me llames. | I [won't|will not] [go out|leave] until you [call|phone|ring] me || I['m| am] not going [out|to go out|to leave] until you [call|phone|ring] me || I [won't|will not] [go out|leave] until you['ve| have] [called|phoned] me
+f En cuanto llegue, te mando un mensaje. | As soon as I [arrive|get there][,|] I['ll| will] [text you|send you a message|message you] || I['ll| will] [text you|send you a message|message you] as soon as I [arrive|get there] || As soon as I [get here|get home|arrive home|arrive there|'m there][,|] I['ll| will] [text you|send you a message|message you|send you a text] || I['ll| will] [text you|send you a message|message you|send you a text] as soon as I [get here|get home|arrive home|'m there]
+f ¿Vienes al partido el domingo? | Are you coming to the [match|game] on Sunday || Are you [coming|going to come] to the [match|game] [this|on] Sunday || Will you come to the [match|game] on Sunday
+f Cenaremos antes de que empiece la película. | We['ll| will] have dinner before the [film|movie] starts || We['re| are] having dinner before the film starts || We['re| are] going to have dinner before the film [starts|begins] || We['ll| will] have dinner before the film begins || Before the film starts[,|] we['ll| will] have dinner
+f Si tengo tiempo, pasaré por tu casa. | If I have time[,|] I['ll| will] [come by|drop by|stop by|pass by|come round to|go to] your [house|place] || If I have [|the |some ]time[,|] I['ll| will] [come round to|call by|swing by|come over to|drop in at|visit|pop round to] your [house|place] || I['ll| will] [come by|drop by|stop by|pass by|go to] your [house|place] if I have time || If I have time[,|] I['ll| will] [come round|come over|drop by|stop by]
 p My flight is ___ 7.15. | at / in / on | Hora: **at**.
-p I'm meeting Sam ___ the entrance. | at / on / in | Punto de encuentro: **at**.
+p I'm meeting Sam ___ the entrance. | at / on / to | Punto de encuentro: **at**.
 p We're staying ___ a hotel near the airport. | at / on / to | **At** a hotel (también *in*).
 p I'll finish the report ___ Friday at the latest. | by / until / in | «Para el viernes, como tarde»: **by**.
 p The shop is open ___ nine o'clock tonight. | until / by / in | «Hasta»: **until**.
@@ -401,12 +401,12 @@ R A message from Grandma
 ? Why must Olivia call her brother? | To check what kind of cake he is bringing / To tell him the time of the train / To invite him to lunch
 t I'll phone you immediately after I arrive. | SOON | I'll phone you ___ I arrive. | as soon as
 t I have an appointment with the doctor at five. | SEEING | I ___ at five. | am seeing the doctor / 'm seeing the doctor
-t Finish your homework and then you can go out. | UNTIL | You can't go out ___ your homework. | until you finish / until you have finished / until you've finished
+t Finish your homework and then you can go out. | UNTIL | You can't go out ___ your homework. | until you finish / until you have finished / until you've finished / until you have done / until you've done / until you do
 S Repasa tu agenda de la próxima semana en voz alta: citas, entrenamientos, clases. Di qué harás cuando termines cada cosa.
 W Escribe un mensaje a un amigo para quedar: propón día y hora, explica qué tienes esa semana y qué haréis si llueve (80-100 palabras).
 
 = 2
-C The marathon | Last year I {was} living in Dublin when a friend asked me to run a marathon. I {had} never run more than five kilometres before, but I said yes. While I was training, I hurt {my} foot and I {had} to stop for a month. I didn't {give} up, though. This year I am {going} to try again. If everything goes well, I {will/'ll} finish in under four hours. I'll tell you all about it {when/after/once} I get home.
-F A bad flight | Our flight to Edinburgh was a {terrible:TERROR} experience. The {arrival:ARRIVE} time changed twice, and nobody gave us any {information:INFORM}. One {passenger:PASSAGE} became very {angry:ANGER} and shouted at the staff. {Luckily:LUCK}, a {helpful:HELP} assistant found us a hotel. In the end it was a {memorable:MEMORY} trip, but not for the right reasons.
+C The marathon | Last year I {was} living in Dublin when a friend asked me to run a marathon. I {had} never run more than five kilometres before, but I said yes. While I was training, I hurt {my/a} foot and I {had} to stop for a month. I didn't {give} up, though. This year I am {going} to try again. If everything goes well, I {will/'ll/should/might/could/may} finish in under four hours. I'll tell you all about it {when/after/once} I get home.
+F A bad flight | Our flight to Edinburgh was a {terrible/terrifying:TERROR} experience. The {arrival:ARRIVE} time changed twice, and nobody gave us any {information:INFORM}. One {passenger:PASSAGE} became very {angry:ANGER} and shouted at the staff. {Luckily:LUCK}, a {helpful:HELP} assistant found us a hotel. In the end it was a {memorable:MEMORY} trip, but not for the right reasons.
 S Cuenta tu mejor viaje y después el próximo que vas a hacer. Un minuto para cada uno.
 W Escribe una historia que empiece así: "I was walking home when I heard a strange noise." (120 palabras).

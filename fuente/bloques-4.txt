@@ -13,17 +13,17 @@ g They're ___ nice people! | such / so / such a / too | Sustantivo plural: *such
 g The soup is ___ hot to eat. | too / so / enough / such | *Too … to*.
 g He didn't run ___ to win. | fast enough / enough fast / too fast / so fast | *Enough* detrás.
 g I can ___ hear you. Speak up! | hardly / hard / hardness / harder | «Apenas».
-g There was ___ noise that I left. | so much / such / so many / too | Incontable: *so much*.
+g There was ___ noise that I left. | so much / so many / too / very | Incontable: *so much*.
 h It was ___ a boring talk that half the people left. | such | *Such a*.
 h The box was ___ heavy for me to lift. | too | *Too … for … to*.
-f Hacía tanto frío que no salimos. | It was so cold [that |]we didn't go out
-f Es una persona tan amable. | [He|She]['s| is] such a [kind|nice] person
+f Hacía tanto frío que no salimos. | It was so cold [that |]we didn't go out || It was so cold [that |]we [did not go out|stayed in|didn't leave the house]
+f Es una persona tan amable. | [He|She]['s| is] such a [kind|nice] person || [He|She]['s| is] such a [friendly|lovely|nice|kind] person || [He|She]['s| is] so [kind|nice|friendly]
 f Es demasiado tarde para llamarla. | It['s| is] too late to [call|phone|ring] her
-f No soy lo bastante fuerte para levantarlo. | I'm not strong enough to lift it
-f Había tanta gente que no pudimos entrar. | There were so many people [that |]we couldn't get in
-f Apenas la conozco. | I hardly know her || I barely know her
-f Era un problema tan difícil que nadie lo resolvió. | It was such a difficult problem [that |][nobody|no one] solved it
-f ¿Tienes suficiente dinero para el taxi? | Do you have enough money for the taxi || Have you got enough money for the taxi
+f No soy lo bastante fuerte para levantarlo. | I'm not strong enough to lift it || I'm not strong enough to [pick it up|raise it]
+f Había tanta gente que no pudimos entrar. | There were so many people [that |]we couldn't get in || There were so many people [that |]we couldn't [enter|go in|come in] || It was so crowded [that |]we couldn't get in
+f Apenas la conozco. | I hardly know her || I barely know her || I scarcely know her || I don't really know her
+f Era un problema tan difícil que nadie lo resolvió. | It was such a difficult problem [that |][nobody|no one] solved it || It was such a [difficult|hard] problem [that |]nobody [solved|could solve] it || The problem was so [difficult|hard] [that |]nobody [solved|could solve] it
+f ¿Tienes suficiente dinero para el taxi? | Do you have enough money for the taxi || Have you got enough money for the taxi || [Do you have|Have you got] enough money for a taxi || Do you have enough money to pay for the taxi
 p He's responsible ___ the whole team. | for / of / to | *Responsible **for***.
 p She's capable ___ winning. | of / for / to | *Capable **of** + -ing*.
 p I'm not aware ___ any problem. | of / about it / for | *Aware **of***.
@@ -76,22 +76,22 @@ W Reseña de un restaurante o un hotel para una web: qué era tan bueno o tan ma
 + I was about to call you. = Estaba a punto de llamarte.
 ! I will finish it until Friday. | I['ll| will] finish it by Friday || I['ll| will] have finished it by Friday | Plazo: *by*.
 ! This time tomorrow I will fly to Rome. | This time tomorrow I['ll| will] be flying to Rome | En marcha en ese momento.
-g Don't call at nine. We ___ dinner. | 'll be having / 'll have had been / have / 'll having | En marcha a esa hora.
+g Don't call at nine tonight. We ___ dinner. | 'll be having / 'll have had been / had / 'll having | En marcha a esa hora.
 g By the end of the year, I ___ 300 lessons. | 'll have done / 'll be doing / do / 've done | Acabado antes del plazo.
 g ___ you be using the printer this afternoon? | Will / Are / Do / Have | Pregunta educada.
-g In May they ___ married for fifty years. | will have been / will be / are / have been | Duración hasta un momento futuro.
+g In May they ___ married for fifty years. | will have been / were / are / have been | Duración hasta un momento futuro.
 g Quick! The show is ___ start. | about to / due / near to / about | «A punto de».
 g You'll have to finish the report ___ Monday. | by / until / since / during | «Para el lunes».
 h This time tomorrow we'll be ___ (sit) on the plane. | sitting | *Will be* + *-ing*.
 h By the time you arrive, I'll ___ cooked dinner. | have | *Will have* + participio.
-f Mañana a estas horas estaré volando a Londres. | This time tomorrow I['ll| will] be flying to London || Tomorrow at this time I['ll| will] be flying to London
-f Para el viernes habré terminado. | By Friday I['ll| will] have finished || I['ll| will] have finished by Friday
-f ¿Qué estarás haciendo dentro de diez años? | What will you be doing in ten years[|' time]
-f Estaba a punto de salir cuando llamaste. | I was about to [leave|go out] when you [called|phoned|rang]
-f No me llames a las tres: estaré trabajando. | Don't [call|phone|ring] me at three[:|,|.|;] [I'll|I will] be working
-f Cuando llegues, ya me habré ido. | [When|By the time] you [arrive|get here|get there][,|] I['ll| will] have [already |][left|gone][| already]
-f El tren tiene prevista la llegada a las seis. | The train is due [to arrive |]at six
-f En junio llevaré tres años trabajando aquí. | In June I['ll| will] have been working here for three years || In June I['ll| will] have worked here for three years
+f Mañana a estas horas estaré volando a Londres. | This time tomorrow I['ll| will] be flying to London || Tomorrow at this time I['ll| will] be flying to London || [At this time tomorrow|By this time tomorrow] I['ll| will] be flying to London || I['ll| will] be flying to London [this time tomorrow|at this time tomorrow|tomorrow at this time]
+f Para el viernes habré terminado. | By Friday I['ll| will] have finished || I['ll| will] have finished by Friday || By Friday I['ll| will] [be finished|be done|have finished it] || I['ll| will] [be finished|be done] by Friday
+f ¿Qué estarás haciendo dentro de diez años? | What will you be doing in ten years[|' time] || What will you be doing [ten years from now|within ten years] || In ten years[| time][,|] what will you be doing
+f Estaba a punto de salir cuando llamaste. | I was about to [leave|go out] when you [called|phoned|rang] || I was just about to [leave|go out] when you [called|phoned|rang] || When you [called|phoned|rang][,|] I was about to [leave|go out] || I was on the point of leaving when you called
+f No me llames a las tres: estaré trabajando. | Don't [call|phone|ring] me at three[:|,|.|;] [I'll|I will] be working || Don't [call|phone|ring] me at three [because|since|as] [I'll|I will] be [working|at work]
+f Cuando llegues, ya me habré ido. | [When|By the time] you [arrive|get here|get there][,|] I['ll| will] have [already |][left|gone][| already] || [When|By the time] you [arrive|get here|get there|come][,|] I['ll| will] already [have [left|gone]|be gone] || I['ll| will] have [already |][left|gone] [when|by the time] you [arrive|get here] || I['ll| will] already have left [when|by the time] you arrive
+f El tren tiene prevista la llegada a las seis. | The train is due [to arrive |]at six || The train is [scheduled|expected] to arrive at six
+f En junio llevaré tres años trabajando aquí. | In June I['ll| will] have been working here for three years || In June I['ll| will] have worked here for three years || [By|In] June I['ll| will] have [been working|worked] here three years || By June I['ll| will] have [been working|worked] here for three years || I['ll| will] have [been working|worked] here for three years [in|by] June
 p It'll be ready ___ the time you get back. | by / in / at | *By the time*.
 p We'll be there ___ no time. | in / at / on | *In no time* = enseguida.
 p ___ the long run, it will save us money. | In / At / On | *In the long run* = a la larga.
@@ -151,14 +151,14 @@ g I didn't mean ___ you. I'm sorry. | to hurt / hurting / hurt / to hurting | In
 g This shirt needs ___. | ironing / to iron / iron / be ironed | *Need* + *-ing* pasivo.
 h Please remember ___ (turn) off the oven before you leave. | to turn | Tarea pendiente.
 h Taking that job would mean ___ (move) to Leeds. | moving | Implicar.
-f Dejé de comer carne hace dos años. | I [stopped|gave up|quit] eating meat two years ago
-f Paramos a echar gasolina. | We stopped to get [petrol|gas] || We stopped for [petrol|gas] || We stopped to fill up
+f Dejé de comer carne hace dos años. | I [stopped|gave up|quit] eating meat two years ago || Two years ago I [stopped|gave up|quit] eating meat
+f Paramos a echar gasolina. | We stopped to get [petrol|gas] || We stopped for [petrol|gas] || We stopped to fill up || We stopped to [fill up with petrol|fill up the car|fill the tank|get some petrol|put petrol in the car|refuel|buy petrol|put in some petrol]
 f Acuérdate de llamar a tu madre. | Remember to [call|phone|ring] your [mother|mum|mom] || Don't forget to [call|phone|ring] your [mother|mum|mom]
-f No recuerdo haber dicho eso. | I don't remember saying that
+f No recuerdo haber dicho eso. | I don't remember saying that || I [don't|can't] remember [saying|having said] [that|it] || I don't recall saying that
 f Me arrepiento de haber vendido la moto. | I regret [selling|having sold] [the|my] [motorbike|motorcycle|bike]
-f No era mi intención despertarte. | I didn't mean to wake you[| up]
-f Prueba a reiniciar el ordenador. | Try restarting the computer || Try [turning the computer off and on again]
-f Siguió hablando durante una hora. | [He|She] [went on|carried on|kept|kept on|continued] talking for an hour || [He|She] continued to talk for an hour
+f No era mi intención despertarte. | I didn't mean to wake you[| up] || I didn't [intend|want] to wake you[| up] || It wasn't my intention to wake you[| up]
+f Prueba a reiniciar el ordenador. | Try restarting the computer || Try [turning the computer off and on again] || Try [restarting|rebooting] [the|your] computer
+f Siguió hablando durante una hora. | [He|She] [went on|carried on|kept|kept on|continued] talking for an hour || [He|She] continued to talk for an hour || [He|She] [went on|carried on|kept|kept on|continued] [talking|speaking] for [an|one] hour
 p I'm having trouble ___ the new system. | with / of / to | *Trouble **with***.
 p She succeeded ___ passing the exam. | in / on / to | *Succeed **in** + -ing*.
 p They prevented us ___ entering. | from / to / of | *Prevent … **from** + -ing*.
@@ -202,8 +202,8 @@ S Habla de algo que dejaste de hacer y te arrepientes, algo que recuerdas haber 
 W Carta de motivación breve para un voluntariado o un trabajo: qué pretendes conseguir, qué has intentado y qué implicaría para ti (150-190 palabras).
 
 = 9
-C A year without shopping | Two years ago I decided to stop {buying} clothes for twelve months. My wardrobe was {so} full that I couldn't close it, but I still felt I didn't have {enough} to wear. The first month was {such} a difficult one that I almost gave {up}. I remember {standing} outside a shop with my hands in my pockets. By next January I will {have} saved about nine hundred pounds, and I'll {be} spending it on a trip.
-F Artificial intelligence | The rapid {development:DEVELOP} of artificial intelligence has caused both {excitement:EXCITE} and fear. Some experts worry about {unemployment:EMPLOY}, while others say it will improve {productivity:PRODUCT}. What seems {unlikely:LIKE} is that machines will replace human {creativity:CREATE} completely. A computer can write a poem, but its {meaning:MEAN} still depends on the reader. It would be {foolish:FOOL}, however, to ignore the change.
+C A year without shopping | Two years ago I decided to stop {buying/purchasing} clothes for twelve months. My wardrobe was {so} full that I couldn't close it, but I still felt I didn't have {enough/anything/much} to wear. The first month was {such} a difficult one that I almost gave {up/in}. I remember {standing/waiting/being/stopping} outside a shop with my hands in my pockets. By next January I will {have} saved about nine hundred pounds, and I'll {be} spending it on a trip.
+F Artificial intelligence | The rapid {development:DEVELOP} of artificial intelligence has caused both {excitement:EXCITE} and fear. Some experts worry about {unemployment:EMPLOY}, while others say it will improve {productivity/production:PRODUCT}. What seems {unlikely:LIKE} is that machines will replace human {creativity:CREATE} completely. A computer can write a poem, but its {meaning:MEAN} still depends on the reader. It would be {foolish:FOOL}, however, to ignore the change.
 S Presenta dos inventos: uno que nos ha hecho la vida mejor y otro que la ha empeorado. ¿Qué habrá cambiado dentro de veinte años?
 W Informe (report) para tu ayuntamiento sobre las instalaciones deportivas: situación, problemas y dos recomendaciones (150-190 palabras).
 
@@ -215,7 +215,7 @@ W Informe (report) para tu ayuntamiento sobre las instalaciones deportivas: situ
 + I'm going to have my eyes tested. = Voy a hacerme una revisión de la vista.
 + We had our kitchen painted. = Nos pintaron la cocina.
 + I couldn't get the car to start. = No conseguí que el coche arrancara.
-! I cut my hair at the hairdresser's yesterday. | I had my hair cut [at the hairdresser's |]yesterday || I got my hair cut [at the hairdresser's |]yesterday | Lo hizo otra persona.
+! I cut my hair at the hairdresser's yesterday. | I [had|got] my hair cut [at the hairdresser's |]yesterday || I [had|got] my hair cut yesterday at the hairdresser's | Lo hizo otra persona.
 ! I'm going to repair my car in the garage. | I'm going to [have|get] my car repaired[| in the garage| at the garage] | Lo hace el mecánico.
 g I need to ___ before the trip. | have the car checked / have checked the car / have the car check / the car have checked | *Have* + objeto + participio.
 g She ___ her nails done every Friday. | gets / makes / does / lets | *Get* + objeto + participio.
@@ -225,14 +225,14 @@ g He had his wallet ___ on the train. | stolen / steal / robbed / to steal | Alg
 g Where did you ___? It looks great. | have your hair cut / have cut your hair / cut you your hair / have your hair cutting | Lo hizo otro.
 h I must get this watch ___ (repair). | repaired | Participio.
 h I'll have my assistant ___ (send) you the details. | send | *Have* + persona + verbo.
-f Me corté el pelo ayer (en la peluquería). | I [had|got] my hair cut yesterday || Yesterday I [had|got] my hair cut
-f Tengo que llevar el coche a arreglar. | I [have|need] to [have|get] [my|the] car [repaired|fixed]
-f Nos están pintando la casa. | We['re| are] having our house painted || Our house is being painted
-f ¿Dónde te hiciste ese tatuaje? | Where did you [get|have] that tattoo [done|]
-f Me robaron el móvil en el concierto. | I had my [phone|mobile] stolen at the concert || My [phone|mobile] was stolen at the concert
+f Me corté el pelo ayer (en la peluquería). | I [had|got] my hair cut yesterday || Yesterday I [had|got] my hair cut || I [had|got] a haircut yesterday || I [had|got] my hair cut yesterday at the hairdresser's || Yesterday I [had|got] a haircut
+f Tengo que llevar el coche a arreglar. | I [have|need] to [have|get] [my|the] car [repaired|fixed] || I[ have| need|'ve got] to take [my|the] car [to be repaired|to be fixed|to the garage|to the mechanic|to get repaired|to get fixed]
+f Nos están pintando la casa. | We['re| are] having our house painted || Our house is being painted || They['re| are] painting our house || We['re| are] having the house painted || We['re| are] getting [our|the] house painted
+f ¿Dónde te hiciste ese tatuaje? | Where did you [get|have] that tattoo done || Where did you get that tattoo
+f Me robaron el móvil en el concierto. | I had my [phone|mobile] stolen at the concert || My [phone|mobile] was stolen at the concert || I got my [phone|mobile] stolen at the concert || [They|Someone] stole my [phone|mobile] at the concert || At the concert[,|] my [phone|mobile] was stolen
 f Conseguí que mi padre me ayudara. | I got my [father|dad] to help me || I managed to get my [father|dad] to help me
-f Voy a hacerme una revisión de la vista. | I'm going to [have|get] my eyes [tested|checked|examined]
-f Deberías hacer que revisen ese diente. | You should [have|get] that tooth [checked|looked at|seen to]
+f Voy a hacerme una revisión de la vista. | I'm going to [have|get] my eyes [tested|checked|examined] || I'm going to [have|get] an eye [test|exam] || I'm going to [have|get] my [eyesight|sight|vision] [tested|checked]
+f Deberías hacer que revisen ese diente. | You should [have|get] that tooth [checked|looked at|seen to] || You should [have|get] that tooth examined
 p There's something wrong with it; take it ___ the shop. | back to / back in / back | *Take **back to***.
 p The flat is ___ need of repair. | in / on / at | *In need of*.
 p Is this painting ___ sale? | for / in / at | *For sale* = en venta; *on sale* = a la venta o rebajado.
@@ -288,7 +288,7 @@ W Correo de reclamación a una tienda: compraste algo defectuoso, lo llevaste a 
 ! She gave me a good advice. | She gave me [some |]good advice || She gave me a [good |]piece of [good |]advice | *Advice* es incontable.
 g ___ is very important in my family. | Food / The food / A food / Foods the | En general.
 g ___ of my parents can drive, so we go by bus. | Neither / None / Either / Both | Dos personas, negativo.
-g There's ___ hope of finding them now. | little / a little / few / a few | Casi ninguna.
+g It's been three weeks, so sadly there's ___ hope of finding them. | little / a little / few / a few | Casi ninguna.
 g ___ of the people at the party were students. | Most / The most / Most of / Mostly | *Most of the*.
 g The news ___ very good today. | isn't / aren't / haven't / don't | *News* es singular.
 g ___ student has a locker. | Every / All / Both / Most | *Every* + singular.
@@ -296,12 +296,12 @@ h We've made a lot of ___ (progress) this month. | progress | Incontable: sin *-
 h You can sit on ___ side; it doesn't matter which. | either | «Cualquiera de los dos».
 f La vida es corta. | Life is short
 f La mayoría de mis amigos viven aquí. | Most of my friends live here
-f Ninguno de los dos sabe nadar. | Neither of them can swim || Neither of them knows how to swim
-f Tengo algunas ideas. | I[ have|'ve got] [a few|some] ideas
-f Los jóvenes no leen periódicos. | Young people don't read newspapers || The young don't read newspapers
-f ¿Me das un consejo? | [Can|Could|Will|Would] you give me [some|a piece of|a bit of] advice
-f Los dos restaurantes son buenos. | Both restaurants are good || Both of the restaurants are good || The two restaurants are good
-f No queda casi tiempo. | There['s| is] [very |]little time left || There['s| is] hardly any time left
+f Ninguno de los dos sabe nadar. | Neither of them can swim || Neither of them knows how to swim || Neither [can|knows how to] swim || Neither of [the two|the two of them] can swim || Neither one can swim
+f Tengo algunas ideas. | I[ have|'ve got] [a few|some] ideas || I[ have|'ve got] [several|a couple of] ideas
+f Los jóvenes no leen periódicos. | Young people don't read newspapers || The young don't read newspapers || Young people don't read [the newspaper|the newspapers|papers]
+f ¿Me das un consejo? | [Can|Could|Will|Would] you give me [some|a piece of|a bit of] advice || [Can|Could|Will|Would] you give me [advice|any advice|some good advice] || Do you have any advice for me || Can I have some advice
+f Los dos restaurantes son buenos. | Both restaurants are good || Both of the restaurants are good || The two restaurants are good || Both the restaurants are good || Both of them are good restaurants
+f No queda casi tiempo. | There['s| is] [very |]little time left || There['s| is] hardly any time left || There['s| is] [almost no|barely any|scarcely any|not much] time left || There [isn't|is not] much time left || We[ have| have got] hardly any time left
 p She left school ___ sixteen. | at / with / in | Edad: **at**.
 p One ___ ten people is left-handed. | in / of / from | Proporción: *one **in** ten*.
 p He earns 2,000 euros ___ month. | a / the / in | *A month* = al mes.
@@ -361,14 +361,14 @@ g She has written ten novels, ___ I've read. | most of which / most of them / th
 g ___ told you that was lying. | Whoever / Whatever / Who / Whomever is | «Quienquiera».
 g That's the reason ___ I called. | why / for what / because / which | *The reason why*.
 h It was the year in ___ my son was born. | which | Tras preposición, cosa.
-h You can sit ___ you like. All the seats are free. | wherever / where | «Donde quieras».
+h You can sit ___ you like. All the seats are free. | wherever / where / anywhere | «Donde quieras».
 f La gente que espera fuera tiene frío. | The people [waiting|who are waiting|that are waiting] outside are cold
 f Tengo tres primos, dos de los cuales viven en Alemania. | I have three cousins, two of whom live in Germany
 f Haz lo que quieras. | Do [whatever|what] you [want|like]
 f El coche robado anoche era de mi vecino. | The car stolen last night [was my neighbour's|belonged to my neighbour] || The car [that|which] was stolen last night [was my neighbour's|belonged to my neighbour]
-f No me gusta la forma en que me habla. | I don't like the way [that |][he|she] [talks|speaks] to me
-f Ven cuando quieras. | Come whenever you [want|like]
-f ¿Es esa la razón por la que te fuiste? | Is that [the reason |]why you left || Is that the reason you left
+f No me gusta la forma en que me habla. | I don't like the way [that |][he|she] [talks|speaks] to me || I don't like [how|the way in which] [he|she] [talks|speaks] to me
+f Ven cuando quieras. | Come whenever you [want|like] || Come [when|any time|anytime] you [want|like] || You can come whenever you [want|like]
+f ¿Es esa la razón por la que te fuiste? | Is that [the reason |]why you left || Is that the reason you left || Is that the reason [that|for which] you left || Was that [the reason |]why you left
 f La empresa para la que trabajo es francesa. | The company [that |which |]I work for is French || The company for which I work is French
 p The extent ___ which it helps is unclear. | to / in / at | *To the extent*.
 p The speed ___ which it moves is amazing. | at / in / with | *At a speed*.
@@ -392,7 +392,7 @@ C: And please, whatever you do, don't touch the bell. The last person who did is
 ? Who was Margaret Hale? | A nurse who saved many people / The first patient / The architects' sister
 ? What is NOT recommended for people with heart trouble? | Going up the tower / Visiting the café / Seeing the statue
 R The library of unread books
-~ In Brooklyn there is a library containing thousands of sketchbooks drawn by ordinary people. In Vermont there was once another, inspired by a novel, to which anyone could send a book no publisher wanted. And in Norway there is a library whose books nobody can read yet.
+~ For years, Brooklyn had a library containing thousands of sketchbooks drawn by ordinary people. In Vermont there was once another, inspired by a novel, to which anyone could send a book no publisher wanted. And in Norway there is a library whose books nobody can read yet.
 ~ The Future Library, started in 2014 by the Scottish artist Katie Paterson, works like this. Every year a writer is asked to deliver a text, the content of which must be kept secret. The first was by Margaret Atwood. The manuscripts, stored in a wooden room in Oslo, will be printed in 2114 on paper made from trees planted for that purpose.
 ~ None of the people involved in the beginning will be alive. That, says Paterson, is the reason why it matters: it relies on people we will never meet. Whoever opens those books will find messages from a world that believed there would still be readers.
 ? What is special about the Norwegian library? | Its texts can't be read until 2114. / Its books were rejected. / Its books are drawings.
@@ -405,7 +405,7 @@ S Haz de guía turístico de tu ciudad durante un minuto, usando frases reducida
 W Describe un proyecto, asociación o empresa que admires: quién lo fundó, qué implica y por qué es extraordinario (160-190 palabras).
 
 = 10
-C Tattoos | The number {of} people getting tattoos has risen sharply. In some countries, one {in} three adults has at least one, {most} of which are never regretted. Before you have one {done}, however, experts recommend waiting a few months. The artist in {whose} hands you put your skin should be licensed, and {whatever} you do, don't choose a design just because it's fashionable. {Few} people want to have a tattoo removed, but those {who} do say it hurts far more.
+C Tattoos | The number {of} people getting tattoos has risen sharply. In some countries, one {in} three adults has at least one, {most/many} of which are never regretted. Before you have one {done}, however, experts recommend waiting a few months. The artist in {whose} hands you put your skin should be licensed, and {whatever} you do, don't choose a design just because it's fashionable. {Few/Some} people want to have a tattoo removed, but those {who} do say it hurts far more.
 F Job interviews | First {impressions:IMPRESS} matter. In the {majority:MAJOR} of interviews, the decision is made in the first ten minutes. {Employers:EMPLOY} often say that {enthusiasm:ENTHUSIASTIC} is more important than experience. {Preparation:PREPARE} is essential: research the company and practise your answers. Avoid giving {irrelevant:RELEVANT} details or making {critical:CRITIC} comments about your last job. Above all, be {truthful:TRUE}.
 S Speaking parte 3: ¿qué debería hacer una ciudad para atraer a gente joven? Valora vivienda, transporte, ocio, empleo y naturaleza, y elige dos.
 W Reseña de una serie, libro o videojuego para una revista estudiantil: fondo, puntos fuertes y débiles, a quién se lo recomiendas (160-190 palabras).

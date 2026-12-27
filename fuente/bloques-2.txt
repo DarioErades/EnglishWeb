@@ -11,19 +11,19 @@
 g You ___ bring food. There's a restaurant there. | don't have to / mustn't / haven't to / must | No hace falta.
 g Passengers ___ smoke on the plane. | mustn't / don't have to / haven't to / aren't have to | Está prohibido.
 g My brother ___ wear a uniform at work. | has to / have to / must to / is have to | Con *he*: *has to*.
-g We missed the last bus, so we ___ walk home. | had to / must / have to / must have | Obligación en pasado.
+g We missed the last bus last night, so we ___ walk home. | had to / must / have to / must have | Obligación en pasado.
 g ___ you have to work this weekend? | Do / Have / Are / Must | Pregunta con *do*.
 g If you lose your passport, you ___ go to the embassy. | will have to / will must / must to / had to | Futuro: *will have to*.
-h It's a secret. You ___ tell anyone. | mustn't / must not / can't / cannot | Prohibición.
+h It's a secret. You ___ tell anyone. | mustn't / must not / can't / cannot / shouldn't / should not | Prohibición.
 h Tomorrow is a holiday, so I ___ have to get up early. | don't / won't / do not / will not | «No hace falta».
-f Tengo que estudiar esta noche. | I[ have|'ve got] to study tonight || Tonight I have to study
-f No tienes que venir si no quieres. | You don't have to come if you don't want to | Se dice *want **to***.
-f ¿Tenéis que llevar uniforme? | Do you have to wear a uniform
-f Ayer tuve que trabajar hasta las diez. | [Yesterday |]I had to work until ten[| o'clock][| yesterday] || I had to work until ten[| o'clock] yesterday
-f No debes usar el móvil en el examen. | You [mustn't|must not|can't|cannot] use your [phone|mobile|mobile phone] [in|during] the exam
-f Mi madre tiene que ir al médico. | My [mother|mum|mom] [has|'s got] to [go to|see] the [doctor|doctor's]
-f Tendremos que esperar una hora. | We['ll| will] have to wait [for an hour|an hour|one hour|for one hour]
-f ¿Por qué tuviste que irte tan pronto? | Why did you have to [leave|go] so [early|soon]
+f Tengo que estudiar esta noche. | I[ have|'ve got] to study tonight || Tonight I have to study || I [need to|must] study tonight || Tonight I [must|need to] study || Tonight I['ve got| have got] to study
+f No tienes que venir si no quieres. | You don't have to come if you don't want to || You [don't need to|needn't] come if you don't want to || If you don't want to[ come|][,|] you don't have to[ come|] | Se dice *want **to***.
+f ¿Tenéis que llevar uniforme? | Do you have to wear a uniform || Do you [have|need] to wear uniform[|s] || Have you got to wear a uniform || Must you wear a uniform || Do you need to wear a uniform
+f Ayer tuve que trabajar hasta las diez. | Yesterday I had to work [until|till] ten[| o'clock] || I had to work [until|till] ten[| o'clock] yesterday || I had to work yesterday [until|till] ten[| o'clock]
+f No debes usar el móvil en el examen. | You [mustn't|must not|can't|cannot] use your [phone|mobile|mobile phone] [in|during] the exam || You [mustn't|must not|can't|cannot] use [your|the|a] [phone|mobile|mobile phone] [in|during] the [exam|test] || You['re| are] not allowed to use your [phone|mobile|mobile phone] [in|during] the exam
+f Mi madre tiene que ir al médico. | My [mother|mum|mom] [has|'s got] to [go to|see] the [doctor|doctor's] || My [mother|mum] [needs to|must] [go to|see] [the|a] doctor || My [mother|mum] has to see a doctor
+f Tendremos que esperar una hora. | We['ll| will] have to wait [for an hour|an hour|one hour|for one hour] || We['re| are] going to have to wait [an hour|for an hour|one hour]
+f ¿Por qué tuviste que irte tan pronto? | Why did you have to [leave|go] so [early|soon] || Why did you have to [go away|leave|go] so [early|soon|quickly]
 p You have to be ___ the airport two hours before. | at / on / to | Un lugar como punto: **at** the airport.
 p You mustn't talk ___ the exam. | during / while / for | *During* + sustantivo; *while* + frase.
 p I have to finish this ___ the end of the month. | by / until / in | Plazo: **by**.
@@ -60,7 +60,7 @@ R Strange rules around the world
 ? What was the problem with the pigeons? | They damaged buildings. / They attacked tourists. / They were ill.
 ? What does the writer recommend? | Reading a little about the place first / Learning all the laws / Talking to the police
 t It isn't necessary to book a table. | HAVE | You ___ book a table. | don't have to / do not have to
-t Parking here is forbidden. | PARK | You ___ here. | mustn't park / must not park / can't park
+t Parking here is forbidden. | PARK | You ___ here. | mustn't park / must not park / can't park / cannot park / are not allowed to park / aren't allowed to park
 t It was necessary for him to sell his car. | HAD | He ___ his car. | had to sell
 S Explica las normas de tu trabajo, tu equipo o tu universidad: qué tienes que hacer, qué está prohibido y qué no hace falta.
 W Un amigo va a quedarse en tu casa mientras estás fuera. Escríbele qué tiene que hacer, qué no debe hacer y qué no hace falta que haga (100 palabras).
@@ -83,14 +83,14 @@ g You'd ___ take an umbrella. It's going to rain. | better / better to / should 
 g ___ you open the door for me, please? | Could / Should / May / Must | Petición educada.
 h Children ___ eat so much sugar. It's bad for them. | shouldn't / should not | Consejo en negativo.
 h Next year I'll be ___ to drive. | able | *Be able to*.
-f Deberías hablar con tu jefe. | You [should|ought to] [talk|speak] to your boss
-f ¿Podrías repetirlo, por favor? | [Could|Can|Would] you [repeat that|say that again|repeat it] please
+f Deberías hablar con tu jefe. | You [should|ought to] [talk|speak] to your boss || You [should|ought to] [talk|speak] with your boss
+f ¿Podrías repetirlo, por favor? | [Could|Can|Would] you [repeat that|say that again|repeat it] please || [Could|Can|Would] you please [repeat that|say that again|repeat it|say it again] || [Could|Can|Would] you [say it again|repeat that again|repeat] please
 f No deberíamos gastar tanto dinero. | We [shouldn't|should not] spend [so much|that much] money
-f Mi abuelo sabía tocar el piano. | My [grandfather|grandpa|granddad] could play the piano
-f No podré ir a la reunión. | I [won't|will not] be able to [go to|come to|attend|make] the meeting
-f Será mejor que te vayas ya. | You['d| had] better [go|leave] now
+f Mi abuelo sabía tocar el piano. | My [grandfather|grandpa|granddad] could play the piano || My [grandfather|grandpa|granddad] [knew how to|was able to] play the piano || My [grandfather|grandpa|granddad] could play piano
+f No podré ir a la reunión. | I [won't|will not] be able to [go to|come to|attend|make] the meeting || I [won't|will not] be able to be at the meeting || I['m| am] not going to be able to [go to|come to|attend|make] the meeting
+f Será mejor que te vayas ya. | You['d| had] better [go|leave] now || It would be better if you [left|went] now || It['ll| will] be better if you [leave|go] now || You should [go|leave] now
 f ¿Crees que debería comprarlo? | Do you think I should buy it || Do you think that I should buy it
-f Conseguimos encontrar un hotel. | We [managed|were able] to find a hotel
+f Conseguimos encontrar un hotel. | We [managed|were able] to find a hotel || We succeeded in finding a hotel
 p You should put some cream ___ your face. | on / in / at | Superficie: **on**.
 p He was sitting ___ the corner of the room. | in / at / on | Rincón interior: **in**; esquina de la calle: *at* o *on*.
 p There's a bank ___ the corner of the street. | on / in / to | Esquina de la calle: **on** (o *at*).
@@ -152,13 +152,13 @@ g There are only ___ tickets left. Hurry! | a few / a little / few of / much | *
 g We don't have ___ chairs for everybody. | enough / as many / too / plenty | *Enough* + sustantivo.
 h The more you practise, the ___ (good) you get. | better | *The more…, the better…*
 h Today is ___ (hot) than yesterday. | hotter | Se dobla la consonante.
-f Este ejercicio es más difícil que el anterior. | This exercise is [more difficult|harder] than the [last one|previous one|one before]
+f Este ejercicio es más difícil que el anterior. | This exercise is [more difficult|harder] than the [last one|previous one|one before] || This exercise is [more difficult|harder] than the [one before|previous exercise|last exercise|former]
 f Es el mejor restaurante de la ciudad. | It['s| is] the best restaurant in [the city|town|the town]
-f No soy tan rápido como tú. | I'm not as [fast|quick] as you[| are]
-f Hay demasiada gente aquí. | There are too many people [here|in here] | *People* es plural.
-f Necesitamos un poco más de tiempo. | We need a [little|bit] more time
-f Mi hermana es mucho más alta que yo. | My sister is [much|a lot|far] taller than [me|I am]
-f ¿Cuánta gente vino a la fiesta? | How many people [came to|went to] the party
+f No soy tan rápido como tú. | I'm not as [fast|quick] as you[| are] || I['m| am] not so [fast|quick] as you[| are] || You['re| are] [faster|quicker] than [me|I am]
+f Hay demasiada gente aquí. | There are too many people [here|in here] || It['s| is] too crowded [here|in here] | *People* es plural.
+f Necesitamos un poco más de tiempo. | We need a [little|bit] more time || We need a little bit more time || We need some more time
+f Mi hermana es mucho más alta que yo. | My sister is [much|a lot|far] taller than [me|I am] || My sister is [way|a great deal] taller than [me|I am]
+f ¿Cuánta gente vino a la fiesta? | How many people [came to|went to] the party || How many people [attended|were at] the party
 f No tengo suficiente dinero para comprarlo. | I don't have enough money to buy it || I haven't got enough money to buy it
 p It's the tallest building ___ the world. | in / of / on | Superlativo + lugar: **in**.
 p This table is made ___ wood. | of / with / in | Material: *made **of***.
@@ -203,8 +203,8 @@ S Compara dos ciudades, dos deportes o dos trabajos que conozcas bien. ¿Cuál p
 W Compara tu vida ahora con la de hace cinco años: trabajo o estudios, tiempo libre, amigos, dinero (100 palabras).
 
 = 3
-C Learning to drive | When I turned eighteen, I thought driving would be {much/far} easier than it was. In my country you {have} to pass two exams, and the first one is not {as} simple as people say. I {had} to repeat it twice. My brother told me that I {should} practise with him, but he isn't the {most} patient teacher in the world. Now I can drive, although I don't have {enough} money to buy a car. At {least} I have the licence!
-F City or village? | Life in a village is {healthier:HEALTHY} than life in a city, but it isn't always {easier:EASY}. The main {difference:DIFFERENT} is transport: you need a car for everything. On the other hand, people are more {friendly:FRIEND/friendlier} and there is less {pollution:POLLUTE}. My {decision:DECIDE} was to live halfway between the two, and it was the {best:GOOD} idea I've ever had. My only {complaint:COMPLAIN} is the bus timetable.
+C Learning to drive | When I turned eighteen, I thought driving would be {much/far/even} easier than it was. In my country you {have/need} to pass two exams, and the first one is not {as/so} simple as people say. I {had/needed} to repeat it twice. My brother told me that I {should/could/must/can} practise with him, but he isn't the {most} patient teacher in the world. Now I can drive, although I don't have {enough/the} money to buy a car. At {least} I have the licence!
+F City or village? | Life in a village is {healthier:HEALTHY} than life in a city, but it isn't always {easier:EASY}. The main {difference:DIFFERENT} is transport: you need a car for everything. On the other hand, people are more {friendly:FRIEND} and there is less {pollution:POLLUTE}. My {decision:DECIDE} was to live halfway between the two, and it was the {best:GOOD} idea I've ever had. My only {complaint:COMPLAIN} is the bus timetable.
 S ¿Es mejor vivir en una ciudad grande o en un pueblo? Compara, da consejos a alguien que duda y di qué tendría que tener en cuenta.
 W Ensayo breve: "Is it better to do sport alone or in a team?" Da dos razones por cada lado y tu opinión (120-140 palabras).
 
@@ -223,18 +223,18 @@ g When ___ your car? | did you buy / have you bought / you bought / have you buy
 g We ___ three matches so far this season. | have won / won / win / are won | La temporada no ha terminado.
 g She hasn't finished ___. | yet / already / just / still | *Yet* al final en negativa.
 g Shakespeare ___ 37 plays or more. | wrote / has written / has wrote / writes | Ya murió: pasado simple.
-g Have you ___ ridden a horse? | ever / never / yet / once | «Alguna vez».
+g Have you ___ ridden a horse? | ever / yet / ago / since | «Alguna vez».
 h I've ___ (be) to Paris twice. | been | *Been to* = he ido y vuelto.
 h They ___ (leave) ten minutes ago. | left | *Ago* siempre con pasado simple.
 f ¿Has estado alguna vez en Escocia? | Have you ever been to Scotland
-f Todavía no he comido. | I haven't [eaten|had lunch] yet || I still haven't [eaten|had lunch]
-f Acabo de verlo. | I['ve| have] just seen [him|it] || I just saw [him|it]
+f Todavía no he comido. | I haven't [eaten|had lunch] yet || I still haven't [eaten|had lunch] || I haven't [had [|my ]lunch|eaten anything|had anything to eat] yet || I['ve| have] not yet [eaten|had lunch] || I haven't yet eaten || I still haven't eaten anything
+f Acabo de verlo. | I['ve| have] just seen [him|it] || I just saw [him|it] || I['ve| have] just [watched|spotted] [it|him]
 f Ya hemos visto esa película. | We['ve| have] already seen that [film|movie] || We['ve| have] seen that [film|movie] already
 f El año pasado fuimos a Portugal. | Last year we went to Portugal || We went to Portugal last year
-f Nunca he comido tanto. | I['ve| have] never eaten so much
-f ¿Cuándo empezaste a trabajar aquí? | When did you start [working|to work] here
+f Nunca he comido tanto. | I['ve| have] never eaten so much || I['ve| have] never eaten [this|that] much || I['ve| have] never eaten so much food
+f ¿Cuándo empezaste a trabajar aquí? | When did you start [working|to work] here || When did you begin [working|to work] here
 f Este mes he leído dos libros. | I['ve| have] read two books this month || This month I['ve| have] read two books
-p Have you ever been ___ Ireland? | to / in / at | *Been **to*** un sitio.
+p Have you ever been ___ Ireland? | to / at / on | *Been **to*** un sitio.
 p We arrived ___ the hotel at midnight. | at / to / in | *Arrive **at*** un lugar concreto; *in* ciudades y países.
 p She's never been ___ a plane. | on / at / to | Transporte público: **on** a plane, bus, train.
 p He got ___ the car and drove away. | into / on / at | Coche y taxi: *get **into***.
@@ -288,20 +288,20 @@ W Escribe sobre el mejor viaje, concierto o partido de tu vida: qué has vivido,
 ! How long do you know Peter? | How long have you known Peter | Desde el pasado hasta ahora.
 g I ___ Sarah since 2015. | 've known / know / 've been knowing / knew | *Know* no va en continuo.
 g He's been a teacher ___ twenty years. | for / since / during / from | Duración: *for*.
-g You look exhausted! ___? | Have you been running / Did you run / Do you run / Are you run | Actividad reciente con efecto visible.
+g You look exhausted! ___? | Have you been running / Do you run / Are you run / Have you be running | Actividad reciente con efecto visible.
 g We haven't seen them ___ last summer. | since / for / from / until | Punto de inicio: *since*.
 g How long ___ English? | have you been learning / are you learning / do you learn / did you learning | Sigue ahora.
 g I ___ three emails this morning, and it's only nine. | 've written / 've been writing / write / 'm writing | Cantidad terminada: simple.
 h She has been working here ___ March. | since | Inicio.
 h I haven't eaten anything ___ six hours. | for / in | Duración.
-f Vivo en Alicante desde hace dos años. | I['ve| have] [lived|been living] in Alicante for two years
+f Vivo en Alicante desde hace dos años. | I['ve| have] [lived|been living] in Alicante for two years || I['ve| have] [lived|been living] in Alicante for [the last|the past] two years || I['ve| have] been in Alicante for two years
 f ¿Cuánto tiempo llevas estudiando inglés? | How long have you been [studying|learning] English
 f Nos conocemos desde 2010. | We['ve| have] known each other since 2010
-f Lleva lloviendo tres días. | It['s| has] been raining for three days
+f Lleva lloviendo tres días. | It['s| has] been raining for three days || It['s| has] been raining three days || It['s| has] been raining for the [last|past] three days || It['s| has] rained for three days
 f No la veo desde Navidad. | I haven't seen her since Christmas
-f Llevo una hora esperándote. | I['ve| have] been waiting for you for [an hour|one hour] || I['ve| have] been waiting [an hour|one hour] for you
-f Mi hermano tiene ese coche desde hace diez años. | My brother['s| has] had that car for ten years
-f Hace mucho que no juego al tenis. | I haven't played tennis for a long time || I haven't played tennis in a long time || It's been a long time since I [last |]played tennis
+f Llevo una hora esperándote. | I['ve| have] been waiting for you for [an hour|one hour] || I['ve| have] been waiting [an hour|one hour] for you || I['ve| have] been waiting for you an hour || I['ve| have] waited for you for an hour
+f Mi hermano tiene ese coche desde hace diez años. | My brother['s| has] had that car for ten years || My brother has owned that car for ten years
+f Hace mucho que no juego al tenis. | I haven't played tennis for a long time || I haven't played tennis in a long time || It's been a long time since I [last |]played tennis || I haven't played tennis [for|in] ages || I haven't played tennis in a while || It['s| has] been [ages|a while|so long] since I [last |]played tennis || It['s| is] a long time since I [last |]played tennis || I haven't played tennis for so long
 p I've been here ___ nine o'clock. | since / for / from | Inicio: **since**.
 p I've been waiting for you ___ ages. | for / since / in | Duración: **for ages**.
 p We've lived ___ this street all our lives. | in / at / to | Británico: **in** this street.
@@ -310,7 +310,7 @@ p She's been married ___ Tom for ten years. | to / with / of | *Married **to***.
 v for ages = desde hace muchísimo = I haven't seen you for ages!
 v exhausted = agotado = I'm exhausted after the match.
 v recently = recientemente = Have you been to the cinema recently?
-v to grow up = crecer, criarse = I want to grow up near the sea.
+v to grow up = crecer, criarse = Children who grow up near the sea learn to swim early.
 v degree = carrera, grado = She has a degree in biology.
 v to look after = cuidar = Who's looking after the kids?
 v to get used to = acostumbrarse a = You'll get used to the noise.
@@ -337,7 +337,7 @@ R Living on a boat
 ? What happened six years ago? | They moved onto the boat. / They got married. / They bought a flat in Milan.
 ? What do we learn about their fishing? | They're not very good at it yet. / They sell what they catch. / They have stopped doing it.
 ? What is their secret? | They may sail across the Atlantic. / They want to sell the boat. / They miss their old life.
-t I started working here in May. | SINCE | I ___ May. | have worked here since / 've worked here since / have been here since / 've been here since
+t I started working here in May. | SINCE | I ___ May. | have worked here since / 've worked here since / have been working here since / 've been working here since / have been here since / 've been here since
 t It started raining two hours ago and it's still raining. | BEEN | It ___ two hours. | has been raining for / 's been raining for
 t I last played chess in 2018. | PLAYED | I ___ since 2018. | haven't played chess / have not played chess
 S Di cuánto tiempo llevas con tus aficiones, amigos, trabajo o estudios, y qué has estado haciendo últimamente.
@@ -359,16 +359,16 @@ g I'd learn Japanese if I ___ more time. | had / have / would have / 'll have | 
 g You won't get fit ___ you train. | unless / if / when / without | «A menos que».
 g What ___ if you saw a ghost? | would you do / will you do / did you do / do you do | Imaginario.
 g If we leave now, we ___ the traffic. | 'll avoid / avoided / 'd avoided / avoiding | Resultado real.
-h If I lived near the sea, I ___ (swim) every day. | would swim / 'd swim | Imaginario.
+h If I lived near the sea, I ___ (swim) every day. | would swim / 'd swim / could swim | Imaginario.
 h If you ___ (see) Marta tomorrow, tell her to call me. | see | Real: presente.
 f Si llueve, nos quedaremos en casa. | If it rains[,|] we['ll| will] stay [at home|home|in] || We['ll| will] stay [at home|home|in] if it rains
-f Si tuviera coche, te llevaría. | If I had a car[,|] I[ would|'d] [take you|drive you|give you a lift] || I[ would|'d] [take you|drive you|give you a lift] if I had a car
-f Yo que tú, no lo haría. | If I were you[,|] I [wouldn't|would not] do it || If I were you[,|] I [wouldn't|would not] do that
+f Si tuviera coche, te llevaría. | If I had a car[,|] I[ would|'d] [take you|drive you|give you a lift] || I[ would|'d] [take you|drive you|give you a lift] if I had a car || If I had a car[,|] I[ would|'d] [give you a ride|take you there|pick you up|drive you there]
+f Yo que tú, no lo haría. | If I were you[,|] I [wouldn't|would not] do it || If I were you[,|] I [wouldn't|would not] do that || If I was you[,|] I [wouldn't|would not] do [it|that] || I [wouldn't|would not] do [it|that] if I [were|was] you || In your [place|shoes|position][,|] I [wouldn't|would not] do [it|that]
 f ¿Qué harías si ganaras la lotería? | What would you do if you won the lottery || If you won the lottery[,|] what would you do
-f Si estudias un poco cada día, aprobarás. | If you study a [little|bit] every day[,|] you['ll| will] pass || You['ll| will] pass if you study a [little|bit] every day
-f No iré a menos que vengas conmigo. | I [won't|will not] go unless you come with me
+f Si estudias un poco cada día, aprobarás. | If you study a [little|bit] every day[,|] you['ll| will] pass || You['ll| will] pass if you study a [little|bit] every day || If you study a [little|bit] [each day|daily][,|] you['ll| will] pass || If you study a little bit every day[,|] you['ll| will] pass || If you study a [little|bit] every day[,|] you['ll| will] pass the [exam|test]
+f No iré a menos que vengas conmigo. | I [won't|will not] go unless you come with me || I['m| am] not going unless you come with me || Unless you come with me[,|] I [won't|will not] go || I [won't|will not] go if you don't come with me
 f Si supiera su número, la llamaría. | If I knew her number[,|] I[ would|'d] [call|phone|ring] her || I[ would|'d] [call|phone|ring] her if I knew her number
-f Si no te das prisa, perderás el autobús. | If you don't hurry[| up][,|] you['ll| will] miss the bus || You['ll| will] miss the bus if you don't hurry[| up] || Unless you hurry[| up][,|] you['ll| will] miss the bus
+f Si no te das prisa, perderás el autobús. | If you don't hurry[| up][,|] you['ll| will] miss the bus || You['ll| will] miss the bus if you don't hurry[| up] || Unless you hurry[| up][,|] you['ll| will] miss the bus || If you don't hurry[| up][,|] you['re| are] going to miss the bus
 p If I were ___ charge, things would be different. | in / on / at | *In charge* = al mando.
 p I'd go by train or ___ foot. | on / by / in | **On foot**, pero *by car, by train*.
 p If you're ___ a hurry, take a taxi. | in / on / at | *In a hurry* = con prisa.
@@ -412,7 +412,7 @@ S ¿Qué harías si tuvieras un año libre y dinero suficiente? ¿Y qué harás 
 W Un amigo no sabe si dejar su trabajo para viajar un año. Escríbele qué harías tú y qué pasará si se va o si se queda (120 palabras).
 
 = 4
-C A second chance | I have {been} learning the violin {since} I was thirty-five. People sometimes ask me why I didn't start earlier. The truth is that I {had} never thought about it until I went to a concert with my daughter. I haven't become a great musician {yet}, but I have {already} played in public twice. If I {were/was} younger, I would practise more. My teacher says that {if} I play for twenty minutes a day, I {will/'ll} be able to join an orchestra next year.
+C A second chance | I have {been} learning the violin {since} I was thirty-five. People sometimes ask me why I didn't start earlier. The truth is that I {had} never thought about it until I went to a concert with my daughter. I haven't become a great musician {yet}, but I have {already/now/even} played in public twice. If I {were/was} younger, I would practise more. My teacher says that {if} I play for twenty minutes a day, I {will/'ll/should/might/may} be able to join an orchestra next year.
 F Voluntary work | Have you ever done any voluntary work? It's a {wonderful:WONDER} way to learn new skills. Last year I helped at a {competition:COMPETE} for young {scientists:SCIENCE}. It was {tiring:TIRE}, but the {organisers:ORGANISE} were very kind. If you want to improve your {knowledge:KNOW} of the world, I would {strongly:STRONG} recommend it. You won't earn money, but the {friendship:FRIEND} of other volunteers is worth more.
 S ¿Has cambiado mucho en los últimos cinco años? Cuenta qué has hecho, desde cuándo haces ciertas cosas y qué harías distinto si pudieras.
 W Correo a un amigo inglés que te pregunta por tu vida y te pide consejo sobre dónde vivir en España (140 palabras, estilo B2 First Part 2).
@@ -434,15 +434,15 @@ g She passed the exam, ___ surprised everyone. | which / that / what / it | Se r
 g This is the song ___ about. | I told you / that I told you it / which I told / who I told you | Objeto omitido.
 g My car, ___ is ten years old, still works perfectly. | which / that / who / what | Entre comas no vale *that*.
 h ___ I like most about him is his honesty. | What | «Lo que» = *what*.
-h I'll never forget the day ___ we met. | when / that | Tiempo.
-f El hombre que vive al lado es médico. | The man [who|that] lives next door is a doctor
-f Esa es la chica de la que te hablé. | That['s| is] the girl [who|that|] I told you about
-f El libro que me prestaste es muy bueno. | The book [that|which|] you lent me is [very|really] good
-f No entiendo lo que dices. | I don't understand what you['re| are] saying || I don't understand what you say
+h I'll never forget the day ___ we met. | when / that / on which | Tiempo.
+f El hombre que vive al lado es médico. | The man [who|that] lives next door is a doctor || The man next door is a doctor || The man living next door is a doctor || The man [who|that] lives next to [me|us] is a doctor
+f Esa es la chica de la que te hablé. | That['s| is] the girl [who|that|] I told you about || That['s| is] the girl [who |that |]I [talked|spoke] to you about || That['s| is] the girl I was telling you about || That['s| is] the girl about whom I told you || She['s| is] the girl [who |that |]I told you about
+f El libro que me prestaste es muy bueno. | The book [that|which|] you lent me is [very|really] good || The book [that|which|] you lent to me is [very|really] good || The book [that|which|] you lent me is great
+f No entiendo lo que dices. | I don't understand what you['re| are] saying || I don't understand what you say || I don't [understand|get] what you mean || I can't understand what you['re| are] saying
 f Tengo una amiga cuya hermana vive en Canadá. | I have a friend whose sister lives in Canada
 f El pueblo donde crecí es muy pequeño. | The [village|town] where I grew up is very small || The [village|town] [that|which|] I grew up in is very small
-f Llegó tarde, lo cual no me sorprendió. | [He|She] [arrived|was|came] late, which didn't surprise me
-f ¿Conoces a alguien que hable ruso? | Do you know [anyone|anybody|someone|somebody] [who|that] speaks Russian
+f Llegó tarde, lo cual no me sorprendió. | [He|She] [arrived|was|came] late, which didn't surprise me || [He|She] [got here|got there|turned up|showed up] late, which didn't surprise me || [He|She] [arrived|was|came] late, which was no surprise to me
+f ¿Conoces a alguien que hable ruso? | Do you know [anyone|anybody|someone|somebody] [who|that] speaks Russian || Do you know [anyone|someone] [who|that] can speak Russian || Do you know [anyone|someone] who['s| is] able to speak Russian
 p The woman I was talking ___ is my boss. | to / at / with her | La preposición se queda al final.
 p That's the company I work ___. | for / in it / to | *Work **for*** una empresa.
 p There's a small garden ___ the back of the house. | at / on / to | **At the back** of.
@@ -503,14 +503,14 @@ g She avoided ___ my question. | answering / to answer / answer / to answering |
 g I'm calling ___ about the job. | to ask / for ask / for to ask / asking to | Finalidad.
 h I can't stand ___ (wait) in queues. | waiting | *Can't stand* + *-ing*.
 h They promised ___ (come) early. | to come | *Promise to*.
-f Quiero aprender a tocar la guitarra. | I want to learn [how |]to play the guitar
-f Estoy pensando en cambiar de trabajo. | I'm thinking [of|about] changing [jobs|my job|job]
-f Gracias por venir. | [Thanks|Thank you] for coming
-f Es difícil encontrar aparcamiento. | It['s| is] [difficult|hard] to find [parking|a parking space|somewhere to park] || Finding [parking|a parking space] is [difficult|hard]
-f Dejó de fumar el año pasado. | [He|She] [stopped|quit|gave up] smoking last year || Last year [he|she] [stopped|quit|gave up] smoking
-f Fui al supermercado a comprar fruta. | I went to the supermarket to [buy|get] [some |]fruit
-f Tengo muchas ganas de verte. | I'm [really |]looking forward to seeing you || I can't wait to see you
-f ¿Te importaría cerrar la puerta? | [Would|Do] you mind closing the door || [Would|Do] you mind shutting the door
+f Quiero aprender a tocar la guitarra. | I want to learn [how |]to play the guitar || I want to learn [how |]to play guitar
+f Estoy pensando en cambiar de trabajo. | I'm thinking [of|about] changing [jobs|my job|job] || I'm thinking [of|about] [getting|finding|looking for] [a new|another] job
+f Gracias por venir. | [Thanks|Thank you] for coming || [Thanks|Thank you] [so much|very much|a lot] for coming
+f Es difícil encontrar aparcamiento. | It['s| is] [difficult|hard] to find [parking|a parking space|somewhere to park] || Finding [parking|a parking space] is [difficult|hard] || It['s| is] [difficult|hard] to [park|find a place to park|find a parking spot|find a parking place|find a car park]
+f Dejó de fumar el año pasado. | [He|She] [stopped|quit|gave up] smoking last year || Last year [he|she] [stopped|quit|gave up] smoking || [He|She] quit smoking last year
+f Fui al supermercado a comprar fruta. | I went to the supermarket to [buy|get] [some |]fruit || I went to the supermarket [to get|to buy|for] some fruit || I went to the supermarket for fruit
+f Tengo muchas ganas de verte. | I'm [really |]looking forward to seeing you || I can't wait to see you || I'm [so|very much] looking forward to seeing you || I look forward to seeing you || I really want to see you || I'm [dying|really excited|excited] to see you
+f ¿Te importaría cerrar la puerta? | [Would|Do] you mind closing the door || [Would|Do] you mind shutting the door || [Would|Do] you mind [closing|shutting] the door please
 p I'm not very good ___ remembering names. | at / in / for | *Good **at** + -ing*.
 p She apologised ___ being late. | for / of / about | *Apologise **for***.
 p He's thinking ___ moving to Dublin. | of / in / on | *Think **of*** o *about*, nunca *in*.
@@ -572,11 +572,11 @@ h Remind me ___ (call) the bank tomorrow. | to call | *Remind* + persona + *to*.
 h That song always makes me ___ (cry). | cry | *Make* sin *to*.
 f Quiero que me escuches. | I want you to listen to me
 f Mi madre quiere que estudie medicina. | My [mother|mum|mom] wants me to study medicine
-f ¿Quieres que te ayude? | Do you want me to help you || Would you like me to help you
+f ¿Quieres que te ayude? | Do you want me to help you || Would you like me to help you || Do you want me to give you a hand || Do you want me to help || Would you like me to give you a hand
 f Me pidió que esperara fuera. | [He|She] asked me to wait outside
-f El profesor nos dijo que no habláramos. | The teacher told us not to [talk|speak]
+f El profesor nos dijo que no habláramos. | The teacher told us not to [talk|speak] || The teacher [told|asked] us not to [talk|speak]
 f No espero que lo entiendas. | I don't expect you to understand[| it]
-f Déjame pagar esta vez. | Let me pay this time
+f Déjame pagar esta vez. | Let me pay this time || Let me [pay|get it|pay for it] this time || This time let me pay || Allow me to pay this time
 f Esa película me hizo llorar. | That [film|movie] made me cry
 p My parents were angry ___ me. | with / to / of | *Angry **with*** alguien.
 p He reminded me ___ my old teacher. | of / to / at | *Remind someone **of*** = recordar a.
@@ -621,7 +621,7 @@ S Habla de lo que tus padres, profesores o entrenadores querían que hicieras, q
 W Escribe a un compañero pidiéndole varios favores mientras estás de viaje. Usa want, need, ask, remind y let (120 palabras).
 
 = 5
-C A tiny library | In the village {where} my grandmother lives there is an old telephone box {which/that} nobody used for years. A woman {whose} house is opposite decided {to} turn it into a library. She asked her neighbours {to} bring books they had already read. Now anyone can take a book without {paying}, and people keep {coming} back. The council didn't expect it {to} last, but it is more popular than ever.
+C A tiny library | In the village {where} my grandmother lives there is an old telephone box {which/that} nobody used for years. A woman {whose} house is opposite decided {to} turn it into a library. She asked her neighbours {to} bring books they had already read. Now anyone can take a book without {paying/asking/charge}, and people keep {coming} back. The council didn't expect it {to} last, but it is more popular than ever.
 F Choosing a career | Making a {choice:CHOOSE} about your future is never easy. Many {employers:EMPLOY} say they look for {honesty:HONEST} and {creativity:CREATE} more than perfect marks. If you are {ambitious:AMBITION}, don't be afraid of {failure:FAIL}. Ask for {advice:ADVISE}, listen to people who know you well, and remember that you can always change direction. {Success:SUCCEED} rarely comes in a straight line.
 S ¿Qué trabajo te gustaría tener? Describe a la gente que lo hace, qué se te da bien y qué quieren tus padres o amigos que hagas.
 W Artículo: "The person who has taught me the most". Describe quién es, qué te enseñó y por qué importa (140-160 palabras).

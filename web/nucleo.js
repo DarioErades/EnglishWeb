@@ -24,7 +24,8 @@ const esObjeto = x => x && typeof x === 'object' && !Array.isArray(x);
 const fusionar = (base, nuevo) => {
   const salida = { ...base };
   for (const [k, v] of Object.entries(nuevo)) salida[k] = esObjeto(v) && esObjeto(base[k]) ? fusionar(base[k], v) : v;
-  if ('leccion' in base && 'leccion' in nuevo) salida.leccion = Math.max(base.leccion, nuevo.leccion);
+  /* Si se cambió de parada, manda lo más reciente; si no, la lección más avanzada. */
+  if ('leccion' in base && 'leccion' in nuevo && base.inicio === nuevo.inicio && base.base === nuevo.base) salida.leccion = Math.max(base.leccion, nuevo.leccion);
   return salida;
 };
 const almacen = {
@@ -48,8 +49,8 @@ const almacen = {
           for (const doc of foto.docs) {
             remotos.add(doc.id);
             const remoto = doc.data(), local = this.docs[doc.id];
-            if (!local || remoto.t > local.t) this.escribirLocal(doc.id, primera && local ? fusionar(local, remoto) : structuredClone(remoto));
-            else if (primera && local.t > remoto.t) { this.escribirLocal(doc.id, fusionar(remoto, local)); this.subir(doc.id); }
+            if (!local || remoto.t > local.t) this.escribirLocal(doc.id, primera && local && doc.id !== 'prueba' ? fusionar(local, remoto) : structuredClone(remoto));
+            else if (primera && local.t > remoto.t) { if (doc.id !== 'prueba') this.escribirLocal(doc.id, fusionar(remoto, local)); this.subir(doc.id); }
           }
           if (primera) Object.keys(this.docs).filter(d => !remotos.has(d)).forEach(d => this.subir(d));
           fin('cuenta');
@@ -115,12 +116,15 @@ const expandir = patron => {
   return m[1].split('|').flatMap(o => expandir(patron.slice(0, m.index) + o + patron.slice(m.index + m[0].length)));
 };
 const NUMEROS = 'zero one two three four five six seven eight nine ten eleven twelve'.split(' ');
-const AMERICANO = { color: 'colour', favorite: 'favourite', traveling: 'travelling', traveled: 'travelled', realize: 'realise', realized: 'realised', apologize: 'apologise', organized: 'organised', organize: 'organise', center: 'centre', neighbor: 'neighbour', neighbors: 'neighbours', ok: 'okay', canceled: 'cancelled', recognize: 'recognise' };
+const AMERICANO = { color: 'colour', favorite: 'favourite', traveling: 'travelling', traveled: 'travelled', realize: 'realise', realized: 'realised', apologize: 'apologise', organized: 'organised', organize: 'organise', center: 'centre', theater: 'theatre', meters: 'metres', kilometers: 'kilometres', gray: 'grey', behavior: 'behaviour', humor: 'humour', labor: 'labour', honor: 'honour', flavor: 'flavour', favor: 'favour', rumor: 'rumour', analyze: 'analyse', traveler: 'traveller', canceling: 'cancelling', organizers: 'organisers', organizer: 'organiser', learned: 'learnt', alright: 'all right', mom: 'mum', neighbor: 'neighbour', neighbors: 'neighbours', ok: 'okay', canceled: 'cancelled', recognize: 'recognise' };
 const normalizar = texto => texto.toLowerCase().replace(/[’‘`´]/g, "'").replace(/[.,!?;:"()¿¡…]/g, ' ').replace(/[-–—]/g, ' ')
-  .replace(/\b(do|does|did|is|are|was|were|have|has|had|wo|ca|could|would|should)nt\b/g, "$1n't").replace(/\b(i)m\b|\b(you|they)re\b|\b(i|you|they|we)ve\b/g, (p, a, b, c) => a ? "i'm" : b ? b + "'re" : c + "'ve")
+  .replace(/\b(do|does|did|is|are|was|were|have|has|had|wo|ca|could|would|should|must|need|might)nt\b/g, "$1n't").replace(/\b(that|what|there|where|who|he|she)s\b/g, "$1's").replace(/\b(you|they)(ll|d)\b/g, "$1'$2").replace(/\b(i)m\b|\b(you|they)re\b|\b(i|you|they|we)ve\b/g, (p, a, b, c) => a ? "i'm" : b ? b + "'re" : c + "'ve")
   .replace(/\bwon't\b/g, 'will not').replace(/\bcan't\b|\bcannot\b/g, 'can not').replace(/n't\b/g, ' not')
   .replace(/'m\b/g, ' am').replace(/'re\b/g, ' are').replace(/'ve\b/g, ' have').replace(/'ll\b/g, ' will')
   .replace(/\b\d+\b/g, n => NUMEROS[n] ?? n).replace(/\b[a-z]+\b/g, p => Object.hasOwn(AMERICANO, p) ? AMERICANO[p] : p).replace(/\s+/g, ' ').trim();
+/* Solo en frases por traducir: palabras intercambiables que no hace falta repetir en cada patrón. */
+const EQUIVALENTES = { everybody: 'everyone', somebody: 'someone', anybody: 'anyone', nobody: 'no one', movie: 'film', movies: 'films', television: 'tv', telly: 'tv', father: 'dad', mother: 'mum', till: 'until', bicycle: 'bike', cellphone: 'phone', smartphone: 'phone', mobile: 'phone', holidays: 'holiday' };
+const unificar = texto => texto.replace(/\b(mobile|cell) phone\b/g, 'phone').replace(/\b[a-z]+\b/g, p => Object.hasOwn(EQUIVALENTES, p) ? EQUIVALENTES[p] : p);
 const lecturas = texto => {
   let salidas = [''];
   for (const parte of normalizar(texto).split(/('s\b|'d\b)/)) {
@@ -138,24 +142,26 @@ const distancia = (a, b) => {
   }
   return fila[b.length];
 };
-/* Se perdonan hasta dos erratas en palabras largas; una -s o una -d final de más o de menos es gramática. */
+/* Se perdonan hasta dos erratas en palabras largas; una -s o una -d final de más o de menos es gramática, y escribir otra palabra que existe es un fallo. */
+const palabrasReales = new Set('wrote write drive drove rise raise rose chose choose would could advice advise affect effect these those women woman become became begin began begun drink drank drunk swim swam swum other another month mouth house horse watch catch later latter price prize practice practise loose lose quite quiet where were whether weather which witch thing think though through thought taught teach reach touch brake break broke steal steel piece peace plane plain great greet heard heart start stare speak spoke wake woke throw threw blew blow grew grow knew know known hanged hang hung shoot shout sheet short shirt skirt store story stood stand spend spent send sent built build feel fell felt fall sleep slept leave leaving living lived love loved'.split(' '));
+const aprenderPalabras = textos => textos.forEach(t => normalizar(t).split(/[^a-z]+/).forEach(p => p.length > 3 && palabrasReales.add(p)));
 const esErrata = (a, b) => {
   const x = a.split(' '), y = b.split(' ');
   if (x.length !== y.length) return false;
   const distintas = x.map((p, i) => [p, y[i]]).filter(([p, q]) => p !== q);
   const sinFinal = t => t.replace(/[sdn]$/, '');
-  return distintas.length > 0 && distintas.length < 3 && distintas.every(([p, q]) => p + q === 'mimy' || (q.length >= 5 && distancia(p, q) === 1 && sinFinal(p) !== sinFinal(q)));
+  return distintas.length > 0 && distintas.length < 3 && distintas.every(([p, q]) => p + q === 'mimy' || (q.length >= 5 && !palabrasReales.has(p) && distancia(p, q) === 1 && sinFinal(p) !== sinFinal(q)));
 };
-const corregir = (respuesta, patrones) => {
-  const validas = patrones.flatMap(expandir), mias = lecturas(respuesta);
+const corregir = (respuesta, patrones, libre = false) => {
+  const leer = t => libre ? lecturas(t).map(unificar) : lecturas(t), validas = patrones.flatMap(expandir), mias = leer(respuesta);
   let mejor = validas[0], menor = Infinity;
   for (const v of validas) {
-    const suyas = lecturas(v);
+    const suyas = leer(v);
     if (suyas.some(s => mias.includes(s))) return { ok: true, cercana: v };
     const d = distancia(mias[0].split(' '), suyas[0].split(' ')) + distancia(mias[0], suyas[0]) / 1000;
     if (d < menor) { menor = d; mejor = v; }
   }
-  return { ok: mias.some(m => lecturas(mejor).some(s => esErrata(m, s))), errata: true, cercana: mejor };
+  return { ok: mias.some(m => leer(mejor).some(s => esErrata(m, s))), errata: true, cercana: mejor };
 };
 const compararPalabras = (mia, buena) => {
   const a = mia.trim().split(/\s+/).filter(Boolean), b = buena.split(/\s+/), igual = (x, y) => normalizar(x) === normalizar(y);
@@ -169,4 +175,4 @@ const compararPalabras = (mia, buena) => {
   }
   return { html: salida.join(' '), aciertos: t[0][0], total: b.length };
 };
-if (typeof module !== 'undefined') module.exports = { expandir, normalizar, corregir, compararPalabras, fusionar };
+if (typeof module !== 'undefined') module.exports = { expandir, normalizar, corregir, compararPalabras, fusionar, aprenderPalabras };

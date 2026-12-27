@@ -15,12 +15,12 @@
 {"t":"op","nivel":"B1","tema":"gerundio","q":"I'm not very good at ___ new people.","o":["meeting","meet","to meet","to meeting"]},
 {"t":"op","nivel":"B2","tema":"condicionales","q":"If I ___ about the traffic, I would have left earlier.","o":["had known","knew","would have known","have known"]},
 {"t":"op","nivel":"B2","tema":"pasiva","q":"The new sports centre ___ at the moment, so it isn't open.","o":["is being built","is building","is built","has been building"]},
-{"t":"op","nivel":"B2","tema":"modales","q":"The lights are off. They ___ gone to bed.","o":["must have","must","should have","can have"]},
+{"t":"op","nivel":"B2","tema":"modales","q":"The lights are off, so I'm sure they ___ gone to bed.","o":["must have","must","should have","can have"]},
 {"t":"op","nivel":"B2","tema":"indirecto","q":"She asked me where ___.","o":["I lived","did I live","I did live","do I live"]},
 {"t":"op","nivel":"B2","tema":"gerundio","q":"I'm not used to ___ up so early.","o":["getting","get","got","be getting"]},
 {"t":"op","nivel":"B2","tema":"deseos","q":"I wish I ___ more time to train.","o":["had","have","would have","will have"]},
 {"t":"op","nivel":"C1","tema":"inversion","q":"Hardly ___ down when the doorbell rang.","o":["had I sat","I had sat","I sat","did I sat"]},
-{"t":"op","nivel":"C1","tema":"condicionales","q":"___ you need any further information, please contact us.","o":["Should","Would","Unless","Might"]},
+{"t":"op","nivel":"C1","tema":"condicionales","q":"___ you need any further information, please contact us.","o":["Should","Would","Could","Might"]},
 {"t":"op","nivel":"C1","tema":"subjuntivo","q":"The coach insisted that every player ___ on time.","o":["be","is being","to be","would"]},
 {"t":"op","nivel":"C1","tema":"participio","q":"___ the book before, she knew how the film would end.","o":["Having read","Being read","To have read","Been reading"]}]},
 {"nombre":"in, on y at","hab":"preposiciones","pasos":[
@@ -52,12 +52,12 @@
 {"t":"lectura","titulo":"The two-minute habit","texto":["Most people who decide to learn a language start with enormous enthusiasm. They buy a book, download three apps and promise themselves an hour a day. By the third week, the book is under a pile of clothes.","Researchers who study habits are not surprised. According to them, the problem is rarely a lack of motivation; it is that the new activity is too big to fit into an ordinary, tiring day. Their advice sounds almost silly: make the habit so small that you cannot say no. Two minutes will do.","Of course, nobody becomes fluent in two minutes. The point is that starting is the hardest part. Once you have opened the book, you will probably carry on. And even if you don't, you have kept the habit alive, which matters far more than any single session."],
 "preguntas":[{"nivel":"A2","q":"What usually happens by the third week?","o":["People have stopped studying.","People buy another book.","People study more than an hour."]},{"nivel":"B1","q":"According to researchers, why do people fail?","o":["The activity is too big for a normal day.","They are not motivated enough.","They use the wrong apps."]},{"nivel":"B2","q":"What is the main purpose of the two minutes?","o":["To make it easy to begin","To learn new words quickly","To replace longer sessions"]},{"nivel":"C1","q":"What does the writer imply about missing the longer session?","o":["It does little harm if the habit survives.","It shows you lack discipline.","It means you should start again from zero."]}]}]},
 {"nombre":"Formar frases","pasos":[
-{"t":"frase","nivel":"A2","tema":"obligacion","es":"Tengo que levantarme temprano mañana.","r":["I [have|'ve got|need] to [get|wake] up early tomorrow","Tomorrow I [have|need] to [get|wake] up early"]},
+{"t":"frase","nivel":"A2","tema":"obligacion","es":"Tengo que levantarme temprano mañana.","r":["I [have|'ve got|need] to [get|wake] up early tomorrow","Tomorrow I [have|'ve got|need] to [get|wake] up early","I must [get|wake] up early tomorrow","Tomorrow I must [get|wake] up early"]},
 {"t":"frase","nivel":"A2","tema":"presente","es":"A mi hermano no le gusta el café.","r":["My brother doesn't like coffee"]},
-{"t":"frase","nivel":"B1","tema":"futuro","es":"Te llamaré cuando llegue a casa.","r":["I'll [call|phone|ring] you when I [get|arrive|come] home","When I [get|arrive] home I'll [call|phone|ring] you"]},
-{"t":"frase","nivel":"B1","tema":"perfecto","es":"Nunca he estado en Londres.","r":["I['ve never| have never] been [to|in] London"]},
-{"t":"frase","nivel":"B2","tema":"condicionales","es":"Si tuviera más dinero, viajaría más.","r":["If I had more money[,|] I[ would|'d] travel more","I[ would|'d] travel more if I had more money"]},
-{"t":"frase","nivel":"B2","tema":"modales","es":"Deberías habérmelo dicho antes.","r":["You should have told me [before|earlier|sooner]","You should have told me [that|this|about it] [before|earlier|sooner]","You ought to have told me [before|earlier|sooner]"]}]},
+{"t":"frase","nivel":"B1","tema":"futuro","es":"Te llamaré cuando llegue a casa.","r":["I'll [call|phone|ring] you when I [get|arrive|come] home","When I [get|arrive|come] home I'll [call|phone|ring] you","I'll give you a call when I [get|arrive|come] home","I'll [call|phone|ring] you when I'm home"]},
+{"t":"frase","nivel":"B1","tema":"perfecto","es":"Nunca he estado en Londres.","r":["I['ve never| have never] been [to|in] London","I['ve never| have never] visited London"]},
+{"t":"frase","nivel":"B2","tema":"condicionales","es":"Si tuviera más dinero, viajaría más.","r":["If I had more money[,|] I[ would|'d] travel more","I[ would|'d] travel more if I had more money","If I had more money[,|] I[ would|'d] travel more often"]},
+{"t":"frase","nivel":"B2","tema":"modales","es":"Deberías habérmelo dicho antes.","r":["You should have told me [before|earlier|sooner]","You should have told me [that|this|about it] [before|earlier|sooner]","You ought to have told me [before|earlier|sooner]","You should have said [it|that|so] [before|earlier|sooner]","You should have said [it|that] to me [before|earlier|sooner]"]}]},
 {"nombre":"Writing","pasos":[
 {"t":"escribe","id":"prueba-texto","consigna":"Preséntate y cuenta qué hiciste el fin de semana pasado y qué planes tienes para el próximo año.","apoyo":"Entre 60 y 100 palabras, sin traductor. Mejor con errores que copiado: sirve para saber de dónde partes."}]}
 ]}

@@ -13,6 +13,7 @@ const curso = {
     this.prueba = prueba;
     if (!datos) return;
     Object.assign(this, datos);
+    aprenderPalabras(datos.semanas.flatMap(s => [...s.L.lineas.map(l => l[1]), ...s.R.texto, ...s.v.map(v => v.ej), ...s.f.flatMap(f => expandir(f.r[0])[0])]));
     this.semanas.forEach((s, n) => {
       const alta = (tipo, lista, extra) => lista.forEach((e, i) => { Object.assign(e, { id: `${tipo}:${n}:${i}` }, extra); this.catalogo[e.id] = e; });
       alta('g', s.g, { tema: s.tema }); alta('f', s.f, { t: 'frase', tema: s.tema }); alta('p', s.p, { t: 'op', hab: 'preposiciones', etiqueta: 'Preposiciones', fijas: false, tema: 'preposiciones' });
@@ -38,12 +39,13 @@ const muestra = (lista, n) => barajar(lista).slice(0, n);
 const paso = id => {
   if (id.startsWith('yo:')) { const p = propias().c[id]; return p && { t: 'frase', id, es: p.es, r: [p.en], x: p.x, etiqueta: 'De tus propios errores', tema: 'propias' }; }
   const e = curso.catalogo[id];
-  return e && id[0] === 'v' ? { t: 'tarjeta', id, es: e.es, en: e.en, pista: ocultar(e) } : e;
+  return e && id[0] === 'v' ? { t: 'tarjeta', id, es: e.es, en: e.en, ...ocultar(e) } : e;
 };
+/* Tapa la palabra en su ejemplo y guarda la forma exacta que tapa (looking for), que también vale como respuesta. */
 const ocultar = v => {
-  const raiz = v.en.replace(/^to /, '').split(' ')[0].slice(0, 4).replace(/[^\w]/g, '');
-  const oculto = v.ej.replace(new RegExp(`\\b${v.en}\\w*`, 'i'), '___');
-  return oculto !== v.ej ? oculto : v.ej.replace(new RegExp(`\\b${raiz}\\w*`, 'i'), '___');
+  const [primera, ...resto] = v.en.replace(/^to /, '').split(' '), raiz = primera.match(/^\w{1,4}/)[0];
+  const forma = v.ej.match(new RegExp(`\\b${raiz}[\\w'-]*${resto.map(p => ' ' + p).join('')}\\b`, 'i'))?.[0] ?? v.ej.match(new RegExp(`\\b${raiz}[\\w'-]*`, 'i'))?.[0];
+  return { pista: v.ej.replace(forma, '___'), forma };
 };
 const vencidas = () => { const hoy = fechaISO(); return Object.entries(tarjetas().c).filter(([, [, vence]]) => vence <= hoy).sort((a, b) => a[1][1] < b[1][1] ? -1 : 1).map(([id]) => id); };
 const repaso = n => vencidas().map(paso).filter(Boolean).slice(0, n);

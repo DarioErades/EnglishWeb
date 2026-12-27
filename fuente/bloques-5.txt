@@ -16,16 +16,16 @@ g ___ I known about the strike, I would have driven. | Had / If / Have / Should 
 g Little ___ that everyone was watching. | did he know / he knew / knew he / he did know | *Little* + inversión.
 h Not until the next day ___ we hear the news. | did | *Did* + sujeto + verbo.
 h ___ you require assistance, please call reception. | Should | *Should you* = *If you should*.
-f Nunca había visto nada igual. (empieza por Never) | Never [had|have] I seen anything like it || Never [had|have] I seen anything like [that|this]
-f No solo llegó tarde, sino que además se fue pronto. (empieza por Not only) | Not only did [he|she] [arrive|come] late[,|] but [he|she] also left early
+f Nunca había visto nada igual. (empieza por Never) | Never [had|have] I seen anything like it || Never [had|have] I seen anything like [that|this] || Never [had|have] I seen [such a thing|anything similar|something like that|anything like it before]
+f No solo llegó tarde, sino que además se fue pronto. (empieza por Not only) | Not only did [he|she] [arrive|come] late[,|] but [he|she] also left early || Not only did [he|she] [arrive|come|turn up] late[,|] [but |][he|she] left early [too|as well] || Not only did [he|she] [arrive|come] late[,|] [he|she] also left early || Not only was [he|she] late[,|] but [he|she] also left early
 f Apenas había empezado la película cuando se fue la luz. (Hardly) | Hardly had the [film|movie] [started|begun] when the [lights|power|electricity] went [out|off]
-f De haberlo sabido, te habría avisado. (Had) | Had I known[,|] I[ would|'d] have [told|warned|let] you[| know]
-f Bajo ningún concepto debes firmar eso. (Under no circumstances) | Under no circumstances should you sign [that|it|this]
-f Rara vez come fuera. (Rarely) | Rarely does [he|she] eat out
+f De haberlo sabido, te habría avisado. (Had) | Had I known[,|] I[ would|'d] have [told you|warned you|let you know]
+f Bajo ningún concepto debes firmar eso. (Under no circumstances) | Under no circumstances should you sign [that|it|this] || Under no circumstances must you sign [that|it|this]
+f Rara vez come fuera. (Rarely) | Rarely does [he|she] eat out || Rarely does [he|she] go out to eat
 f Solo entonces entendí lo que pasaba. (Only then) | Only then did I [understand|realise] what was happening || Only then did I [understand|realise] what was going on
 f Si necesitas algo, llámame. (Should) | Should you need anything[,|] [call|phone|ring] me
 p ___ no account should you touch the wires. | On / In / Under | *On no account*.
-p ___ no circumstances will we accept this. | Under / On / In | *Under no circumstances*.
+p ___ no circumstances will we accept this. | Under / On / At | *Under no circumstances*.
 p ___ no time did he apologise. | At / In / On | *At no time*.
 p He took advantage ___ the situation. | of / from / on | *Take advantage **of***.
 p She has a talent ___ languages. | for / of / with | *Talent **for***.
@@ -76,13 +76,13 @@ g ___ in simple English, the book is ideal for learners. | Written / Writing / H
 g ___ by the noise, the baby started to cry. | Frightened / Frightening / Having frightened / To frighten | Pasiva.
 h When ___ (ask) about his age, he always lies. | asked | *When asked*.
 h ___ (live) abroad for years, he spoke four languages. | Having lived | Causa anterior.
-f Al no tener dinero, se quedó en casa. | Not having [any |]money[,|] [he|she] stayed [at |]home || Having no money[,|] [he|she] stayed [at |]home
+f Al no tener dinero, se quedó en casa. | Not having [any |]money[,|] [he|she] stayed [at |]home || Having no money[,|] [he|she] stayed [at |]home || Not having any money[,|] [he|she] remained at home || Without [any |]money[,|] [he|she] stayed at home
 f Habiendo terminado el trabajo, se fue a casa. | Having finished [the|his|her] work[,|] [he|she] went home
-f Sintiéndome mal, me acosté. | Feeling [ill|sick|unwell][,|] I went to bed
+f Sintiéndome mal, me acosté. | Feeling [ill|sick|unwell][,|] I went to bed || Feeling [bad|poorly|ill|unwell][,|] I [went to bed|lay down|got into bed]
 f Construido en 1850, el puente aún se usa. | Built in 1850[,|] the bridge is still [in use|used|being used]
 f Se hizo daño jugando al tenis. | [He|She] [hurt|injured] [himself|herself] [while |]playing tennis || [He|She] got hurt [while |]playing tennis
-f Sin saber qué decir, sonrió. | Not knowing what to say[,|] [he|she] smiled
-f Visto desde lejos, parece un castillo. | Seen from [a distance|far away|afar][,|] it looks like a castle
+f Sin saber qué decir, sonrió. | Not knowing what to say[,|] [he|she] smiled || Without knowing what to say[,|] [he|she] smiled
+f Visto desde lejos, parece un castillo. | Seen from [a distance|far away|afar][,|] it looks like a castle || Seen from [a distance|far away|afar|far][,|] it [seems|appears to be|looks like] a castle
 f Tras haber vivido en Italia, habla bien italiano. | Having lived in Italy[,|] [he|she] speaks [good Italian|Italian well] || After [living|having lived] in Italy[,|] [he|she] speaks [good Italian|Italian well]
 p Judging ___ his accent, he's Scottish. | by / of / on | *Judging **by*** o *from*.
 p ___ arriving, please go to reception. | On / In / At | *On* + *-ing* = al.
@@ -142,11 +142,11 @@ g My teacher recommended ___ more novels. | reading / me to reading / to reading
 g The union demanded that wages ___ raised. | be / to be / being / will | Subjuntivo pasivo.
 h It's important that he ___ (know) the truth. | know / should know / knows | Las tres existen; en estilo formal, *know*.
 h We'll sell the car if need ___. | be | Fórmula fija: si hace falta.
-f Sugirió que fuéramos en coche. | [He|She] suggested [that |]we [should |][go by car|drive] || [He|She] suggested [going by car|driving]
+f Sugirió que fuéramos en coche. | [He|She] suggested [that |]we [should |][go by car|drive] || [He|She] suggested [going by car|driving] || [He|She] suggested [that |]we [went by car|drove|take the car|should take the car]
 f Te recomiendo que leas este libro. | I recommend [that |]you [should |]read this book || I recommend reading this book || I recommend this book[| to you]
-f Es esencial que llegues a tiempo. | It['s| is] essential [that |]you [should |][be|arrive] on time || It['s| is] essential for you to [be|arrive] on time
-f Insistió en que me quedara a cenar. | [He|She] insisted [that |]I [should |]stay for dinner || [He|She] insisted on me staying for dinner || [He|She] insisted on my staying for dinner
-f El médico recomendó que descansara. | The doctor recommended [that |][I|he|she] [should |]rest
+f Es esencial que llegues a tiempo. | It['s| is] essential [that |]you [should |][be|arrive] on time || It['s| is] essential for you to [be|arrive] on time || It['s| is] essential [that |]you [are|get here|get there] on time
+f Insistió en que me quedara a cenar. | [He|She] insisted [that |]I [should |]stay for dinner || [He|She] insisted on me staying for dinner || [He|She] insisted on my staying for dinner || [He|She] insisted [that |]I stayed for dinner || [He|She] insisted [that |]I [stay|stayed] to have dinner
+f El médico recomendó que descansara. | The doctor recommended [that |][I|he|she] [should |]rest || The doctor recommended [that |][I|he|she] rested || The doctor recommended resting || The doctor recommended [that |][I|he|she] [get|take] some rest
 f Exigieron que se les pagara. | They demanded [that |]they [should |]be paid || They demanded to be paid
 f ¿Qué sugieres que hagamos? | What do you suggest [that |]we [should |]do
 f Propongo que lo dejemos para mañana. | I [suggest|propose] [that |]we [should |]leave it [until|till|for] tomorrow
@@ -215,18 +215,18 @@ g You're not ___ to park here. | supposed / suppose / supposing / supposedly | �
 g The fire is believed ___ by a cigarette. | to have been caused / to have caused / to be causing / that was caused | Anterior y pasiva.
 h He is known to ___ (have) three passports. | have | *Known to* + verbo.
 h It is widely ___ (believe) that coffee is bad for you. | believed | *It is believed that*.
-f Se dice que es muy rico. | [He|She] is said to be very rich || It['s| is] said that [he|she][ is|'s] very rich
-f Se cree que el ladrón ha huido del país. | The thief is [believed|thought] to have [fled|left|escaped] the country || It is [believed|thought] that the thief has [fled|left] the country
-f Se espera que lleguen mañana. | They are expected to arrive tomorrow || They['re| are] expected tomorrow
-f Se supone que debes llamar antes. | You['re| are] supposed to [call|phone|ring] [first|before|beforehand|in advance]
+f Se dice que es muy rico. | [He|She] is said to be very rich || It['s| is] said that [he|she][ is|'s] very rich || [People|They] say [that |][he|she]['s| is] very rich || [He|She] is said to be very wealthy
+f Se cree que el ladrón ha huido del país. | The thief is [believed|thought] to have [fled|left|escaped] the country || It is [believed|thought] that the thief has [fled|left] the country || The thief is [believed|thought] to have escaped from the country || It is [believed|thought] that the thief has escaped from the country
+f Se espera que lleguen mañana. | They are expected to arrive tomorrow || They['re| are] expected tomorrow || It['s| is] expected that they['ll| will] arrive tomorrow || They['re| are] expected to [come|be here] tomorrow
+f Se supone que debes llamar antes. | You['re| are] supposed to [call|phone|ring] [first|before|beforehand|in advance] || You['re| are] supposed to call ahead
 f Se sabe que fumar causa cáncer. | Smoking is known to cause cancer || It is known that smoking causes cancer
-f Parece haber un error. | There [seems|appears] to be [a mistake|an error]
-f Se pensaba que la Tierra era plana. | The [Earth|earth] was thought to be flat || It was thought that the [Earth|earth] was flat || The [Earth|earth] was believed to be flat
+f Parece haber un error. | There [seems|appears] to be [a mistake|an error] || It [seems|appears] [that |]there['s| is] [a mistake|an error]
+f Se pensaba que la Tierra era plana. | The [Earth|earth] was thought to be flat || It was thought that the [Earth|earth] was flat || The [Earth|earth] was believed to be flat || [People|They] [thought|believed|used to think|used to believe] [that |]the Earth was flat || It was believed that the Earth was flat || The Earth was considered to be flat
 f Se dice que el castillo fue construido en un año. | The castle is said to have been built in [a|one] year || It is said that the castle was built in [a|one] year
 p There is no evidence ___ this claim. | for / of it / at | *Evidence **for***.
 p The story was reported ___ the local press. | in / on / at | *In the press*, in the newspaper.
 p The victim died ___ a heart attack. | of / by / for | *Die **of***.
-p Police are looking ___ the case. | into / after / up | *Look **into*** = investigar.
+p Police are looking ___ the case. | into / after / to | *Look **into*** = investigar.
 p He was found guilty ___ fraud. | of / for / with | *Guilty **of***.
 v allegedly = presuntamente = He allegedly stole two million euros.
 v claim = afirmación, afirmar = There's no proof for this claim.
@@ -272,22 +272,22 @@ W Artículo que desmonte un bulo popular: qué se dice, de dónde parece haber s
 + What surprised me was his reaction. = Lo que me sorprendió fue su reacción.
 + It was in Paris that they met. = Fue en París donde se conocieron.
 + I do understand, believe me. = Sí que lo entiendo, créeme.
-! It was in 2010 when I met her. | It was in 2010 that I met her | Tras *it was* + tiempo, lo cuidado es *that*.
+! It was in 2010 when I met her. | It was in 2010 that I met her || It was 2010 when I met her | Tras *it was* + tiempo, lo cuidado es *that*.
 ! That I need is time. | What I need is time | «Lo que» = *what*.
 g ___ annoys me is his attitude. | What / That / Which / It | «Lo que».
 g It was my brother ___ broke the window. | who / what / whose / he | Persona enfocada.
 g All I want ___ a bit of silence. | is / are / it is / be | *All* + frase + *is*.
-g I ___ lock the door! I'm absolutely sure. | did / was / have / do | Énfasis en pasado.
+g I ___ lock the door last night! I'm absolutely sure. | did / was / have / do | Énfasis en pasado.
 g It wasn't until midnight ___ we got home. | that / when / than / which | *It wasn't until … that*.
 g The reason ___ I'm calling is to apologise. | why / because / for / what | *The reason why*.
 h There's no doubt ___ (en absoluto). | whatsoever / at all | Refuerza la negación.
 h What he did ___ lie to everybody. | was | *What … was* + verbo.
-f Lo que necesito es descansar. | What I need is [to rest|a rest|some rest|rest]
+f Lo que necesito es descansar. | What I need is [to rest|a rest|some rest|rest] || What I need is [to get some rest|a break|to take a rest|to have a rest]
 f Fue mi padre quien me enseñó a conducir. | It was my [father|dad] [who|that] taught me [how |]to drive
 f Lo único que quiero es que seas feliz. | All I want is for you to be happy || The only thing [that |]I want is for you to be happy
 f Lo que no entiendo es por qué mintió. | What I don't understand is why [he|she] lied
-f ¡Sí que me gusta! | I do like it
-f No fue hasta el lunes cuando me enteré. | It wasn't until Monday that I found out
+f ¡Sí que me gusta! | I do like it || I [really do|do really] like it || I do like [him|her|that|this]
+f No fue hasta el lunes cuando me enteré. | It wasn't until Monday that I found out || It [wasn't|was not] until Monday [that|when] I [found out|learnt|heard] [about it|it|] || Not until Monday did I find out
 f La razón por la que me fui fue el dinero. | The reason [why |that |]I left was [the |]money
 f Fue aquí donde nos conocimos. | It was here that we met || This is where we met
 p The two events are linked ___ each other. | to / at / of | *Linked **to*** (o *with*).
@@ -347,20 +347,20 @@ g He's so talented that he's ___ to succeed. | bound / bond / sure that / certai
 g Children ___ to copy their parents. | tend / use / likely / bound | «Suelen».
 g I was ___ if you could send me the file. | wondering / wonder / asking me / wondered | Petición muy educada.
 g It might be ___ asking your teacher. | worth / worthy / worthwhile of / worthing | *Be worth* + *-ing*.
-g You may ___ be right. | well / good / much / likely | *May well* = es muy posible.
+g You may ___ be right. | well / good / much / bound | *May well* = es muy posible.
 h The plan is highly ___ (improbable) to work. | unlikely | *Highly unlikely to*.
-h I'm not ___ convinced. (del todo) | entirely / totally / completely / fully / wholly | Desacuerdo suave.
-f Los precios suelen subir en verano. | Prices tend to [go up|rise|increase] in [the |]summer
-f Seguro que lo descubre. | [He|She]['s| is] bound to find out
-f Es poco probable que ganen. | They['re| are] unlikely to win || It['s| is] unlikely [that |]they['ll| will] win
-f Quería saber si podrías ayudarme. | I was wondering [if|whether] you could help me
-f Me temo que no estoy de acuerdo. | I'm afraid I [don't agree|disagree]
-f Puede que valga la pena intentarlo. | It [might|may|could] be worth [trying|a try|a shot]
-f Entiendo tu punto de vista, pero no lo comparto. | I [see|understand|take] your point[ of view|][,|] but I don't [share it|agree|agree with it]
-f Es muy posible que tengas razón. | You may well be right || You might well be right
+h I'm not ___ convinced. (del todo) | entirely / totally / completely / fully / wholly / altogether / quite / absolutely | Desacuerdo suave.
+f Los precios suelen subir en verano. | Prices tend to [go up|rise|increase] in [the |]summer || Prices [usually|normally|generally|often] [go up|rise|increase] in [the |]summer
+f Seguro que lo descubre. | [He|She]['s| is] bound to find out || [He|She]['s| is] [bound|sure|certain] to [find out|discover it|find it out]
+f Es poco probable que ganen. | They['re| are] unlikely to win || It['s| is] unlikely [that |]they['ll| will] win || They['re| are] not likely to win || It['s| is] not likely that they['ll| will] win || They probably won't win
+f Quería saber si podrías ayudarme. | I was wondering [if|whether] you could help me || I [wanted|would like|'d like] to know [if|whether] you could help me || I wondered [if|whether] you could help me
+f Me temo que no estoy de acuerdo. | I'm afraid I [don't agree|disagree] || I'm afraid that I [don't agree|disagree] || I'm afraid I can't agree
+f Puede que valga la pena intentarlo. | It [might|may|could] be worth [trying|a try|a shot] || It [might|may|could] be worth [trying it|a go|giving it a try|giving it a go] || [Maybe|Perhaps] it['s| is] worth [trying|a try]
+f Entiendo tu punto de vista, pero no lo comparto. | I [see|understand|take] your point[ of view|][,|] but I don't [share it|agree|agree with it] || I [see|understand] your point of view[,|] but I [disagree|do not agree with you|don't agree with you]
+f Es muy posible que tengas razón. | You may well be right || You might well be right || It['s| is] [very|quite] [possible|likely] [that |]you['re| are] right || You['re| are] [very|quite] likely [to be |]right
 p ___ my opinion, it's a mistake. | In / On / For | *In my opinion*, y *from my point of view*.
 p ___ my point of view, it's fair. | From / In / Under | *From my point of view*.
-p To some ___ , I agree with you. | extent / point of / grade | *To some extent* = hasta cierto punto.
+p To some ___, I agree with you. | extent / point of / grade | *To some extent* = hasta cierto punto.
 p I agree with you ___ a certain point. | up to / until / by | *Up to a point*.
 p She has a strong influence ___ him. | on / in / to | *Influence **on***.
 v to tend to = tender a, soler = I tend to wake up early.
@@ -401,8 +401,8 @@ S Debate: "Artificial intelligence will make people less intelligent". Da tu opi
 W Correo formal rechazando una invitación o una oferta con mucho tacto y proponiendo una alternativa (200-240 palabras).
 
 = 12
-C Second languages | It is often {said/claimed} that bilingual people are more intelligent. They are {thought/believed/said} to be better at ignoring distractions, although recent studies are {not} entirely convinced. {What} is beyond doubt is that learning a language changes the brain. It wasn't {until} quite recently {that} scientists could see this happening. Older learners {tend} to worry that it is too late. They needn't: {all} it takes is time.
-F The art of negotiation | Negotiation is an {unavoidable:AVOID} part of life. The most common {misconception:CONCEPT} is that it requires {aggression:AGGRESSIVE}. In {reality:REAL}, the best negotiators show {flexibility:FLEXIBLE} and ask more questions than they answer. A {willingness:WILLING} to listen is {invaluable:VALUE}. Above all, they avoid {humiliating:HUMILIATE} the other side, since they are likely to meet again.
+C Second languages | It is often {said/claimed/argued/believed/thought/suggested/assumed} that bilingual people are more intelligent. They are {thought/believed/said/known/considered/supposed} to be better at ignoring distractions, although some researchers are {not} entirely convinced. {What} is beyond doubt is that learning a language changes the brain. It wasn't {until} quite recently {that} scientists could see this happening. Older learners {tend} to worry that it is too late. They needn't: {all} it takes is time.
+F The art of negotiation | Negotiation is an {unavoidable:AVOID} part of life. The most common {misconception:CONCEPT} is that it requires {aggression/aggressiveness:AGGRESSIVE}. In {reality:REAL}, the best negotiators show {flexibility:FLEXIBLE} and ask more questions than they answer. A {willingness:WILLING} to listen is {invaluable:VALUE}. Above all, they avoid {humiliating:HUMILIATE} the other side, since they are likely to meet again.
 S C1 parte 3 y 4: ¿qué influye más en el éxito: talento, suerte, esfuerzo o contactos? Matiza, compara y concluye.
 W Informe C1 sobre el uso del móvil entre jóvenes de tu entorno: datos que has observado, causas probables y recomendaciones (220-260 palabras).
 
@@ -423,15 +423,15 @@ g Leave now; ___ you'll miss it. | otherwise / unless / provided / in case | «S
 g ___ you won a million euros. What would you do? | Suppose / Unless / Provided / Otherwise | «Supón que».
 g If it ___ for my sister, I'd be homeless. | weren't / isn't / hadn't / wouldn't be | *If it weren't for*.
 h I wouldn't do it ___ if you paid me. | even | *Even if* = ni aunque.
-h We'll be fine ___ that nobody panics. | provided / providing | «Siempre y cuando».
-f Puedes venir siempre que no hagas ruido. | You can come as long as you don't make [any |]noise || You can come [provided|providing] [that |]you don't make [any |]noise
-f Llévate un paraguas por si llueve. | Take an umbrella in case it rains
+h We'll be fine ___ that nobody panics. | provided / providing / assuming / given | «Siempre y cuando».
+f Puedes venir siempre que no hagas ruido. | You can come as long as you don't make [any |]noise || You can come [provided|providing] [that |]you don't make [any |]noise || You can come [as|so] long as you don't make [a noise|any noise|noise|a sound]
+f Llévate un paraguas por si llueve. | Take an umbrella in case it rains || Take an umbrella [with you |]in case it rains || Take an umbrella just in case it rains || Take your umbrella in case it rains
 f De no ser por ti, habría suspendido. | But for you[,|] I[ would|'d] have failed || If it [weren't|wasn't|hadn't been] for you[,|] I[ would|'d] have failed
-f Aunque me lo pidieras, no lo haría. | Even if you asked me[,|] I wouldn't do it || I wouldn't do it even if you asked me
-f Date prisa; si no, perderemos el tren. | Hurry up[;|,|.|] otherwise we['ll| will] miss the train || Hurry up or we['ll| will] miss the train
-f Suponiendo que tengas razón, ¿qué hacemos? | [Supposing|Suppose|Assuming] [that |]you['re| are] right[,|] what [do|should|shall] we do
-f No iré a menos que me inviten. | I [won't|will not] go unless [they invite me|I'm invited|I am invited]
-f Si no fuera por el ruido, me gustaría vivir aquí. | If it [weren't|wasn't] for the noise[,|] I[ would|'d] like to live here || But for the noise[,|] I[ would|'d] like to live here
+f Aunque me lo pidieras, no lo haría. | Even if you asked me[,|] I wouldn't do it || I wouldn't do it even if you asked me || Even if you asked me to[,|] I wouldn't do it || I wouldn't do it even if you asked me to || Even if you asked me[,|] I wouldn't[| do that]
+f Date prisa; si no, perderemos el tren. | Hurry up[;|,|.|] otherwise we['ll| will] miss the train || Hurry up or we['ll| will] miss the train || Hurry up or else we['ll| will] miss the train || Hurry up[,|] or we['re| are] going to miss the train || Hurry[;|,|] [otherwise|or] we['ll| will] miss the train || Hurry up[,|] if not[,|] we['ll| will] miss the train
+f Suponiendo que tengas razón, ¿qué hacemos? | [Supposing|Suppose|Assuming] [that |]you['re| are] right[,|] what [do|should|shall] we do || [Supposing|Suppose|Assuming] [that |]you['re| are] right[,|] what [are we going to do|will we do]
+f No iré a menos que me inviten. | I [won't|will not] go unless [they invite me|I'm invited|I am invited] || I['m| am] not going unless [they invite me|I'm invited] || Unless [they invite me|I'm invited][,|] I [won't|will not] go
+f Si no fuera por el ruido, me gustaría vivir aquí. | If it [weren't|wasn't] for the noise[,|] I[ would|'d] like to live here || But for the noise[,|] I[ would|'d] like to live here || I[ would|'d] like to live here if it [weren't|wasn't] for the noise
 p ___ case of fire, use the stairs. | In / On / At | *In case of* + sustantivo.
 p I'll do it ___ one condition. | on / in / at | *On one condition*.
 p ___ the event of rain, the match will be moved. | In / On / At | *In the event of*.
@@ -492,19 +492,19 @@ g His flat is twice ___ mine. | as big as / bigger as / as big than / so big tha
 g She has ___ a lot of research on sleep. | done / made / taken / had | *Do research*.
 g It's not so much a job ___ a way of life. | as / than / but / like | *Not so much … as*.
 h You should ___ more attention in class. | pay | *Pay attention*.
-h We're ___ sorry for the inconvenience. (colocación con -ly) | deeply / terribly / extremely / truly / really | *Deeply sorry* es la más natural en formal.
+h We're ___ sorry for the inconvenience. (colocación con -ly) | deeply / terribly / extremely / truly / really / sincerely / awfully | *Deeply sorry* es la más natural en formal.
 f Cuanto más leo, más aprendo. | The more I read[,|] the more I learn
 f Cuanto antes, mejor. | The sooner[,|] the better
 f Es con diferencia la mejor solución. | It['s| is] by far the best solution
-f Este piso es el doble de caro que el otro. | This [flat|apartment] is twice as expensive as the other [one|]
+f Este piso es el doble de caro que el otro. | This [flat|apartment] is twice as expensive as the other [one|] || This flat is twice the price of the other[| one] || This flat costs twice as much as the other[| one]
 f No es ni de lejos tan difícil como pensaba. | It['s| is] nowhere near as [difficult|hard] as I thought || It['s| is] nothing like as [difficult|hard] as I thought || It[ isn't|'s not] anywhere near as [difficult|hard] as I thought
-f Tomó la decisión de marcharse. | [He|She] made the decision to [leave|go] || [He|She] took the decision to [leave|go]
-f Está ligeramente mejor que ayer. | [He|She|It]['s| is] slightly better than yesterday
+f Tomó la decisión de marcharse. | [He|She] made the decision to [leave|go] || [He|She] took the decision to [leave|go] || [He|She] [decided|made up his mind|made up her mind] to [leave|go]
+f Está ligeramente mejor que ayer. | [He|She|It]['s| is] slightly better than yesterday || [He|She|It]['s| is] [a little|a bit|a little bit|slightly] better than [yesterday|he was yesterday|she was yesterday|it was yesterday]
 f Cuanta más gente venga, mejor. | The more people [that |who |]come[,|] the better
 p She's superior ___ him in rank. | to / than / of | *Superior **to***, nunca *than*.
 p Compared ___ last year, sales are up. | to / than / at | *Compared **to*** o *with*.
 p This wine is similar ___ the other. | to / than / as | *Similar **to***.
-p The project was a success ___ far. | by / from / at | *By far*.
+p This is the best solution ___ far. | by / from / at | *By far*.
 p He's ahead ___ his time. | of / to / from | *Ahead **of***.
 v by far = con diferencia = It's by far my favourite.
 v slightly = ligeramente = I'm slightly taller than her.
@@ -561,13 +561,13 @@ g Not until I arrived ___ how big it was. | did I see / I saw / I did see / saw 
 g He's believed ___ in the 1980s. | to have moved / to move / that he moved / moving | Repaso: *to have* + participio.
 h I look forward to ___ (hear) from you. | hearing | Repaso: *to* preposición.
 h It's high time you ___ (start) looking for a job. | started | Repaso: *it's time* + pasado.
-f Dicho esto, entiendo a los que no están de acuerdo. | Having said that[,|] I understand [those|people] who [don't agree|disagree]
+f Dicho esto, entiendo a los que no están de acuerdo. | Having said that[,|] I understand [those|people] who [don't agree|disagree] || That said[,|] I understand [those|people] who [don't agree|disagree] || Having said this[,|] I understand [those|people] who [don't agree|disagree]
 f Depende de lo que quieras hacer. | It depends on what you want to do
-f Habla como si lo supiera todo. | [He|She] [talks|speaks] as [if|though] [he|she] knew everything
+f Habla como si lo supiera todo. | [He|She] [talks|speaks] as [if|though] [he|she] knew everything || [He|She] [talks|speaks] as [if|though] [he|she] knew it all || [He|She] [talks|speaks] like [he|she] knows everything
 f Tengo muchas ganas de saber de ti. | I look forward to hearing from you || I'm [really |]looking forward to hearing from you
-f No tendrías que haber venido si estabas enfermo. | You [shouldn't|should not] have come if you were [ill|sick]
+f No tendrías que haber venido si estabas enfermo. | You [shouldn't|should not] have come if you were [ill|sick] || If you were [ill|sick][,|] you [shouldn't|should not] have come || You [shouldn't|should not] have come if you were [unwell|feeling ill|not well]
 f En cuanto termine el examen, te llamaré. | As soon as I [finish|'ve finished|have finished] the exam[,|] I['ll| will] [call|phone|ring] you || I['ll| will] [call|phone|ring] you as soon as I [finish|'ve finished|have finished] the exam
-f Llevo un año preparándome para esto. | I['ve| have] been preparing for this for a year || I['ve| have] been getting ready for this for a year
+f Llevo un año preparándome para esto. | I['ve| have] been preparing for this for a year || I['ve| have] been getting ready for this for a year || I['ve| have] been [preparing myself|training] for this for a year || I['ve| have] been preparing for this for one year
 f Si hubiera sabido lo fácil que era, no me habría preocupado. | If I[ had|'d] known how easy it was[,|] I wouldn't have worried || Had I known how easy it was[,|] I wouldn't have worried
 p ___ conclusion, I believe we should act now. | In / On / To | *In conclusion*, pero *to conclude*.
 p ___ a whole, the results are positive. | As / In / On | *As a whole* o *on the whole*.
