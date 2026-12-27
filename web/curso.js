@@ -95,6 +95,23 @@ const componer = indice => {
   return { titulo: control ? `Control del bloque ${bloque + 1}` : s.titulo, tipo: DIAS[dia], partes: [inicio, ...partes[dia](), ...(control ? [] : reforzar(dia, n))].filter(p => p.pasos.length) };
 };
 
+/* Sesión a medias: se guarda en cada paso para retomarla tras una recarga o en otro dispositivo. */
+const abiertas = {
+  guardar(tipo, datos, { cola, registro, ...avance }) {
+    const compacto = p => curso.catalogo[p.id] ? { id: p.id, t: p.t, repetida: p.repetida } : p;
+    almacen.guardar('abierta-' + tipo, JSON.parse(JSON.stringify({ ...datos, ...avance, pasos: cola.map(compacto), registro: registro.map(({ ok, repetida, parciales }) => ({ ok, repetida, parciales })) })));
+  },
+  leer(tipo) {
+    const a = almacen.leer('abierta-' + tipo);
+    if (!a.pasos || (tipo === 'leccion' && a.indice !== estado().leccion)) return null;
+    const pasos = a.pasos.map(p => { const base = p.t === 'tarjeta' ? paso(p.id) : curso.catalogo[p.id]; return base ? { ...base, ...p } : p; });
+    return pasos.every(p => TIPOS[p.t]) && a.i < pasos.length ? { ...a, pasos } : null;
+  },
+  quitar(tipo) { if (almacen.leer('abierta-' + tipo).pasos) almacen.guardar('abierta-' + tipo, {}); this.marcar(null); },
+  /* Marca de este navegador: distingue una recarga con la sesión en pantalla de haber salido con la ✕. */
+  marcar(tipo) { try { if (tipo) localStorage['lineab2-viva'] = JSON.stringify([tipo, Date.now()]); else localStorage.removeItem('lineab2-viva'); } catch {} },
+  viva() { try { const [tipo, t] = JSON.parse(localStorage['lineab2-viva']); return Date.now() - t < 72e5 ? tipo : null; } catch { return null; } },
+};
 const sumarMarca = (mapa, clave, ok, total) => {
   if (!clave) return mapa;
   let [a, b] = mapa[clave] ?? [0, 0];

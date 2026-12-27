@@ -28,6 +28,8 @@ const fusionar = (base, nuevo) => {
   if ('leccion' in base && 'leccion' in nuevo && base.inicio === nuevo.inicio && base.base === nuevo.base) salida.leccion = Math.max(base.leccion, nuevo.leccion);
   return salida;
 };
+/* Estos documentos valen enteros: mezclar dos versiones reviviría lo que ya se cerró. */
+const seMezcla = id => id !== 'prueba' && !id.startsWith('abierta-');
 const almacen = {
   docs: {}, coleccion: null, confirmado: false, estado: 'cargando', escuchas: [], colas: {},
   iniciar() {
@@ -49,8 +51,8 @@ const almacen = {
           for (const doc of foto.docs) {
             remotos.add(doc.id);
             const remoto = doc.data(), local = this.docs[doc.id];
-            if (!local || remoto.t > local.t) this.escribirLocal(doc.id, primera && local && doc.id !== 'prueba' ? fusionar(local, remoto) : structuredClone(remoto));
-            else if (primera && local.t > remoto.t) { if (doc.id !== 'prueba') this.escribirLocal(doc.id, fusionar(remoto, local)); this.subir(doc.id); }
+            if (!local || remoto.t > local.t) this.escribirLocal(doc.id, primera && local && seMezcla(doc.id) ? fusionar(local, remoto) : structuredClone(remoto));
+            else if (primera && local.t > remoto.t) { if (seMezcla(doc.id)) this.escribirLocal(doc.id, fusionar(remoto, local)); this.subir(doc.id); }
           }
           if (primera) Object.keys(this.docs).filter(d => !remotos.has(d)).forEach(d => this.subir(d));
           fin('cuenta');

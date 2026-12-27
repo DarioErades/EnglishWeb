@@ -38,4 +38,4 @@ En las frases, `[a|b]` son alternativas, `[|a]` es opcional y ` || ` separa trad
 
 ## Pruebas
 
-Con Playwright instalado: `node fuente/probar-prueba.js` y `node fuente/probar-curso.js`.
+Con Playwright instalado: `node fuente/probar-prueba.js`, `node fuente/probar-curso.js` y `node fuente/probar-recarga.js`.

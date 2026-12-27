@@ -15,16 +15,17 @@ const paginas = {
     if (!e.inicio) return this.bienvenida(prueba);
     if (e.leccion >= LECCIONES) return vista.innerHTML = banda('campo', '<h1>Has terminado las 52 semanas</h1><p>Repite la prueba de nivel y usa Practicar para mantener el ritmo hasta el examen.</p><a class="boton fuerte" href="#prueba">Repetir la prueba</a>');
     const sitio = situar(e.leccion), leccion = componer(e.leccion), hechas = e.leccion - e.base, minutos = leccion.partes.reduce((a, p) => a + p.min, 0);
-    const d = almacen.leer('dias', { d: {} }).d, hoy = fechaISO(), hechaHoy = d[hoy]?.l > 0;
+    const d = almacen.leer('dias', { d: {} }).d, hoy = fechaISO(), hechaHoy = d[hoy]?.l > 0, medias = abiertas.leer('leccion');
     const retraso = diasEntre(e.inicio, hoy) + (hechaHoy ? 1 : 0) - hechas;
     vista.innerHTML = banda('campo', `<div class="dos"><div><h1>${hechaHoy ? 'Lección de hoy hecha' : esc(leccion.titulo)}</h1>
       <p>${hechaHoy ? `Mañana toca ${leccion.tipo.toLowerCase()}: ${esc(leccion.titulo)}. Si te quedan ganas, puedes adelantarla.` : `Hoy toca ${leccion.tipo.toLowerCase()}. Semana ${sitio.semana + 1} de 52, día ${sitio.dia + 1} de 7.`}</p>
-      <div class="fila"><button type="button" class="${hechaHoy ? '' : 'fuerte'}" id="empezar">${hechaHoy ? 'Adelantar la siguiente' : 'Empezar la lección'}</button>${hechaHoy ? '<a class="boton fuerte" href="#practicar">Practicar un poco más</a>' : ''}</div>
+      <div class="fila"><button type="button" class="${hechaHoy ? '' : 'fuerte'}" id="empezar">${medias ? `Seguir la lección (paso ${medias.i + 1} de ${medias.pasos.length})` : hechaHoy ? 'Adelantar la siguiente' : 'Empezar la lección'}</button>${medias ? '<button type="button" id="denuevo">Empezarla de nuevo</button>' : ''}${hechaHoy ? '<a class="boton fuerte" href="#practicar">Practicar un poco más</a>' : ''}</div>
       <p class="nota" style="margin-top:14px">${retraso > 2 ? `Vas ${retraso} lecciones por detrás del calendario. No hace falta recuperarlas de golpe: una de más el fin de semana basta.` : ''}</p></div>
       ${billete({ de: nivelBloque(0), a: 'C1', porcentaje: 100 * e.leccion / LECCIONES, tira: [`Lección ${e.leccion + 1}`, etiquetaFecha(hoy)], datos: [['Bloque', `${sitio.bloque + 1} de 13`], ['Nivel', nivelBloque(sitio.bloque)], ['Duración', `unos ${minutos} min`]], pie: `<ul>${leccion.partes.map(p => `<li><span>${esc(p.nombre)}</span><span>${p.min} min</span></li>`).join('')}</ul>` })}</div>`)
       + banda('', `<h2>Esta semana</h2><ul class="semana">${DIAS.map((nombre, i) => `<li class="${i < sitio.dia ? 'hecho' : i === sitio.dia ? 'hoy' : ''}"><b>${i + 1}</b><span class="largo">${nombre}</span><span class="corto">${['Gram.', 'Oír', 'Frases', 'Leer', 'Hablar', 'Escr.', 'Rep.'][i]}</span></li>`).join('')}</ul>`)
       + banda('tono', `<div class="cifras"><div><b>${racha()}</b>${racha() === 1 ? 'día seguido' : 'días seguidos'}</div><div><b>${minutosTotales()}</b>minutos en total</div><div><b>${vencidas().length}</b>repasos pendientes</div><div><b>${hechas}</b>lecciones hechas</div></div><p class="nota" style="margin-top:14px">${avisoGuardado()}</p>`);
-    $('#empezar').onclick = () => empezarLeccion(e.leccion);
+    $('#empezar').onclick = () => empezarLeccion(e.leccion, medias);
+    if (medias) $('#denuevo').onclick = () => empezarLeccion(e.leccion);
   },
   bienvenida(prueba) {
     const amedias = prueba.avance > 0 && !prueba.resultado;
@@ -85,8 +86,9 @@ const paginas = {
   practicar() {
     if (!hayCurso()) return this.plan();
     const hasta = curso.semanas.slice(0, vistasHasta()), pendientes = vencidas().length, malos = Object.entries(tarjetas().c).filter(([, c]) => c[2] > 0 && c[1] < '9999');
-    const ia = 'Lo crea Claude al momento, a tu nivel.';
+    const ia = 'Lo crea Claude al momento, a tu nivel.', medias = abiertas.leer('practica');
     const lista = [
+      ...(medias ? [['Seguir donde lo dejaste', `${esc(medias.titulo)}: paso ${medias.i + 1} de ${medias.pasos.length}.`, null, false, () => practicar(medias.titulo, medias.pasos, medias)]] : []),
       ['Repaso pendiente', pendientes ? `${pendientes} tarjetas te esperan.` : 'Estás al día.', () => repaso(20), !pendientes],
       ['Sprint in, on, at', '15 huecos seguidos con las preposiciones que más confundes.', () => muestra(hasta.flatMap(s => s.p).concat(curso.semanas.slice(0, 9).flatMap(s => s.p)).filter((p, i, a) => a.indexOf(p) === i), 15)],
       ['Will, have to y compañía', 'Futuros, obligación, modales y condicionales.', () => muestra(curso.semanas.filter(s => ['futuro', 'obligacion', 'modales', 'condicionales'].includes(s.tema)).slice(0, 6).flatMap(s => [...s.g, ...s.f]), 12)],
@@ -194,13 +196,15 @@ const resumen = (registro, segundos) => {
   const notas = registro.filter(r => r.ok !== undefined && !r.repetida), ok = notas.reduce((a, r) => a + (r.parciales ? r.parciales.filter(p => p.ok).length : +r.ok), 0), total = notas.reduce((a, r) => a + (r.parciales?.length ?? 1), 0);
   return { ok, total, texto: `${total ? `${ok} de ${total} a la primera, en` : 'En'} ${Math.max(1, Math.round(segundos / 60))} min.` };
 };
-const empezarLeccion = indice => {
-  const l = componer(indice), { control, dia, bloque } = situar(indice);
+const empezarLeccion = (indice, previa) => {
+  const { control, dia, bloque } = situar(indice);
   abrirSesion({
-    titulo: 'la lección', pasos: l.partes.flatMap(p => p.pasos.map(x => ({ ...x }))), alPaso: anotarResultado,
-    alCerrar: ({ registro, segundos }) => { if (registro.length) sumarTiempo(segundos); pintar(); },
-    alTerminar: ({ registro, segundos }) => {
-      const e = estado(), r = resumen(registro, segundos);
+    titulo: 'la lección', pasos: previa?.pasos ?? componer(indice).partes.flatMap(p => p.pasos.map(x => ({ ...x }))), previa, alPaso: anotarResultado,
+    alAvanzar: foto => { abiertas.guardar('leccion', { indice }, foto); abiertas.marcar('leccion'); },
+    alCerrar: ({ registro, segundos }) => { abiertas.marcar(null); if (registro.length) sumarTiempo(segundos); pintar(); },
+    alTerminar: ({ registro, segundos, total }) => {
+      abiertas.quitar('leccion');
+      const e = estado(), r = resumen(registro, total);
       almacen.guardar('estado', { ...e, leccion: Math.max(e.leccion, indice + 1), ...(control && dia === 6 ? { controles: { ...e.controles, [bloque]: [r.ok, r.total] } } : {}) });
       sumarTiempo(segundos, { leccion: true });
       const pct = r.total ? r.ok / r.total : 1;
@@ -210,10 +214,14 @@ const empezarLeccion = indice => {
     },
   });
 };
-const practicar = (titulo, pasos) => {
-  const cerrar = ({ registro, segundos }) => { if (registro.length) sumarTiempo(segundos); pintar(); const r = resumen(registro, segundos); if ($('#estado') && registro.length) $('#estado').textContent = `${titulo}: ${r.texto}`; };
+const practicar = (titulo, pasos, previa) => {
+  const cerrar = ({ registro, segundos, total }) => { abiertas.marcar(null); if (registro.length) sumarTiempo(segundos); pintar(); const r = resumen(registro, total); if ($('#estado') && registro.length) $('#estado').textContent = `${titulo}: ${r.texto}`; };
   if (!pasos.length) { pintar(); if ($('#estado')) $('#estado').textContent = 'No hay ejercicios para esta práctica todavía.'; return; }
-  abrirSesion({ titulo, pasos: pasos.map(x => ({ ...x })), alPaso: anotarResultado, alCerrar: cerrar, alTerminar: cerrar });
+  abrirSesion({
+    titulo, pasos: pasos.map(x => ({ ...x })), previa, alPaso: anotarResultado, alCerrar: cerrar,
+    alAvanzar: foto => { abiertas.guardar('practica', { titulo }, foto); abiertas.marcar('practica'); },
+    alTerminar: x => { abiertas.quitar('practica'); cerrar(x); },
+  });
 };
 const generar = async tipo => {
   const nivel = nivelActual({ listening: 'listening', reading: 'lectura' }[tipo]), asuntos = ['viajes', 'deporte', 'tecnología', 'trabajo', 'ciencia', 'comida', 'ciudades', 'cine', 'medio ambiente', 'psicología', 'historia', 'dinero', 'estudios', 'salud'], asunto = muestra(asuntos, 1)[0];
@@ -240,5 +248,7 @@ addEventListener('hashchange', () => { pintar(); scrollTo(0, 0); });
 Promise.all([almacen.iniciar(), curso.cargar()]).then(() => {
   if (almacen.estado === 'cuenta' || !window.claude) cerrarPrueba();
   pintar();
+  const tipo = abiertas.viva(), medias = hayCurso() && tipo && abiertas.leer(tipo);
+  if (medias) tipo === 'leccion' ? empezarLeccion(medias.indice, medias) : practicar(medias.titulo, medias.pasos, medias);
   almacen.escuchas.push(() => { if (['', '#hoy'].includes(location.hash) && $('#sesion').hidden && !$('#fin')) pintar(); });
 });

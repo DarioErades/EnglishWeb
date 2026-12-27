@@ -157,11 +157,7 @@ const vistas = {
   },
   escribe(e, c) {
     c.caja.innerHTML = c.tipo(e) + `<p class="enunciado">${esc(e.consigna)}</p>${e.apoyo ? `<p class="nota">${marcado(e.apoyo)}</p>` : ''}<label class="nota" for="escrito">Tu texto en inglés</label><textarea id="escrito" lang="en" spellcheck="false"></textarea><p class="nota" id="cuenta">0 palabras</p><div id="correccion"></div>`;
-    const campo = $('#escrito', c.caja);
-    try { campo.value = sessionStorage['borrador:' + e.id] ?? ''; } catch {}
-    const actualizar = conectarCorreccion(e, c, campo, 'escribe');
-    campo.addEventListener('input', () => { try { sessionStorage['borrador:' + e.id] = campo.value; } catch {} });
-    actualizar();
+    conectarCorreccion(e, c, $('#escrito', c.caja), 'escribe');
   },
 };
 const contarPalabras = t => t.trim().split(/\s+/).filter(Boolean).length;
@@ -176,35 +172,52 @@ Responde solo con JSON: {"nivel":"A1|A2|B1|B2|C1 según este texto","resumen":"2
 Máximo 6 errores, los más importantes primero. Si no hay errores, lista vacía. No inventes errores.`, { modelTier: 'default' });
 const pintarCorreccion = r => `<div class="correccion"><h3>Nivel de este texto: ${esc(r.nivel)}</h3><p>${esc(r.resumen)}</p><div class="texto" lang="en">${esc(r.corregido)}</div>
   <ul>${(r.errores ?? []).map(x => `<li><p lang="en"><del>${esc(x.mal)}</del> → <ins>${esc(x.bien)}</ins></p><p>${esc(x.porque)}</p></li>`).join('')}</ul>${r.mejora ? `<p><b>Para subir de nivel:</b> ${esc(r.mejora)}</p>` : ''}</div>`;
+const borrador = {
+  leer(id) { try { return JSON.parse(localStorage['lineab2-borrador:' + id]); } catch { return null; } },
+  poner(id, datos) { try { localStorage['lineab2-borrador:' + id] = JSON.stringify(datos); } catch {} },
+  quitar(id) { try { localStorage.removeItem('lineab2-borrador:' + id); } catch {} },
+};
 const conectarCorreccion = (e, c, campo, tipo) => {
   const minimo = tipo === 'habla' ? 8 : 15;
   let hecho = false;
-  const cerrar = r => { if (campo.value.trim()) guardarTexto({ tipo, consigna: e.consigna, texto: campo.value, correccion: r ?? null, id: e.id }); c.seguir({ texto: campo.value, correccion: r ?? null }); };
+  const cerrar = r => { borrador.quitar(e.id); if (campo.value.trim()) guardarTexto({ tipo, consigna: e.consigna, texto: campo.value, correccion: r ?? null, id: e.id }); c.seguir({ texto: campo.value, correccion: r ?? null }); };
+  const mostrarCorreccion = r => {
+    hecho = true; campo.disabled = true; $('#correccion', c.caja).innerHTML = pintarCorreccion(r);
+    c.extra(''); c.pendiente = () => cerrar(r); c.boton('Continuar', c.pendiente);
+  };
   const corregirTexto = async () => {
     campo.disabled = true; c.boton('Corrigiendo…', null, false); c.extra('');
     try {
       const r = await pedirCorreccion(e.consigna, campo.value, tipo === 'habla');
-      hecho = true; $('#correccion', c.caja).innerHTML = pintarCorreccion(r); $('#correccion', c.caja).scrollIntoView({ block: 'start' });
+      borrador.poner(e.id, { texto: campo.value, correccion: r });
       if (!c.prueba) guardarPropias(r.errores);
-      c.pendiente = () => cerrar(r); c.boton('Continuar', c.pendiente);
+      if (!campo.isConnected) return;
+      mostrarCorreccion(r); $('#correccion', c.caja).scrollIntoView({ block: 'start' });
     } catch (error) {
       campo.disabled = false; $('#correccion', c.caja).innerHTML = `<p role="alert">${esc(motivo(error))}</p>`; actualizar();
     }
   };
   const actualizar = () => {
     if (hecho) return;
+    if (campo.value.trim()) borrador.poner(e.id, { texto: campo.value }); else borrador.quitar(e.id);
     const n = contarPalabras(campo.value);
     if ($('#cuenta', c.caja)) $('#cuenta', c.caja).textContent = `${n} palabras`;
     if (servicios.sample && n >= minimo) c.boton('Corregir con Claude', corregirTexto); else c.boton('Guardar', () => cerrar(), n >= minimo);
     c.extra(n >= minimo && servicios.sample ? 'Guardar sin corregir' : 'Saltar', () => cerrar());
   };
-  campo.addEventListener('input', actualizar); actualizar();
+  const previo = borrador.leer(e.id);
+  if (previo) campo.value = previo.texto;
+  campo.addEventListener('input', () => actualizar());
+  actualizar();
+  if (previo?.correccion) mostrarCorreccion(previo.correccion);
   return actualizar;
 };
 
-const abrirSesion = ({ titulo, pasos, prueba = false, desde = 0, alPaso, alTerminar, alCerrar }) => {
-  const raiz = $('#sesion'), cola = [...pasos], total = pasos.length, registro = [];
-  let i = desde, activo = 0, ultima = Date.now(), contexto = {}, repetidos = 0;
+const abrirSesion = ({ titulo, pasos, prueba = false, desde = 0, previa, alAvanzar, alPaso, alTerminar, alCerrar }) => {
+  const raiz = $('#sesion'), cola = [...pasos], registro = [...previa?.registro ?? []], antes = previa?.antes ?? 0;
+  let i = previa?.i ?? desde, activo = previa?.activo ?? 0, ultima = Date.now(), contexto = {}, repetidos = previa?.repetidos ?? 0;
+  /* «activo» es tiempo aún sin sumar al progreso; «antes», el que ya se sumó al salir otras veces. */
+  const foto = sumado => ({ cola, i, registro, repetidos, activo: sumado ? 0 : activo, antes: sumado ? antes + activo : antes });
   /* Cuenta solo tiempo activo: los parones de más de 90 s no suman. */
   const latir = () => { const t = Date.now(); activo += Math.min(t - ultima, 90000); ultima = t; };
   raiz.innerHTML = `<header><button type="button" id="salir" aria-label="Salir de ${esc(titulo)}">✕</button><div class="barra" role="progressbar" aria-label="Avance"><i></i></div><span id="puesto"></span></header><div id="paso" tabindex="-1"><div></div></div><div id="aviso" role="status" hidden><div></div></div><div id="pie"><div><button type="button" class="plano" id="extra"></button><button type="button" class="fuerte" id="principal"></button></div></div>`;
@@ -218,9 +231,10 @@ const abrirSesion = ({ titulo, pasos, prueba = false, desde = 0, alPaso, alTermi
   document.addEventListener('keydown', teclas);
   $('#salir').onclick = () => {
     if (contexto.pendiente) { contexto.pendiente(); if (raiz.hidden) return; }
-    latir(); cerrar(); alCerrar?.({ registro, segundos: activo / 1000 }); };
+    latir(); cerrar(); alAvanzar?.(foto(true)); alCerrar?.({ registro, segundos: activo / 1000, total: (antes + activo) / 1000 }); };
   const mostrar = () => {
-    if (i >= cola.length) { cerrar(); return alTerminar({ registro, segundos: activo / 1000 }); }
+    if (i >= cola.length) { cerrar(); return alTerminar({ registro, segundos: activo / 1000, total: (antes + activo) / 1000 }); }
+    alAvanzar?.(foto());
     const e = cola[i], caja = $('#paso>div');
     aviso.hidden = true; extra.textContent = ''; extra.hidden = true; $('#paso').scrollTop = 0;
     $('.barra i').style.width = `${100 * i / cola.length}%`; $('#puesto').textContent = `${i + 1}/${cola.length}`;
