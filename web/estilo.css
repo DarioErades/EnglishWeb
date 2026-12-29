@@ -87,3 +87,14 @@ ins{background:var(--fbien);text-decoration:none;font-weight:700;border-radius:3
 .correccion li{padding:12px 0;border-top:1px solid var(--linea)}.correccion p{margin:3px 0}
 .calor{display:grid;grid-auto-flow:column;grid-template-rows:repeat(7,14px);gap:3px;justify-content:start;overflow-x:auto;padding-bottom:6px}.calor i{width:14px;border-radius:3px;background:var(--linea)}.calor .a{background:light-dark(#8ea2f5,#4a62c9)}.calor .b{background:var(--azul)}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.enunciado.largo{font-size:1.08rem;font-weight:500;line-height:1.6;white-space:pre-line}
+.consejo{margin:-2px 0 18px}.consejo summary{cursor:pointer;color:var(--suave);font-size:14.5px;min-height:28px}.consejo p{margin:4px 0;color:var(--suave)}
+.numero{display:inline-block;min-width:3.4em;text-align:center;border-bottom:3px solid var(--naranja);padding:0 4px;color:var(--azul)}
+.mc .pregunta{display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;margin-bottom:14px;align-items:start}.mc .pregunta>p{margin:10px 0 0}.mc .opciones{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.mc .opciones button{padding:8px 10px;min-height:44px;overflow-wrap:anywhere}
+@media(max-width:560px){.mc .opciones{grid-template-columns:repeat(2,minmax(0,1fr))}}
+select.ok{border-color:var(--bien);background:var(--fbien)}select.no{border-color:var(--mal);background:var(--fmal)}
+.texto select{display:inline-block;width:5.2em;min-height:38px;padding:4px 6px;margin:2px 0}
+.letras{margin-bottom:20px}.letras li{padding:8px 0;border-top:1px solid var(--linea)}.letras b{display:inline-block;min-width:1.6em;color:var(--azul)}
+.parejas{margin-bottom:22px}.parejas li{display:grid;grid-template-columns:minmax(0,1fr) 5em;gap:12px;align-items:center;padding:8px 0;border-top:1px solid var(--linea)}
+.partes li{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:6px 18px;align-items:center;padding:12px 0;border-top:1px solid var(--linea)}.partes b{display:block}.partes span{color:var(--suave)}
+@media(max-width:560px){.partes li{grid-template-columns:minmax(0,1fr) auto}.partes li>.nota{grid-column:1;grid-row:2}#menu a{padding:12px 3px;font-size:14px}}

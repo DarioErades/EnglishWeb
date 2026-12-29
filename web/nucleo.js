@@ -118,15 +118,25 @@ const expandir = patron => {
   return m[1].split('|').flatMap(o => expandir(patron.slice(0, m.index) + o + patron.slice(m.index + m[0].length)));
 };
 const NUMEROS = 'zero one two three four five six seven eight nine ten eleven twelve'.split(' ');
-const AMERICANO = { color: 'colour', favorite: 'favourite', traveling: 'travelling', traveled: 'travelled', realize: 'realise', realized: 'realised', apologize: 'apologise', organized: 'organised', organize: 'organise', center: 'centre', theater: 'theatre', meters: 'metres', kilometers: 'kilometres', gray: 'grey', behavior: 'behaviour', humor: 'humour', labor: 'labour', honor: 'honour', flavor: 'flavour', favor: 'favour', rumor: 'rumour', analyze: 'analyse', traveler: 'traveller', canceling: 'cancelling', organizers: 'organisers', organizer: 'organiser', learned: 'learnt', alright: 'all right', mom: 'mum', neighbor: 'neighbour', neighbors: 'neighbours', ok: 'okay', canceled: 'cancelled', recognize: 'recognise' };
+const AMERICANO = { color: 'colour', favorite: 'favourite', traveling: 'travelling', traveled: 'travelled', realize: 'realise', realized: 'realised', apologize: 'apologise', organized: 'organised', organize: 'organise', center: 'centre', theater: 'theatre', meters: 'metres', kilometers: 'kilometres', gray: 'grey', behavior: 'behaviour', humor: 'humour', labor: 'labour', honor: 'honour', flavor: 'flavour', favor: 'favour', rumor: 'rumour', analyze: 'analyse', traveler: 'traveller', canceling: 'cancelling', organizers: 'organisers', organizer: 'organiser', learned: 'learnt', alright: 'all right', mom: 'mum', neighbor: 'neighbour', neighbors: 'neighbours', ok: 'okay', canceled: 'cancelled', recognize: 'recognise', whilst: 'while', amongst: 'among', toward: 'towards', dreamed: 'dreamt', burned: 'burnt', spelled: 'spelt', leaned: 'leant', smelled: 'smelt', spoiled: 'spoilt', spilled: 'spilt', program: 'programme', math: 'maths', jewelry: 'jewellery', tire: 'tyre', pajamas: 'pyjamas' };
 const normalizar = texto => texto.toLowerCase().replace(/[’‘`´]/g, "'").replace(/[.,!?;:"()¿¡…]/g, ' ').replace(/[-–—]/g, ' ')
   .replace(/\b(do|does|did|is|are|was|were|have|has|had|wo|ca|could|would|should|must|need|might)nt\b/g, "$1n't").replace(/\b(that|what|there|where|who|he|she)s\b/g, "$1's").replace(/\b(you|they)(ll|d)\b/g, "$1'$2").replace(/\b(i)m\b|\b(you|they)re\b|\b(i|you|they|we)ve\b/g, (p, a, b, c) => a ? "i'm" : b ? b + "'re" : c + "'ve")
   .replace(/\bwon't\b/g, 'will not').replace(/\bcan't\b|\bcannot\b/g, 'can not').replace(/n't\b/g, ' not')
   .replace(/'m\b/g, ' am').replace(/'re\b/g, ' are').replace(/'ve\b/g, ' have').replace(/'ll\b/g, ' will')
   .replace(/\b\d+\b/g, n => NUMEROS[n] ?? n).replace(/\b[a-z]+\b/g, p => Object.hasOwn(AMERICANO, p) ? AMERICANO[p] : p).replace(/\s+/g, ' ').trim();
 /* Solo en frases por traducir: palabras intercambiables que no hace falta repetir en cada patrón. */
-const EQUIVALENTES = { everybody: 'everyone', somebody: 'someone', anybody: 'anyone', nobody: 'no one', movie: 'film', movies: 'films', television: 'tv', telly: 'tv', father: 'dad', mother: 'mum', till: 'until', bicycle: 'bike', cellphone: 'phone', smartphone: 'phone', mobile: 'phone', holidays: 'holiday' };
-const unificar = texto => texto.replace(/\b(mobile|cell) phone\b/g, 'phone').replace(/\b[a-z]+\b/g, p => Object.hasOwn(EQUIVALENTES, p) ? EQUIVALENTES[p] : p);
+const EQUIVALENTES = { everybody: 'everyone', somebody: 'someone', anybody: 'anyone', nobody: 'no one', movie: 'film', movies: 'films', television: 'tv', telly: 'tv', father: 'dad', mother: 'mum', till: 'until', bicycle: 'bike', cellphone: 'phone', smartphone: 'phone', mobile: 'phone', holidays: 'holiday', vacation: 'holiday', vacations: 'holiday', perhaps: 'maybe', apartment: 'flat', soccer: 'football', kids: 'children', kid: 'child', elevator: 'lift', gasoline: 'petrol', gas: 'petrol', refrigerator: 'fridge', trash: 'rubbish', garbage: 'rubbish', sneakers: 'trainers', large: 'big', round: 'around', each: 'every', sick: 'ill', unwell: 'ill', poorly: 'ill', supper: 'dinner', shut: 'close', closed: 'close', begin: 'start', begins: 'starts', beginning: 'starting', stores: 'shops', store: 'shop', though: 'although', whom: 'who', lots: 'a lot', granddad: 'grandfather', grandad: 'grandfather', grandpa: 'grandfather', grandma: 'grandmother', granny: 'grandmother' };
+const MOMENTOS = '(?:yesterday|tomorrow|today|tonight|nowadays|(?:yesterday|tomorrow) (?:morning|afternoon|evening|night)|(?:last|next|this) (?:night|week|weekend|month|year|summer|winter|spring|autumn|morning|afternoon|evening|monday|tuesday|wednesday|thursday|friday|saturday|sunday)|(?:on|in|by) (?:monday|tuesday|wednesday|thursday|friday|saturday|sunday|january|february|march|april|may|june|july|august|september|october|november|december))';
+const FORMULAS = [
+  [/\b(mobile|cell) phone\b/g, 'phone'], [/\b(lots|plenty|loads|tons|a great deal) of\b/g, 'a lot of'], [/\beven though\b/g, 'although'], [/\bas though\b/g, 'as if'], [/\b(in order|so as) to\b/g, 'to'],
+  [/\b(i|we) shall\b/g, '$1 will'], [/\b(have|has) not got\b/g, (_, v) => v === 'has' ? 'does not have' : 'do not have'], [/\b(have|has) got\b/g, '$1'], [/\bon the weekend\b/g, 'at the weekend'], [/\bdifferent (to|than)\b/g, 'different from'],
+  [/\b(on my own|by myself|on your own|by yourself|on his own|by himself|on her own|by herself|on our own|by ourselves|on their own|by themselves)\b/g, 'alone'],
+  [/\b(is|are|was|were|am|be|been|so|not) really\b/g, '$1 very'], [/\beveryday\b/g, 'every day'], [/\b(right now|at the moment|currently)\b/g, 'now'],
+  [/\b(eat|take|grab)(?= (?:a |some |my |our |the )?(?:breakfast|lunch|dinner|supper|soup)\b)/g, 'have'], [/\b(eating|taking|grabbing)(?= (?:a |some |my |our |the )?(?:breakfast|lunch|dinner|supper|soup)\b)/g, 'having'], [/\b(ate|eaten|took|grabbed)(?= (?:a |some |my |our |the )?(?:breakfast|lunch|dinner|supper|soup)\b)/g, 'had'],
+  [/\b(say|says|said|think|thinks|thought|know|knows|knew|believe|believes|promise|promised|hope|hopes|sure|afraid|(?:told|tell|tells|promised) (?:me|you|him|her|us|them)) that (?=(?:i|you|he|she|it|we|they|there|the|my|your|his|her|our|their)\b)/g, '$1 '],
+  [new RegExp(`^(${MOMENTOS}) (.+)$`), '$2 $1'],
+];
+const unificar = texto => FORMULAS.reduce((t, [de, a]) => t.replace(de, a), texto).replace(/\b[a-z]+\b/g, p => Object.hasOwn(EQUIVALENTES, p) ? EQUIVALENTES[p] : p);
 const lecturas = texto => {
   let salidas = [''];
   for (const parte of normalizar(texto).split(/('s\b|'d\b)/)) {
@@ -154,8 +164,14 @@ const esErrata = (a, b) => {
   const sinFinal = t => t.replace(/[sdn]$/, '');
   return distintas.length > 0 && distintas.length < 3 && distintas.every(([p, q]) => p + q === 'mimy' || (q.length >= 5 && !palabrasReales.has(p) && distancia(p, q) === 1 && sinFinal(p) !== sinFinal(q)));
 };
+/* «If it rains, we'll stay» y «We'll stay if it rains» son la misma respuesta: basta con que el patrón tenga una de las dos. */
+const NEXOS = 'if|when|while|although|even though|though|unless|because|as soon as|before|after|by the time|until';
+const darVuelta = frase => {
+  const delante = frase.match(new RegExp(`^(${NEXOS}) ([^,]+), ([^,]+)$`, 'i')), detras = frase.match(new RegExp(`^(.+?),? (${NEXOS}) (.+)$`, 'i'));
+  return [frase, ...(delante ? [`${delante[3]} ${delante[1]} ${delante[2]}`] : detras ? [`${detras[2]} ${detras[3]}, ${detras[1]}`] : [])];
+};
 const corregir = (respuesta, patrones, libre = false) => {
-  const leer = t => libre ? lecturas(t).map(unificar) : lecturas(t), validas = patrones.flatMap(expandir), mias = leer(respuesta);
+  const leer = t => libre ? lecturas(t).map(unificar) : lecturas(t), validas = patrones.flatMap(expandir).flatMap(v => libre ? darVuelta(v) : v), mias = leer(respuesta);
   let mejor = validas[0], menor = Infinity;
   for (const v of validas) {
     const suyas = leer(v);

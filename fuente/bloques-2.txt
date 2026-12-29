@@ -84,12 +84,12 @@ g ___ you open the door for me, please? | Could / Should / May / Must | Petició
 h Children ___ eat so much sugar. It's bad for them. | shouldn't / should not | Consejo en negativo.
 h Next year I'll be ___ to drive. | able | *Be able to*.
 f Deberías hablar con tu jefe. | You [should|ought to] [talk|speak] to your boss || You [should|ought to] [talk|speak] with your boss
-f ¿Podrías repetirlo, por favor? | [Could|Can|Would] you [repeat that|say that again|repeat it] please || [Could|Can|Would] you please [repeat that|say that again|repeat it|say it again] || [Could|Can|Would] you [say it again|repeat that again|repeat] please
-f No deberíamos gastar tanto dinero. | We [shouldn't|should not] spend [so much|that much] money
+f ¿Podrías repetirlo, por favor? | [Could|Can|Would] you [repeat that|say that again|repeat it] please || [Could|Can|Would] you please [repeat that|say that again|repeat it|say it again] || [Could|Can|Would] you [say it again|repeat that again|repeat] please || Please [could|can|would] you [repeat that|repeat it|repeat|say that again|say it again] || [Could|Can|Would] you repeat that one more time please
+f No deberíamos gastar tanto dinero. | We [shouldn't|should not] spend [so much|that much] money || We ought not to spend [so much|that much] money || We shouldn't be spending [so much|that much] money
 f Mi abuelo sabía tocar el piano. | My [grandfather|grandpa|granddad] could play the piano || My [grandfather|grandpa|granddad] [knew how to|was able to] play the piano || My [grandfather|grandpa|granddad] could play piano
 f No podré ir a la reunión. | I [won't|will not] be able to [go to|come to|attend|make] the meeting || I [won't|will not] be able to be at the meeting || I['m| am] not going to be able to [go to|come to|attend|make] the meeting
-f Será mejor que te vayas ya. | You['d| had] better [go|leave] now || It would be better if you [left|went] now || It['ll| will] be better if you [leave|go] now || You should [go|leave] now
-f ¿Crees que debería comprarlo? | Do you think I should buy it || Do you think that I should buy it
+f Será mejor que te vayas ya. | You['d| had] better [go|leave] now || It would be better if you [left|went] now || It['ll| will] be better if you [leave|go] now || You should [go|leave] now || You'd better [get going|be going|be off|head off] || You'd best [go|leave] now || You['d| had] better [go|leave]
+f ¿Crees que debería comprarlo? | Do you think I should buy it || Do you think that I should buy it || Do you [think|reckon] [that |]I [should|ought to] [buy|get] it
 f Conseguimos encontrar un hotel. | We [managed|were able] to find a hotel || We succeeded in finding a hotel
 p You should put some cream ___ your face. | on / in / at | Superficie: **on**.
 p He was sitting ___ the corner of the room. | in / at / on | Rincón interior: **in**; esquina de la calle: *at* o *on*.
@@ -156,7 +156,7 @@ f Este ejercicio es más difícil que el anterior. | This exercise is [more diff
 f Es el mejor restaurante de la ciudad. | It['s| is] the best restaurant in [the city|town|the town]
 f No soy tan rápido como tú. | I'm not as [fast|quick] as you[| are] || I['m| am] not so [fast|quick] as you[| are] || You['re| are] [faster|quicker] than [me|I am]
 f Hay demasiada gente aquí. | There are too many people [here|in here] || It['s| is] too crowded [here|in here] | *People* es plural.
-f Necesitamos un poco más de tiempo. | We need a [little|bit] more time || We need a little bit more time || We need some more time
+f Necesitamos un poco más de tiempo. | We need a [little|bit] more time || We need a little bit more time || We need some more time || We need [a little|a bit|slightly] longer || We need slightly more time
 f Mi hermana es mucho más alta que yo. | My sister is [much|a lot|far] taller than [me|I am] || My sister is [way|a great deal] taller than [me|I am]
 f ¿Cuánta gente vino a la fiesta? | How many people [came to|went to] the party || How many people [attended|were at] the party
 f No tengo suficiente dinero para comprarlo. | I don't have enough money to buy it || I haven't got enough money to buy it
@@ -368,7 +368,7 @@ f ¿Qué harías si ganaras la lotería? | What would you do if you won the lott
 f Si estudias un poco cada día, aprobarás. | If you study a [little|bit] every day[,|] you['ll| will] pass || You['ll| will] pass if you study a [little|bit] every day || If you study a [little|bit] [each day|daily][,|] you['ll| will] pass || If you study a little bit every day[,|] you['ll| will] pass || If you study a [little|bit] every day[,|] you['ll| will] pass the [exam|test]
 f No iré a menos que vengas conmigo. | I [won't|will not] go unless you come with me || I['m| am] not going unless you come with me || Unless you come with me[,|] I [won't|will not] go || I [won't|will not] go if you don't come with me
 f Si supiera su número, la llamaría. | If I knew her number[,|] I[ would|'d] [call|phone|ring] her || I[ would|'d] [call|phone|ring] her if I knew her number
-f Si no te das prisa, perderás el autobús. | If you don't hurry[| up][,|] you['ll| will] miss the bus || You['ll| will] miss the bus if you don't hurry[| up] || Unless you hurry[| up][,|] you['ll| will] miss the bus || If you don't hurry[| up][,|] you['re| are] going to miss the bus
+f Si no te das prisa, perderás el autobús. | If you don't hurry[| up][,|] you['ll| will] miss the bus || You['ll| will] miss the bus if you don't hurry[| up] || Unless you hurry[| up][,|] you['ll| will] miss the bus || If you don't hurry[| up][,|] you['re| are] going to miss the bus || If you don't get a move on[,|] you['ll| will] miss the bus
 p If I were ___ charge, things would be different. | in / on / at | *In charge* = al mando.
 p I'd go by train or ___ foot. | on / by / in | **On foot**, pero *by car, by train*.
 p If you're ___ a hurry, take a taxi. | in / on / at | *In a hurry* = con prisa.

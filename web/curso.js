@@ -1,5 +1,5 @@
 /* Los ids de los ejercicios (tipo:semana:posición) enlazan con el progreso guardado: añade ejercicios al final de cada lista, no los reordenes. */
-const DIAS = ['Gramática', 'Listening', 'Formar frases', 'Reading', 'Speaking', 'Writing', 'Repaso'];
+const TIPOS_LECCION = ['Gramática y Part 4', 'Listening', 'Use of English', 'Reading', 'Speaking', 'Writing', 'Repaso'];
 const LECCIONES = 364;
 const INTERVALOS = [1, 2, 4, 8, 16, 35, 90];
 const NIVELES = ['A1', 'A2', 'B1', 'B2', 'C1'];
@@ -20,15 +20,26 @@ const curso = {
       alta('t', s.t, { t: 'transf', tema: s.tema }); alta('e', s.e, { t: 'error', tema: s.tema });
       s.v.forEach((v, i) => { v.id = `v:${n}:${i}`; this.catalogo[v.id] = v; });
       s.L.id = 'L:' + n; s.R.id = 'R:' + n;
+      if (n >= PRIMERA_EXAMEN) { s.L.parte = nivelUnidad(n) + (n < 21 ? '-l4' : '-l1'); s.t.forEach(t => { t.parte = nivelUnidad(n) + '-u4'; almacenExamen.alta(t, n); }); almacenExamen.alta({ ...s.L, t: 'escucha' }, n); }
+      this.altaExamen(s.x, n, n);
     });
+    this.controles.forEach((c, b) => this.altaExamen(c.x, 'c' + b, b * 3 + 2));
+  },
+  altaExamen(x, clave, unidad) {
+    if (!x) return;
+    const poner = (letra, extra) => { if (x[letra]) { Object.assign(x[letra], extra, { id: `x${letra}:${clave}` }); this.catalogo[x[letra].id] = x[letra]; almacenExamen.alta(x[letra], unidad); } };
+    poner('M', { t: 'mc' }); poner('C', { t: 'cloze' }); poner('F', { t: 'cloze', hab: 'vocabulario' }); poner('E', { hab: 'listening' }); poner('R', { hab: 'lectura' });
+    poner('S', { t: 'habla' }); poner('W', { t: 'escribe', apoyo: x.W ? `**${x.W.genero}**. En el examen tienes unos ${unidad < 21 ? 40 : 45} minutos, planificación incluida.` : '' });
   },
 };
+/* Desde esta unidad las lecciones siguen el formato de los exámenes de Cambridge. */
+const PRIMERA_EXAMEN = 4;
 const situar = indice => {
   const semana = Math.floor(indice / 7), bloque = Math.floor(semana / 4), puesto = semana % 4;
   return { semana, bloque, dia: indice % 7, control: puesto === 3, n: bloque * 3 + Math.min(puesto, 2) };
 };
 const tituloSemana = semana => { const { control, bloque, n } = situar(semana * 7); return control ? `Control del bloque ${bloque + 1}` : curso.semanas[n].titulo; };
-const nivelBloque = b => curso.semanas[b * 3].nivel;
+const nivelBloque = b => b < 1 ? 'B1' : b < 7 ? 'B2' : 'C1';
 
 const ESTADO = { inicio: null, base: 0, leccion: 0, temas: {}, habilidades: {} };
 const estado = () => almacen.leer('estado', ESTADO);
@@ -63,9 +74,9 @@ const dictados = (lista, n) => muestra(lista.flatMap(s => s.L.lineas).flatMap(([
 const medida = h => almacen.leer('prueba').resultado?.habilidades[h];
 const destaca = h => medida(h) >= 3;
 const flojea = h => { const [ok, n] = estado().habilidades[h] ?? [0, 0]; return medida(h) < 1.7 && !(n >= 30 && ok / n > .88); };
-const reforzar = (dia, n) => {
+const reforzar = (dia, n, soltura) => {
   const frases = [0, 3, 0, 2, 2, 0, 3][dia], preps = [4, 0, 2, 0, 0, 3, 0][dia], salida = [];
-  if (frases && flojea('frases')) salida.push({ nombre: 'Refuerzo: formar frases', min: frases, pasos: muestra(curso.semanas.slice(Math.max(0, n - 5), Math.max(1, n)).flatMap(s => s.f), frases).map((f, i) => i ? f : { ...f, t: 'orden' }) });
+  if (frases && flojea('frases')) salida.push({ nombre: 'Refuerzo: formar frases', min: frases, pasos: muestra(curso.semanas.slice(Math.max(0, n - 5), Math.max(1, n)).flatMap(s => s.f), frases).map((f, i) => i || soltura ? f : { ...f, t: 'orden' }) });
   if (preps && flojea('preposiciones')) salida.push({ nombre: 'Refuerzo: in, on, at', min: Math.ceil(preps / 2), pasos: muestra(curso.semanas.slice(0, Math.max(9, n)).flatMap(s => s.p), preps) });
   return salida;
 };
@@ -75,7 +86,25 @@ const componer = indice => {
   const preps = (desde, cuantas) => (control ? muestra(trio.flatMap(x => x.p), cuantas) : s.p.slice(desde, desde + cuantas));
   const palabras = desde => s.v.slice(desde, desde + 4).map(v => ({ ...v, t: 'palabra' }));
   const inicio = parte('Repaso para calentar', 3, repaso(dia === 6 ? 12 : 7));
-  const partes = control ? [
+  const x = control ? c.x : s.x, deExamen = !control && n >= PRIMERA_EXAMEN, hay = lista => lista.filter(Boolean), otroTexto = (control ? trio : [s]).map(y => ({ ...y.R, t: 'lectura' }));
+  const produce = lista => [...lista].sort((a, b) => (a.t === 'op') - (b.t === 'op'));
+  const partes = control && bloque ? [
+    () => [parte('Use of English como en el examen', 16, hay([x?.M, { ...c.cloze, t: 'cloze', id: `C:${bloque}`, parte: nivelUnidad(n) + '-u2' }, { ...c.formacion, t: 'cloze', id: `F:${bloque}`, parte: nivelUnidad(n) + '-u3' }, ...muestra(trio.flatMap(y => y.t), 6)]))],
+    () => [parte('Listening otra vez, sin ayudas', 6, muestra(trio, 2).map(y => y.x?.E ?? { ...y.L, t: 'escucha' })), parte('Dictado', 5, dictados(trio, 4))],
+    () => [parte('Formar frases', 9, muestra(trio.flatMap(y => y.f), 9)), parte('in, on, at', 2, preps(0, 5))],
+    () => [parte('Reading: tres textos cortos', 11, otroTexto)],
+    () => [parte('Speaking', 9, [...dictados(trio, 2).map(d => ({ ...d, t: 'repite' })), x?.S ?? { t: 'habla', id: `S:c${bloque}`, consigna: c.S }])],
+    () => [parte('Writing de examen', 14, [{ t: 'escribe', id: `W:c${bloque}`, consigna: c.W, parte: nivelUnidad(n) + (/^(Ensayo|Simulacro)/.test(c.W) ? '-w1' : '-w2'), apoyo: 'Planifica 2 minutos, escribe 10 y revisa 2.' }])],
+    () => [parte('Control del bloque', 14, barajar([...muestra(produce(trio.flatMap(y => y.g)).slice(0, 9), 6), ...muestra(trio.flatMap(y => y.f), 5), ...muestra(trio.flatMap(y => y.p), 3), ...muestra(trio.flatMap(y => y.t), 5), ...muestra(trio.flatMap(y => y.v), 3).map(v => paso(v.id))]))],
+  ] : deExamen && x ? [
+    () => [parte(s.titulo, 5, [{ ...s.regla, t: 'regla', titulo: s.titulo }, ...produce(s.g).slice(0, 4)]), parte('Transformaciones (Part 4)', 7, s.t), parte('Formar frases', 3, s.f.slice(0, 2))],
+    () => [parte('Palabras nuevas', 2, palabras(0)), parte('Listening de examen', 6, hay([x.E, { ...s.L, t: 'escucha' }])), parte('Dictado', 2, dictados([s], 2))],
+    () => [parte('Texto con opciones (Part 1)', 4, hay([x.M])), parte('Texto con huecos (Part 2)', 4, hay([x.C])), parte('Formar frases', 4, s.f.slice(2, 6)), parte('Caza el error', 2, s.e)],
+    () => [parte('Palabras nuevas', 2, palabras(4)), parte('Reading de examen', 9, [x.R ?? otroTexto[0]])],
+    () => [parte('Formación de palabras (Part 3)', 4, hay([x.F])), parte('Escucha y repite', 1, dictados([s], 2).map(d => ({ ...d, t: 'repite' }))), parte('Speaking de examen', 6, [x.S])],
+    () => [parte('Writing de examen', 14, [x.W])],
+    () => [parte('Mezcla de la unidad', 7, muestra([...produce(s.g).slice(0, 4), ...s.f.slice(2), ...s.t], 9)), parte('Tus puntos flojos', 4, refuerzo(5)), parte('in, on, at', 2, muestra(curso.semanas.slice(0, n + 1).flatMap(y => y.p), 5))],
+  ] : control ? [
     () => [parte('Gramática del bloque', 7, muestra(trio.flatMap(x => x.g), 11)), parte('in, on, at', 2, preps(0, 4)), parte('Use of English', 3, [{ ...c.cloze, t: 'cloze', id: `C:${bloque}` }])],
     () => [parte('Listening otra vez, sin ayudas', 5, [{ ...muestra(trio, 1)[0].L, t: 'escucha' }]), parte('Dictado', 6, dictados(trio, 5))],
     () => [parte('Formar frases', 10, [...muestra(trio.flatMap(x => x.f), 2).map(f => ({ ...f, t: 'orden' })), ...muestra(trio.flatMap(x => x.f), 7)])],
@@ -89,10 +118,10 @@ const componer = indice => {
     () => [parte('Formar frases', 9, [...s.f.slice(3, 5).map(f => ({ ...f, t: 'orden' })), ...s.f.slice(3)]), parte('Caza el error', 2, s.e), parte('in, on, at', 1, preps(3, 1))],
     () => [parte('Palabras nuevas', 2, palabras(4)), parte('Reading', 6, [{ ...s.R, t: 'lectura' }]), parte('Transformaciones', 4, s.t)],
     () => [parte('Escucha y repite', 3, dictados([s], 4).map(d => ({ ...d, t: 'repite' }))), parte('Speaking', 6, [{ t: 'habla', id: 'S:' + n, consigna: s.S }]), parte('in, on, at', 1, muestra(curso.semanas.slice(0, n + 1).flatMap(x => x.p), 4))],
-    () => [parte('Writing', 12, [{ t: 'escribe', id: 'W:' + n, consigna: s.W, apoyo: `Intenta usar lo de esta semana: **${s.titulo}**.` }])],
-    () => [parte('Mezcla de la semana', 6, muestra([...s.g, ...s.f, ...s.t], 8)), parte('Tus puntos flojos', 4, refuerzo(5)), parte('in, on, at', 2, muestra(curso.semanas.slice(0, n + 1).flatMap(x => x.p), 5))],
+    () => [parte('Writing', 12, [{ t: 'escribe', id: 'W:' + n, consigna: s.W, apoyo: `Intenta usar lo de esta unidad: **${s.titulo}**.` }])],
+    () => [parte('Mezcla de la unidad', 6, muestra([...s.g, ...s.f, ...s.t], 8)), parte('Tus puntos flojos', 4, refuerzo(5)), parte('in, on, at', 2, muestra(curso.semanas.slice(0, n + 1).flatMap(x => x.p), 5))],
   ];
-  return { titulo: control ? `Control del bloque ${bloque + 1}` : s.titulo, tipo: DIAS[dia], partes: [inicio, ...partes[dia](), ...(control ? [] : reforzar(dia, n))].filter(p => p.pasos.length) };
+  return { titulo: control ? `Control del bloque ${bloque + 1}` : s.titulo, tipo: TIPOS_LECCION[dia], partes: [inicio, ...partes[dia](), ...(control ? [] : reforzar(dia, n, deExamen))].filter(p => p.pasos.length) };
 };
 
 /* Sesión a medias: se guarda en cada paso para retomarla tras una recarga o en otro dispositivo. */
@@ -121,6 +150,7 @@ const sumarMarca = (mapa, clave, ok, total) => {
   return { ...mapa, [clave]: [a, b] };
 };
 const anotarResultado = r => {
+  almacenExamen.anotar(r);
   const hoy = fechaISO(), mazo = tarjetas().c, previa = r.id && mazo[r.id];
   if (r.vista) { if (!previa) almacen.guardar('tarjetas', { c: { ...mazo, [r.id]: [0, sumarDias(hoy, 1), 0] } }); return; }
   if (r.ok === undefined) {
@@ -149,13 +179,6 @@ const sumarTiempo = (segundos, extra = {}) => {
   const hoy = fechaISO(), d = almacen.leer('dias', { d: {} }).d, previo = d[hoy] ?? { s: 0, l: 0 };
   almacen.guardar('dias', { d: { ...d, [hoy]: { s: previo.s + Math.round(segundos), l: previo.l + (extra.leccion ? 1 : 0) } } });
 };
-const racha = () => {
-  const d = almacen.leer('dias', { d: {} }).d; let dia = fechaISO(), n = 0;
-  if (!d[dia]?.l) dia = sumarDias(dia, -1);
-  while (d[dia]?.l) { n++; dia = sumarDias(dia, -1); }
-  return n;
-};
-
 /* Nivel de 0 (A1) a 4 (C1): cada banda suma lo dominado, descontado el azar, y pesa menos si la anterior flojea. */
 const nivelNumerico = (marcas, azar = .25) => {
   const dominio = ['A2', 'B1', 'B2', 'C1'].map(n => {

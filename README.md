@@ -1,6 +1,6 @@
 # Línea B2
 
-Web para aprender inglés desde A2/B1 hasta B2/C1 con lecciones de unos 15 minutos al día: 52 semanas, 13 bloques, prueba de nivel, repaso espaciado, listening, speaking, writing y refuerzo de lo que más cuesta.
+Web para aprender inglés a tu ritmo desde B1 hasta B2/C1: 52 unidades en 13 bloques, sin calendario, con ejercicios que siguen el formato del B2 First (bloques 2 a 7) y del C1 Advanced (bloques 8 a 13). Incluye prueba de nivel, repaso espaciado, listening, speaking, writing y simulacros con reloj.
 
 ## Abrirla en local
 
@@ -15,6 +15,7 @@ Fuera de claude.ai funcionan las lecciones, la prueba y los repasos. El progreso
 - `web/`: la aplicación, sin compilación ni dependencias.
   - `nucleo.js`: guardado, audio y corrección de frases.
   - `ejercicios.js`: tipos de ejercicio y sesiones.
+  - `examen.js`: partes de los dos exámenes, consejos y simulacros.
   - `curso.js`: composición de lecciones, repasos y nivel.
   - `app.js`: páginas.
   - `datos/`: curso y prueba de nivel.
@@ -22,11 +23,11 @@ Fuera de claude.ai funcionan las lecciones, la prueba y los repasos. El progreso
 
 ## Cambiar el contenido
 
-Edita `fuente/bloques-*.txt` y ejecuta `node fuente/compilar.js`. Añade ejercicios solo al final de cada lista: su posición es el identificador del progreso guardado.
+Edita `fuente/bloques-*.txt` (temas) o `fuente/examen-*.txt` (material de examen) y ejecuta `node fuente/compilar.js`. Añade ejercicios solo al final de cada lista: su posición es el identificador del progreso guardado.
 
 | Línea | Contenido |
 | --- | --- |
-| `#` `>` `+` `!` | semana, regla, ejemplo, error que corregir |
+| `#` `>` `+` `!` | unidad, regla, ejemplo, error que corregir |
 | `g` `h` `p` | opciones (la correcta primero), hueco escrito, preposición |
 | `f` `t` `v` | frase por traducir, transformación, vocabulario |
 | `L` `A:` `B:` `C:` | listening y sus voces |
@@ -34,8 +35,10 @@ Edita `fuente/bloques-*.txt` y ejecuta `node fuente/compilar.js`. Añade ejercic
 | `S` `W` | consignas de speaking y writing |
 | `=` `C` `F` | control de bloque y sus textos con huecos |
 
+En `examen-*.txt`, `@ 5` abre una unidad y `@ c3` un control: `M`, `C`, `F` y `t` son las partes 1 a 4 de Use of English; `E2` y `E3`, listenings; `R5` a `R8`, lecturas; `S` y `W`, consignas con su parte. En `M` la primera opción es la correcta.
+
 En las frases, `[a|b]` son alternativas, `[|a]` es opcional y ` || ` separa traducciones distintas.
 
 ## Pruebas
 
-Con Playwright instalado: `node fuente/probar-prueba.js`, `node fuente/probar-curso.js` y `node fuente/probar-recarga.js`.
+Con Playwright instalado: `node fuente/probar-prueba.js`, `node fuente/probar-curso.js`, `node fuente/probar-examen.js` y `node fuente/probar-recarga.js`.

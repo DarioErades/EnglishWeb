@@ -1,0 +1,124 @@
+@ 31
+M Walking the length of a country | Having {sold/priced/bargained/paid} nearly everything she owned, 58-year-old Jo Kemp set {off/up/in/down} from Land's End with a tent and a pair of boots a size too small. Walking twenty miles a day {takes/makes/has/does} its toll on the body, and by the second week she was on the {verge/border/limit/rim} of giving up. What {kept/held/left/stayed} her going was the kindness of strangers. {Given/Giving/Gave/Give} the state of her feet, a farmer in Shropshire insisted on driving her to a doctor, then took her back to the exact {spot/mark/dot/stain} where he had found her. She reached John o' Groats after eleven weeks, {having/being/doing/making} worn out three pairs of socks for every pair of boots.
+C The postman's palace | {While/When/Whilst} doing his rounds in 1879, a French postman called Ferdinand Cheval tripped over a stone. Struck {by} its strange shape, he put it in his pocket. The next day he returned {to} the same place and found others, even more beautiful. {Having} never studied architecture, he spent the following thirty-three years building a palace, working mostly {at} night by the light of an oil lamp. His neighbours, not {knowing} what to make of him, thought he was mad. {Seen/Viewed} from a distance, the building might be a temple or a castle. Now protected by the state, it is visited by well {over} a hundred thousand people a year.
+F Deep breath | {Competitive:COMPETE} freedivers descend to {extraordinary:ORDINARY} depths on a single breath. Their {achievements:ACHIEVE} seem to defy {medical:MEDICINE} science: at a hundred metres, the lungs shrink to the size of oranges. Contrary to what one might expect, the secret is not strength but {relaxation:RELAX}. Champions describe a state of {emptiness:EMPTY} in which the heart slows to about thirty beats a minute. The sport is {undoubtedly:DOUBT} dangerous, and {supervision:SUPERVISE} is essential at all times. Yet those who practise it speak of the depths with something close to love.
+t She didn't know what to say, so she kept quiet. | KNOWING | ___ to say, she kept quiet. | Not knowing what
+t After he had finished his speech, he sat down. | HAVING | ___ his speech, he sat down. | Having come to the end of / Having got to the end of / Having reached the end of
+t Because he was ill, he missed the final. | OWING | He missed the final ___ fact that he was ill. | owing to the
+E2 Alone with the bees | You will hear a man called Amir Haddad talking about city beekeeping. Complete the sentences.
+C: Having spent my entire career as a chef, I knew a good deal about honey and absolutely nothing about bees. Then I woke up one morning to find that several thousand of them had moved into my chimney.
+C: I rang the council, who were hopeless. Eventually I got hold of a nun, Sister Agnes, who turned up on a motorbike, looked up the chimney and said, "You've been chosen, dear." I've been keeping bees ever since.
+C: Being in the middle of a city, my bees actually do better than their cousins in the countryside. Farmland tends to be one single crop, whereas within a mile of my roof there are gardens, parks and, above all, cemeteries. Cemeteries are paradise for bees.
+C: People ask whether I get stung. Having been stung some two hundred times, I can report that the worst place is the ear. And please don't wear perfume near a hive. To a bee, certain perfumes smell like an alarm.
+C: The honey changes from year to year. In 2020, with everybody stuck at home, people planted things, and it was the best harvest we'd ever had. The following year somebody opened a sweet factory, and it came out bright blue. I sold every jar!
+C: I now run classes in a prison. Seen from the outside, that may seem an odd choice. But bees can tell if you're angry. You have to slow down or suffer the consequences, and quite a few of the men have told me it's the only hour in the week when they feel calm.
+? Before he kept bees, Amir worked as a {chef}.
+? A swarm of bees settled in his {chimney}.
+? He was helped by a {nun} who came on a motorbike.
+? He says that the best places for city bees are {cemeteries}.
+? In his experience, the most painful place to be stung is the {ear}.
+? He warns people not to wear {perfume} near bees.
+? A sweet factory caused his honey to turn {blue/bright blue}.
+? He now teaches beekeeping in a {prison}.
+R6 The last man on the mountain
+~ Every winter, when the last cable car has gone down and the hotels have been locked up, one man stays behind. Working alone from November to April, Luca Ferri is responsible for a weather station at two thousand nine hundred metres. [1]
+~ He applied for the post after seeing an advert that he took to be a joke. "Must enjoy own company," it said. "Must not enjoy it too much." [2]
+~ His days are governed by a timetable that he drew up himself and pinned to the wall. Having taken his readings at six, he shovels snow, bakes, repairs whatever the wind has broken and, at four o'clock sharp, puts on a clean shirt. [3]
+~ Asked what he misses, he takes his time to answer. It isn't restaurants, or even people, exactly. [4] Up here, he explains, everything that makes a noise is either him or the weather.
+~ And in the spring, when the first skiers come stumbling into the hut, red-faced and shouting? He admits to finding it hard. [5] After about a week, he says, he starts to understand what they are talking about, and after two he can even pretend to be interested.
+- His nearest neighbour is a two-hour walk away, on a good day, and there are not many of those.
+- It struck him as the most sensible sentence he had ever read, and he sent off his application that afternoon.
+- Nobody is going to see it, of course. That, he says, is precisely the point.
+- What he longs for is to overhear something: a quarrel through a wall, or a stranger laughing at a joke that he hasn't heard.
+- For the first few days he keeps the radio on, so as to get used to the sound of voices again.
+- The cable car company has offered to pay him twice as much if he agrees to work through the summer.
+S 2 | Photo A: a hiker standing alone on the top of a mountain. Photo B: a student studying late at night in an empty library. Photo C: an elderly woman eating alone in a restaurant. Compare two of the photographs and say why the people might be alone, and how they might be feeling about it. Speak for one minute.
+W Report | You have just finished a three-month work placement abroad. The organisation that paid for it has asked you for a report. Describe what you did, evaluate how far it met your expectations, and recommend improvements for future participants. (220-260 words)
+
+@ 32
+M Should voting be compulsory? | In Australia, those who fail to vote without a good reason are {liable/reliable/capable/probable} to a fine. Supporters of compulsory voting argue that it is vital that everyone {have/having/had/haves} a say, not merely the old and the wealthy. When turnout is high, they {maintain/keep/support/remain}, politicians are obliged to {address/direct/speak/adress} the concerns of the whole population. Opponents {counter/oppose/contrast/deny} that a vote cast reluctantly is of little {worth/worthy/price/worthless}, and that the right to vote must surely {include/enclose/conclude/consist} the right not to. Oddly {enough/though/much/quite}, surveys show that most Australians are perfectly happy with the system. The sausages sold outside polling stations may have something to do with it.
+C A letter to the editor | Sir, I read {with} astonishment your suggestion that the public library {be} closed on Saturdays. If anything, it is essential that it {should} stay open longer. {Were} the council to visit it on any weekend, it would find every seat taken, {not} least by students who have nowhere {else} to work. I would therefore urge {that} the decision be reconsidered. May I also propose that councillors try to spend a winter afternoon at home without heating {before} they next describe the building as "underused"?
+F Advice from the ancients | More than two thousand years ago, Hippocrates is said to have insisted that walking was the best medicine. Modern research has largely confirmed the {wisdom:WISE} of his words. {Daily:DAY} exercise reduces the {likelihood:LIKELY} of heart disease and has a {measurable:MEASURE} effect on mood. Some doctors have started issuing "green {prescriptions:PRESCRIBE}": a weekly walk in the park. {Critics:CRITICISE} fear that serious conditions may go {untreated:TREAT}. Used {sensibly:SENSE}, however, it costs nothing and has no side effects.
+t "You should apply for the scholarship," my tutor told me. | RECOMMENDED | My tutor ___ for the scholarship. | recommended that I apply / recommended that I should apply / recommended that I applied
+t Everyone must sign the document. | ESSENTIAL | It ___ the document. | is essential that everyone sign / is essential that everyone signs / is essential for everyone to sign / is essential that everybody signs / is essential for everybody to sign
+t "Why don't we take a taxi?" said Marta. | SUGGESTED | Marta ___ a taxi. | suggested that we take / suggested that we should take / suggested that we took / suggested that they should take
+E3 Speaking up | You will hear five people talking about a time when they complained or made a demand. For each speaker, choose what they wanted and what the result was. | What did each speaker want? | What was the result?
+A: The tree outside my window was two hundred years old, and they wanted to turn it into a parking space. I insisted that they come and tell me to my face. So the mayor did. We had tea. It's still there, and there's a bench under it now with my name on, which is mortifying.
+B: I'd asked, very politely, that my name be spelled correctly on my own degree certificate. Three times! In the end I gave up and learned to live with it. I'm the only person I know who's officially called "Berbara".
+C: We demanded that the canteen stop using plastic cups. The director said that he'd consider it when hell froze over. So we all brought our own mugs, all four hundred of us, on the same day. A month later he was giving interviews about how it had been his idea.
+A: The flight was nineteen hours late, and I proposed that they pay for the hotel, as the law requires. They sent me a voucher for a sandwich. I took them to court and won, and I got enough to pay for the entire holiday.
+B: I'd recommended that my mother be moved to a quieter ward. They said it was out of the question. Well, one of the nurses overheard me, and she came in on her day off to sit with Mum. We're godparents to her little boy these days.
+- to save something from being destroyed
+- to have an error corrected
+- to change a harmful practice
+- to receive compensation
+- better conditions for a relative
+- a refund for faulty goods
+- a longer deadline
+- an improvement in salary
+* The speaker received unwanted recognition.
+* The problem was never solved.
+* Somebody else took the credit.
+* The speaker gained more than expected.
+* The speaker made a lasting friendship.
+* The speaker lost his or her job.
+* The speaker had to apologise.
+* The rules were made stricter.
+R7 Four campaigners
+~ A. Greta Holm, noise: I'm often portrayed as a woman who hates fun, which is unfair: I play the drums. What I object to is sound that nobody has chosen, the music in lifts, in shops, in dentists' chairs. We began by asking one supermarket to try a silent hour. They agreed in order to get rid of us, and sales went up. It's now in eleven hundred branches. I've learned never to appeal to people's better nature if you can appeal to their till.
+~ B. Abdul Rahim, footpaths: There are thousands of miles of ancient paths that will be lost for ever unless somebody walks them and writes them down. The deadline is set by law, and it's coming. So every weekend, thirty or forty of us set out with maps older than the railways. Farmers threaten us, now and then. I always recommend that a new volunteer be sent to the angriest one, because nobody can resist being asked about the history of his own field.
+~ C. Sylvie Roux, school meals: I went into politics by accident. I'd eaten a lunch at my daughter's school and wrote four furious lines about it online before going to bed. By the morning it had been shared sixty thousand times. I was thrilled, and then I was terrified, because people expected me to know what to do next, and I hadn't a clue. I still haven't, really. I ask cooks. It's a method I'd recommend to more politicians.
+~ D. Ken Watts, telephone boxes: Everyone laughs, and I let them. When a village loses its last phone box, it loses the only light on the road, and often the only shelter. We've turned them into libraries, greenhouses, and one very small museum of buttons. We lose more often than we win, I should say. But I was a goalkeeper for a dreadful team in my youth, and I've never since expected to be judged on the score.
+? became known because of something written in anger | C
+? has found it effective to appeal to financial interest | A
+? is working against a time limit | B
+? is not discouraged by frequent failure | D
+? thinks that people have the wrong impression of him or her | A
+? relies on the knowledge of experts | C
+? uses an opponent's interests to win him over | B
+? gives old objects a new purpose | D
+? was unprepared for the public's expectations | C
+? mentions an experience in sport that shaped his or her attitude | D
+S 3 | Here are some ways in which people can try to change things in society: voting; protesting in the street; boycotting companies; volunteering; using social media. Discuss how effective each of them is (two minutes). Then decide which one is most likely to appeal to young people (one minute).
+W Email | The local council has proposed closing a sports centre that you use. Write an email to the head of the council, explaining the effect that this would have on different groups of people, questioning the reasons given, and suggesting an alternative way of saving money. (220-260 words)
+
+@ c10
+M The scent of old books | Few smells are as instantly {recognisable/recognising/reminding/noticing} as that of an old book. Chemists have {established/set/founded/settled} that it comes from the slow breakdown of paper, which {gives/takes/lets/puts} off hints of vanilla and almond. {Far/Long/Away/Wide} from being a mere curiosity, it can help curators to judge the {state/stage/status/statement} of a volume without touching it. A team in London has gone one {step/foot/walk/march} further, proposing that certain smells {be/are/being/been} protected as part of our cultural heritage. The idea may raise a few {eyebrows/ears/noses/hands}, but once a smell has gone, no photograph will bring it back.
+S 2 | Photo A: a protest march in the rain. Photo B: a boy handing out leaflets in the street. Photo C: a woman giving a speech to a half-empty hall. Compare two of the photographs and say what the people might be hoping to achieve, and how likely they are to succeed. Speak for one minute.
+
+@ 33
+M The doctor who wasn't | Ferdinand Demara is widely {regarded/looked/regretted/seemed} as one of the greatest impostors of the twentieth century. At one time or another he is {believed/trusted/convinced/relied} to have worked as a monk, a prison officer and a teacher, all {under/below/with/on} false names. In 1951, {posing/putting/imitating/feigning} as a naval surgeon, he found himself {faced/headed/fronted/eyed} with sixteen wounded men. He is said to have {locked/closed/kept/hidden} himself in his cabin with a medical textbook, and then operated. All of them survived. His cover was only {blown/broken/thrown/burst} when a newspaper story was read by the mother of the real doctor. Asked why he had done it, he gave a characteristically simple {account/count/recount/report}: "Rascality, pure rascality."
+C The city of gold | {There} is thought to have been a city, somewhere in the Amazon, whose streets were paved with gold. Generation {after} generation of explorers set out to find it, and a good {many/few} never returned. Percy Fawcett, last heard {of/from} in 1925, was one of them. He was reported {to} have been killed, to have gone mad, and to {be} living happily as the chief of a tribe. It has since {been} shown, with the help of lasers, that the forest does indeed hide the remains of large settlements. {As} for the gold, it appears to have existed only in the minds of those who looked for it.
+F Fact-checking | A claim repeated often enough becomes {believable:BELIEVE}, however {unlikely:LIKE} it may be. This is known as the illusory truth effect, and even {knowledgeable:KNOW} people fall victim to it. Fact-checkers try to limit the {circulation:CIRCULATE} of false information, but their task is {overwhelming:OVERWHELM}. An {inaccuracy:ACCURATE} can circle the globe before anyone has issued a {correction:CORRECT}. The best {defence:DEFEND} is probably the simplest one: pause before you share.
+t People say that she speaks nine languages. | SAID | She ___ nine languages. | is said to speak / is said to be fluent in
+t They think that the painting was stolen by a guard. | THOUGHT | The painting ___ stolen by a guard. | is thought to have been
+t It seems that nobody told him about the change of plan. | APPEARS | He ___ been told about the change of plan. | appears not to have
+E2 The weather detective | You will hear a woman called Clare Bishop talking about historical weather. Complete the sentences.
+A: Everyone's grandmother claims that the summers used to be longer. My job is to find out whether everyone's grandmother is right.
+A: Official records only go back about a hundred and seventy years, so before that you have to be a detective. I started out with wine. The dates of the grape harvest in Burgundy have been written down since 1354, and an early harvest is known to mean a hot spring.
+A: Then there are ships' logbooks, which are a gold mine. A captain might lie about his cargo, but he never lied about the wind. Volunteers have typed up over three million observations for us, most of them during lockdown.
+A: My favourite source is a vicar in Norfolk, who recorded the temperature in his bedroom every morning for forty years. On one occasion the ink had frozen, and he apologised for writing in pencil.
+A: The most dramatic year was 1816. A volcano had erupted in Indonesia, and there's believed to have been snow in June in New England. Crops failed, and horses starved. Some historians think that's what led to the invention of an early form of the bicycle, although I'd take that with a pinch of salt.
+A: So was Grandma right? In a way. Summers are actually getting longer now, not shorter. But memory is kind. We remember the three sunny days, and we forget the fortnight in the caravan playing cards.
+A: If you've got a family diary up in the attic, I'd love to see it. You may think it's dull. "Rain again" is the most beautiful sentence in the English language, as far as I'm concerned.
+? Clare first studied the dates of the {grape harvest/grape harvests/wine harvest} in Burgundy.
+? The {logbooks/logbook} of ships have provided over three million observations.
+? A vicar noted the temperature in his {bedroom} every day.
+? One day the vicar wrote in {pencil} because his ink had frozen.
+? The strange weather of 1816 was caused by a {volcano}.
+? Clare doubts that the weather led to the invention of the {bicycle}.
+? She says that summers are becoming {longer}.
+? She hopes that somebody will show her an old family {diary}.
+R5 The cleverest horse in Berlin
+~ In the early years of the last century, crowds gathered in a Berlin courtyard to watch a horse do arithmetic. Asked for the sum of two-fifths and a half, Hans would tap his hoof nine times, pause, and tap ten times more. He could tell the time, spell the names of visitors and identify composers. His owner, a retired schoolteacher called von Osten, never charged a penny. He was not running a circus. He believed that he had proved something about the souls of animals.
+~ It was assumed, naturally, that there was a trick. A commission of thirteen experts, which included a circus manager and the director of the zoo, looked for it in vain. Von Osten was not signalling; Hans could answer even when his master had left the yard. The commission's report, published in September 1904, is said to have been read aloud in cafés. The horse, it appeared, could think.
+~ It took a young psychologist, Oskar Pfungst, to ask a question so simple that nobody had bothered with it: what happened when the person putting the question did not know the answer? What happened was that Hans didn't know it either. He would go on tapping, hopefully, long after he should have stopped. He had been reading not the blackboard but the faces around him. As the right number approached, people tensed; when it came, they relaxed by a fraction of an inch. They had no idea that they were doing it. Pfungst, having discovered this, found that he couldn't stop doing it himself.
+~ Von Osten took it badly. He refused to allow any further tests, accused the horse of betraying him, and died a few years later, a bitter man. It is hard not to feel for him. He had spent four years teaching a horse to count, and had succeeded, without noticing, in something far stranger.
+~ The "Clever Hans effect" is now taught to every student of psychology as a warning: be careful that you are not giving away the answer. I have always thought that this misses the best of the story. An animal stood in a yard full of people who were certain that they were giving nothing away, and he read every one of them like a book. If that isn't cleverness, I should like to know what is.
+? What does the writer say about von Osten in the first paragraph? | His motives were sincere. / He was hoping to become rich. / He had worked with animals before. / He exaggerated what the horse could do.
+? What did the commission conclude? | There was no evidence of trickery. / The owner was secretly helping the horse. / The horse had been trained in a circus. / More tests were needed.
+? What did Pfungst find out about the people who questioned Hans? | They gave signals without being aware of it. / They wanted the horse to fail. / They did not know the answers themselves. / They could stop reacting if they tried.
+? What does the writer suggest about von Osten's work with the horse? | Its real achievement escaped him. / It was a complete waste of time. / It was cruel to the animal. / It was stolen by psychologists.
+? What is the writer's opinion of the way the story is usually taught? | It ignores how remarkable the horse was. / It gives too much credit to von Osten. / It is too complicated for students. / It should no longer be used as a warning.
+S 4 | Discuss these questions, giving reasons and examples: Why do people enjoy conspiracy theories? Is it the responsibility of governments to stop false information? Are we cleverer than people were a hundred years ago? Some people say that experts are no longer respected. To what extent do you agree?
+W Essay | Your class has listened to a radio discussion on how to fight false information. Notes: 1. laws, 2. education, 3. technology companies. Opinions expressed: "You can't ban lies without banning opinions." "Teach children to ask who is speaking and why." "The companies earn money from it, so let them clean it up." Write an essay discussing TWO of these, explaining which would be more effective and giving reasons. (220-260 words)

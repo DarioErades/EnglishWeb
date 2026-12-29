@@ -17,12 +17,12 @@ g This form must ___ in black ink. | be completed / complete / been completed / 
 h The first email was ___ (send) in 1971. | sent | Participio de *send*.
 h The new hospital ___ (open) next year by the mayor. | will be opened / is going to be opened / is being opened / is to be opened | Futuro pasivo.
 f Este libro fue escrito en 1950. | This book was written in 1950
-f Me robaron la bici ayer. | My bike was stolen yesterday || Yesterday my bike was stolen || [Someone|Somebody] stole my bike yesterday || I had my [bike|bicycle] stolen yesterday || They stole my [bike|bicycle] yesterday || Yesterday [they|someone] stole my [bike|bicycle]
+f Me robaron la bici ayer. | My bike was stolen yesterday || Yesterday my bike was stolen || [Someone|Somebody] stole my bike yesterday || I had my [bike|bicycle] stolen yesterday || They stole my [bike|bicycle] yesterday || Yesterday [they|someone] stole my [bike|bicycle] || My bike got [stolen|nicked] yesterday
 f Aquí se habla inglés. | English is spoken here || [They|We|People] speak English here || Here English is spoken
 f Están construyendo un hotel nuevo. | A new hotel is being built || They['re| are] building a new hotel || A new hotel is [being constructed|under construction]
-f La reunión ha sido cancelada. | The meeting has been [cancelled|called off] || They['ve| have] [cancelled|called off] the meeting
+f La reunión ha sido cancelada. | The meeting has been [cancelled|called off] || They['ve| have] [cancelled|called off] the meeting || The meeting['s| has] been cancelled || The meeting was cancelled
 f ¿Dónde se hacen estos coches? | Where are these cars made || Where are these cars [manufactured|built|produced] || Where do they [make|manufacture|build] these cars
-f No me invitaron a la boda. | I [wasn't|was not] invited to the wedding || They didn't invite me to the wedding
+f No me invitaron a la boda. | I [wasn't|was not] invited to the wedding || They didn't invite me to the wedding || I didn't get invited to the wedding || I [haven't been|was never] invited to the wedding
 f Te llamarán mañana. | You['ll| will] be [called|phoned] tomorrow || They['ll| will] [call|phone|ring] you tomorrow || You['ll| will] [get|receive] a call tomorrow || They['re| are] going to [call|phone|ring] you tomorrow || You['re| are] going to be [called|phoned] tomorrow || They['ll| will] give you a call tomorrow || Tomorrow they['ll| will] [call|phone|ring] you
 p This novel was written ___ a doctor. | by / from / for | Agente: **by**.
 p The bottle was filled ___ water. | with / of / by | *Filled **with***, pero *full **of***.
@@ -79,7 +79,7 @@ h The policeman asked me what my name ___. | was | Orden de afirmación.
 f Dijo que estaba cansado. | He said [that |]he was tired || He said [that |]he [felt|had been] tired || He told me [that |]he was tired
 f Me dijo que me llamaría. | [He|She] told me [that |][he|she][ would|'d] [call|phone|ring] me || [He|She] said [that |][he|she][ would|'d] [call|phone|ring] me || [He|She] [told me|said] [that |][he|she][ would|'d] give me a call
 f Me preguntó dónde vivía. | [He|She] asked me where I lived || [He|She] asked me where [I was living|he lived|she lived]
-f Le dije que no podía ir. | I told [him|her] [that |]I couldn't [go|come] || I told [him|her] [that |]I [wasn't able to|was unable to] [go|come]
+f Le dije que no podía ir. | I told [him|her] [that |]I couldn't [go|come] || I told [him|her] [that |]I [wasn't able to|was unable to] [go|come] || I told [him|her] I couldn't make it
 f Me preguntaron si tenía experiencia. | They asked me [if|whether] I had [any |]experience
 f Dijo que ya había comido. | [He|She] said [that |][he|she][ had|'d] already eaten || [He|She] said [that |][he|she][ had|'d] already had lunch || [He|She] said [that |][he|she] already had eaten
 f ¿Qué te dijo? | What did [he|she] [tell|say to] you || What did [he|she] say
@@ -560,7 +560,7 @@ f ¿Te llevas bien con tus compañeros? | Do you get [on|along] [well |]with you
 f Apágalo, por favor. | [Turn|Switch] it off[,|] please || Please [turn|switch] it off
 f No te rindas. | Don't give up || Never give up || Don't surrender
 f Me encontré con Marta en el metro. | I [ran|bumped] into Marta on the [underground|metro|subway|tube] || I [met|came across|ran across] Marta [on|in] the [underground|metro|subway|tube] || I [ran|bumped] into Marta in the [underground|metro|subway|tube]
-f Han aplazado el partido. | They['ve| have] [put off|postponed] the [match|game] || The [match|game] has been [put off|postponed]
+f Han aplazado el partido. | They['ve| have] [put off|postponed] the [match|game] || The [match|game] has been [put off|postponed] || They've pushed back the match || They've pushed the match back || They've put the match off
 f Mi hermana cuida de los niños. | My sister [looks after|takes care of|is looking after] the [children|kids] || My sister [takes care of|looks after] [her|our|my] children || My sister is taking care of the children
 f Tengo que averiguar a qué hora empieza. | I [have|need] to find out what time it [starts|begins] || I[ have|'ve got| need] to find out [when|at what time] it [starts|begins] || I must find out [when|what time] it [starts|begins]
 p I don't get ___ with my cousin. | on / in / at | *Get **on** with*.

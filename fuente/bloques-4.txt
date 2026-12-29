@@ -23,7 +23,7 @@ f No soy lo bastante fuerte para levantarlo. | I'm not strong enough to lift it 
 f Había tanta gente que no pudimos entrar. | There were so many people [that |]we couldn't get in || There were so many people [that |]we couldn't [enter|go in|come in] || It was so crowded [that |]we couldn't get in
 f Apenas la conozco. | I hardly know her || I barely know her || I scarcely know her || I don't really know her
 f Era un problema tan difícil que nadie lo resolvió. | It was such a difficult problem [that |][nobody|no one] solved it || It was such a [difficult|hard] problem [that |]nobody [solved|could solve] it || The problem was so [difficult|hard] [that |]nobody [solved|could solve] it
-f ¿Tienes suficiente dinero para el taxi? | Do you have enough money for the taxi || Have you got enough money for the taxi || [Do you have|Have you got] enough money for a taxi || Do you have enough money to pay for the taxi
+f ¿Tienes suficiente dinero para el taxi? | Do you have enough money for the taxi || Have you got enough money for the taxi || [Do you have|Have you got] enough money for a taxi || Do you have enough money to pay for the taxi || [Do you have|Have you got] enough for [the|a] taxi
 p He's responsible ___ the whole team. | for / of / to | *Responsible **for***.
 p She's capable ___ winning. | of / for / to | *Capable **of** + -ing*.
 p I'm not aware ___ any problem. | of / about it / for | *Aware **of***.
@@ -90,7 +90,7 @@ f ¿Qué estarás haciendo dentro de diez años? | What will you be doing in ten
 f Estaba a punto de salir cuando llamaste. | I was about to [leave|go out] when you [called|phoned|rang] || I was just about to [leave|go out] when you [called|phoned|rang] || When you [called|phoned|rang][,|] I was about to [leave|go out] || I was on the point of leaving when you called
 f No me llames a las tres: estaré trabajando. | Don't [call|phone|ring] me at three[:|,|.|;] [I'll|I will] be working || Don't [call|phone|ring] me at three [because|since|as] [I'll|I will] be [working|at work]
 f Cuando llegues, ya me habré ido. | [When|By the time] you [arrive|get here|get there][,|] I['ll| will] have [already |][left|gone][| already] || [When|By the time] you [arrive|get here|get there|come][,|] I['ll| will] already [have [left|gone]|be gone] || I['ll| will] have [already |][left|gone] [when|by the time] you [arrive|get here] || I['ll| will] already have left [when|by the time] you arrive
-f El tren tiene prevista la llegada a las seis. | The train is due [to arrive |]at six || The train is [scheduled|expected] to arrive at six
+f El tren tiene prevista la llegada a las seis. | The train is due [to arrive |]at six || The train is [scheduled|expected] to arrive at six || The train is [due in|expected|supposed to arrive|due to get in] at six
 f En junio llevaré tres años trabajando aquí. | In June I['ll| will] have been working here for three years || In June I['ll| will] have worked here for three years || [By|In] June I['ll| will] have [been working|worked] here three years || By June I['ll| will] have [been working|worked] here for three years || I['ll| will] have [been working|worked] here for three years [in|by] June
 p It'll be ready ___ the time you get back. | by / in / at | *By the time*.
 p We'll be there ___ no time. | in / at / on | *In no time* = enseguida.
@@ -364,10 +364,10 @@ h It was the year in ___ my son was born. | which | Tras preposición, cosa.
 h You can sit ___ you like. All the seats are free. | wherever / where / anywhere | «Donde quieras».
 f La gente que espera fuera tiene frío. | The people [waiting|who are waiting|that are waiting] outside are cold
 f Tengo tres primos, dos de los cuales viven en Alemania. | I have three cousins, two of whom live in Germany
-f Haz lo que quieras. | Do [whatever|what] you [want|like]
+f Haz lo que quieras. | Do [whatever|what] you [want|like] || Do as you [like|please|want|wish] || Do whatever you please
 f El coche robado anoche era de mi vecino. | The car stolen last night [was my neighbour's|belonged to my neighbour] || The car [that|which] was stolen last night [was my neighbour's|belonged to my neighbour]
 f No me gusta la forma en que me habla. | I don't like the way [that |][he|she] [talks|speaks] to me || I don't like [how|the way in which] [he|she] [talks|speaks] to me
-f Ven cuando quieras. | Come whenever you [want|like] || Come [when|any time|anytime] you [want|like] || You can come whenever you [want|like]
+f Ven cuando quieras. | Come whenever you [want|like] || Come [when|any time|anytime] you [want|like] || You can come whenever you [want|like] || Come [over|round] [whenever|any time] you [like|want]
 f ¿Es esa la razón por la que te fuiste? | Is that [the reason |]why you left || Is that the reason you left || Is that the reason [that|for which] you left || Was that [the reason |]why you left
 f La empresa para la que trabajo es francesa. | The company [that |which |]I work for is French || The company for which I work is French
 p The extent ___ which it helps is unclear. | to / in / at | *To the extent*.
