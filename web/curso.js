@@ -182,7 +182,7 @@ const abiertas = {
   },
   leer(tipo) {
     const a = almacen.leer('abierta-' + tipo);
-    if (!a.pasos || (tipo === 'practica' && !a.registro?.length) || (tipo === 'leccion' && a.indice !== estado().leccion)) return null;
+    if (!a.pasos || (tipo === 'practica' && !a.registro?.length && a.pasos.every(p => /^[fp]:/.test(p.id))) || (tipo === 'leccion' && a.indice !== estado().leccion)) return null;
     const pasos = a.pasos.map(p => { const base = p.t === 'tarjeta' ? paso(p.id) : curso.catalogo[p.id]; return base ? { ...base, ...p } : p; });
     return pasos.every(p => TIPOS[p.t]) && a.i < pasos.length ? { ...a, pasos } : null;
   },

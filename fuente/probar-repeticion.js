@@ -2,10 +2,10 @@
 const { chromium } = require('playwright');
 const http = require('http'), fs = require('fs'), path = require('path');
 (async () => {
-  const srv = http.createServer((q, r) => { const f = path.join(__dirname, '../web', q.url === '/' ? 'index.html' : q.url.split('?')[0]); if (!fs.existsSync(f)) { r.writeHead(404); return r.end(); } r.setHeader('content-type', { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json' }[path.extname(f)]); r.end(fs.readFileSync(f)); }).listen(8126);
+  const srv = http.createServer((q, r) => { const f = path.join(__dirname, '../web', q.url === '/' ? 'index.html' : q.url.split('?')[0]); if (!fs.existsSync(f)) { r.writeHead(404); return r.end(); } r.setHeader('content-type', { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json' }[path.extname(f)]); r.end(fs.readFileSync(f)); }).listen(8127);
   const b = await chromium.launch(), p = await b.newPage(); p.on('pageerror', e => console.log('ERR', e.message));
   await p.route(/googleapis/, r => r.abort()); await p.addInitScript(fs.readFileSync(__dirname + '/falso.js', 'utf8'));
-  await p.goto('http://localhost:8126/'); await p.click('#directo'); await p.waitForSelector('#empezar');
+  await p.goto('http://localhost:8127/'); await p.click('#directo'); await p.waitForSelector('#empezar');
   for (const conClaude of [false, true]) console.log(conClaude ? 'con Claude' : 'sin Claude', JSON.stringify(await p.evaluate(async conClaude => {
     ['vistos', 'tarjetas', 'examen', 'reserva', 'estado'].forEach(k => delete almacen.docs[k]);
     almacen.subir = () => {}; almacen.escribirLocal = (id, d) => { almacen.docs[id] = d; };
