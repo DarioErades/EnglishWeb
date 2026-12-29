@@ -1,0 +1,356 @@
+@ 18
+f Si hubiera traído el cargador, no estaría a oscuras. | If I had brought the charger[,|] I wouldn't be in the dark
+f Si no hubieras gritado, el bebé seguiría dormido. | If you hadn't [shouted|yelled][,|] the baby would still be asleep
+f Habríamos ganado si el portero no se hubiera lesionado. | We would have won if the [goalkeeper|keeper|goalie] hadn't [got|been] injured || We would have won if the [goalkeeper|keeper|goalie] hadn't hurt himself
+f ¿Qué habrías hecho tú en mi lugar? | What would you have done in my [place|position|shoes]
+f Si hubiera ahorrado de joven, ahora tendría una casa. | If I had saved [money |up |]when I was young[,|] I'd have a house now || If I had saved [money |up |]when I was young[,|] I would own a house now
+f No nos habríamos conocido si no hubiera llovido. | We wouldn't have met if it hadn't rained
+f Si fueras más ordenado, no habrías perdido el contrato. | If you were [tidier|more organised|more organized][,|] you wouldn't have lost the contract
+f Si me hubieras avisado, habría cocinado para seis. | If you had [told me|let me know|warned me][,|] I would have cooked for six
+f Ella habría sido una gran abogada. | She would have been a great lawyer || She would have made a great lawyer
+f Si no fuera alérgico, habría adoptado a ese gato. | If I [weren't|wasn't] allergic[,|] I would have adopted that cat
+p If it hadn't been ___ the seat belt, he'd have died. | for / to / by | *If it hadn't been **for***.
+p I'd have succeeded ___ your help. | with / of / at | *With your help*.
+p If you'd been ___ time, you'd have seen the start. | on / in the / at | *On time* = puntual.
+p She would have died ___ thirst in the desert. | of / for / with a | *Die of*.
+p If he'd paid attention ___ the signs, he wouldn't be lost. | to / at / on | *Pay attention to*.
+
+@ 19
+f Debe de estar agotada después del turno de noche. | She must be [exhausted|shattered|worn out] after [the|her] night shift
+f No puede haber sido Marcos; está en Chile. | It can't have been Marcos[;|,|.] he's in Chile || It couldn't have been Marcos[;|,|.] he's in Chile
+f Deberíamos haber reservado mesa. | We [should|ought to] have [booked|reserved] a table
+f Alguien debe de haber movido mis llaves. | [Someone|Somebody] must have moved my keys
+f No tenías que haber traído nada, pero gracias. | You needn't have brought anything[,|] but [thank you|thanks] || You didn't have to bring anything[,|] but [thank you|thanks] || You shouldn't have brought anything[,|] but [thank you|thanks]
+f Puede que se hayan olvidado de la reunión. | They [may|might|could] have forgotten [about |]the meeting
+f Podrías haberme llamado antes de venir. | You could have [called|phoned|rung] me before coming || You could have [called|phoned|rung] me before you came
+f El ladrón tuvo que entrar por el tejado. | The [thief|burglar] must have [got|come] in through the roof || The [thief|burglar] must have entered through the roof
+f No deberías haberte burlado de su acento. | You shouldn't have [made fun of|laughed at|mocked] [his|her|their] accent
+f Este cuadro no puede ser auténtico. | This painting can't be [genuine|real|authentic|original]
+p She must have been ___ a hurry. | in / on / at | *In a hurry*.
+p She must have broken it ___ purpose. | on / in / by | *On purpose*, pero *by accident*.
+p They must have run out ___ petrol. | of / from / with | *Run out of*.
+p You should have thanked her ___ the present. | for / of / about | *Thank someone **for***.
+p He might be ___ holiday. | on / in / at | *On holiday*.
+
+@ 20
+f Ojalá supiera tocar el violín. | I wish I [could|knew how to] play the violin
+f Ojalá no hubiera vendido mi guitarra. | I wish I hadn't sold my guitar || If only I hadn't sold my guitar
+f Ojalá mi vecino dejara de taladrar. | I wish my neighbour would stop drilling || If only my neighbour would stop drilling
+f Preferiría que no grabaras esta llamada. | I'd [rather|prefer it if] you didn't record this call
+f Ojalá pudiéramos quedarnos una semana más. | I wish we could stay [another|one more] week || If only we could stay [another|one more] week || I wish we could stay for [another|one more] week
+f Preferiría dormir en el sofá. | I'd rather sleep on the sofa || I'd prefer to sleep on the sofa
+f Ya es hora de que busques trabajo. | It's [about |high |]time you [looked for|got|found] a job
+f Ojalá hubiéramos conocido a nuestro bisabuelo. | I wish we had [met|known] our great-grandfather || If only we had [met|known] our great-grandfather
+f Ojalá no tuviera que madrugar mañana. | I wish I didn't have to get up early tomorrow
+f Se comporta como si fuera el dueño. | [He|She] [behaves|acts] as [if|though] [he|she] [were|was|owned] the owner || [He|She] [behaves|acts] as [if|though] [he|she] owned the place
+p I wish you'd listen ___ me. | to / at / for | *Listen to*.
+p I wish I were better ___ drawing. | at / in / on | *Good at*.
+p If only we'd known ___ the strike. | about / to / for | *Know about*.
+p I'd rather go ___ foot. | on / by / with | *On foot*.
+p I wish he wouldn't shout ___ the children. | at / on / for | *Shout at* = gritar enfadado.
+
+@ 21
+f Cuando llegó la ambulancia, ya respiraba solo. | When the ambulance [arrived|came|got there][,|] he was already breathing [on his own|by himself|without help]
+f Nunca había visto una tormenta así. | I had never seen a storm like [that|it] || I had never seen such a storm
+f Me di cuenta de que había enviado el correo a mi jefe. | I realised [that |]I had sent the email to my boss
+f Llevaban años buscando el barco hundido. | They had been [looking|searching] for the sunken ship for years
+f El suelo estaba blanco porque había nevado. | The ground was white because it had [snowed|been snowing]
+f Apenas había cerrado los ojos cuando sonó la alarma. | I had [hardly|barely|scarcely] closed my eyes when the alarm went off || I had only just closed my eyes when the alarm went off
+f Ella no había cocinado nunca para tanta gente. | She had never cooked for so many people
+f Mientras cenábamos, se fue la luz. | While we were having dinner[,|] the [power|electricity|lights] went [out|off] || We were having dinner when the [power|electricity|lights] went [out|off]
+f Tenía las manos sucias porque había estado arreglando la moto. | [My|His|Her] hands were dirty because [I|he|she] had been [fixing|repairing] the motorbike
+f Para cuando encontramos la salida, ya era de noche. | By the time we found the [exit|way out][,|] it was [already |]dark
+p By the time we got ___ the summit, the sun had set. | to / at / in | *Get to* un sitio.
+p He'd been walking ___ hours when he saw the hut. | for / since / during | Duración: **for**.
+p The story takes place ___ a small island. | on / at / to | *On an island*.
+p She woke up ___ the middle of the night. | in / at / on | *In the middle of*.
+p At first I didn't recognise him ___ his uniform. | in / with an / on | Con una prenda puesta: **in**.
+
+@ 22
+f Aunque el hotel era caro, el servicio era pésimo. | [Although|Though|Even though] the hotel was expensive[,|] the service was [terrible|awful|dreadful]
+f A pesar del ruido, el bebé siguió durmiendo. | [Despite|In spite of] the noise[,|] the baby [kept|carried on|went on] sleeping || [Despite|In spite of] the noise[,|] the baby stayed asleep
+f Habla cuatro idiomas, mientras que yo apenas hablo dos. | [He|She] speaks four languages[,|] [whereas|while|whilst] I [hardly|barely|scarcely] speak two
+f Me lo llevo, aunque no me convence el color. | I'll take it[,|] [although|though|even though] I'm not sure about the colour || I'll take it[,|] [although|though|even though] I'm not convinced by the colour
+f Cancelaron el vuelo debido a la niebla. | They cancelled the flight [because of|due to|owing to] the fog || The flight was cancelled [because of|due to|owing to] the fog
+f A pesar de ser multimillonaria, viaja en autobús. | [Despite|In spite of] being a [billionaire|multimillionaire|millionaire][,|] she travels by bus || [Although|Though|Even though] she's a [billionaire|multimillionaire|millionaire][,|] she travels by bus
+f Trae un paraguas por si llueve. | Bring an umbrella in case it rains
+f El plan es bueno; sin embargo, sale caro. | The plan is good[;|.|,] however[,|] it's expensive || It's a good plan[;|.|,] however[,|] it's expensive
+f Hablé despacio para que todos me entendieran. | I spoke slowly so [that |][everyone|everybody] [could|would] understand me
+f No solo canta, sino que también compone. | [He|She] not only sings[,|] but also [composes|writes songs|writes music] || Not only does [he|she] sing[,|] but [he|she] also [composes|writes songs|writes music]
+p In spite ___ the heat, they kept running. | of / to / from | *In spite **of***; *despite* va solo.
+p The match was called off due ___ heavy rain. | to / of / for | *Due to*.
+p Contrary ___ popular belief, bats aren't blind. | to / of / from | *Contrary to*.
+p ___ addition, all staff receive free meals. | In / On / At | *In addition*.
+p On the one hand it's cheap; ___ the other, it's tiny. | on / in / at | *On the other (hand)*.
+
+@ 23
+f Dejé el azúcar hace un año. | I gave up sugar a year ago || I gave sugar up a year ago
+f ¿Puedes bajar el volumen? | [Can|Could] you turn [the volume down|down the volume|it down]
+f Mi coche se averió en mitad del túnel. | My car broke down in the middle of the tunnel
+f Han aplazado la boda hasta junio. | They've put off the wedding until June || They've put the wedding off until June || They've [postponed|delayed] the wedding until June
+f Tengo ganas de verte en persona. | I'm looking forward to [seeing|meeting] you in person
+f No aguanto más su mal humor. | I can't put up with [his|her] bad [mood|moods|temper] [any longer|any more|anymore] || I can't [stand|take|bear] [his|her] bad [mood|moods|temper] [any longer|any more|anymore]
+f Nos hemos quedado sin papel higiénico. | We've run out of toilet [paper|roll]
+f Se inventó una excusa ridícula. | [He|She] made up a [ridiculous|silly] excuse || [He|She] made a [ridiculous|silly] excuse up
+f ¿Te llevas bien con tu cuñado? | Do you get [on|along] [well |]with your brother-in-law
+f Averiguaremos quién rompió la impresora. | We'll find out who broke the printer
+p I came ___ an old diary while tidying up. | across / over to / for | *Come across* = encontrar por casualidad.
+p Could you look ___ this contract before I sign it? | over / up / for it | *Look over* = echar un vistazo, revisar.
+p The meeting was brought ___ to Monday. | forward / off / through | *Bring forward* = adelantar.
+p She takes ___ her grandmother: same smile. | after / off / up | *Take after* = parecerse a.
+p They turned ___ our offer; it was too low. | down / up / in | *Turn down* = rechazar.
+
+@ 24
+f Era una maleta tan pesada que no pude levantarla. | It was such a heavy suitcase that I couldn't lift it || The suitcase was so heavy that I couldn't lift it
+f El café está demasiado caliente para beberlo. | The coffee is too hot to drink
+f No eres lo bastante mayor para votar. | You're not old enough to vote || You aren't old enough to vote
+f Había tanta gente que no se veía el escenario. | There were so many people [that |][you|we|I] couldn't see the stage || It was so crowded [that |][you|we|I] couldn't see the stage
+f Hace demasiado viento para volar el dron. | It's too windy to fly the drone
+f ¡Qué idea tan absurda! | What [an absurd|a ridiculous|a silly|a crazy] idea
+f No tenemos suficientes sillas para todos. | We don't have enough chairs for [everyone|everybody] || We haven't got enough chairs for [everyone|everybody]
+f Conduce tan despacio que lo adelantan las bicis. | He drives so slowly [that |][bikes|bicycles|cyclists] overtake him
+f Me trataron con mucha amabilidad. | They treated me very kindly || They treated me with [great|a lot of] kindness || I was treated very kindly
+f Su sinceridad me sorprendió. | [His|Her] [honesty|sincerity] surprised me || I was surprised by [his|her] [honesty|sincerity]
+p He's too young to be ___ charge of a team. | in / at / on | *In charge of*.
+p She was so angry ___ me that she left. | with / to / of | *Angry with* alguien.
+p There's no solution ___ this problem. | to / of / at | *A solution **to***.
+p The film was so sad that I burst ___ tears. | into / in / out | *Burst into tears*.
+p I had such difficulty ___ parking. | in / on / at | *Difficulty (in)* + -ing.
+
+@ 25
+f Mañana a estas horas estaremos sobrevolando el Atlántico. | This time tomorrow[,|] we'll be flying over the Atlantic || We'll be flying over the Atlantic this time tomorrow
+f Para el viernes habré terminado la maqueta. | By Friday[,|] I'll have finished the model || I'll have finished the model by Friday
+f ¿Vas a usar la impresora esta tarde? | Will you be using the printer this afternoon || Are you going to use the printer this afternoon || Are you using the printer this afternoon
+f En mayo llevaré diez años en esta empresa. | In May[,|] I'll have been [in|at|with] this company [for |]ten years || I'll have been [in|at|with] this company [for |]ten years in May
+f No llames a las tres: estaré operando. | Don't [call|ring|phone] at three[:|,|.|;] I'll be operating
+f Para 2050 se habrán derretido muchos glaciares. | By 2050[,|] many glaciers will have melted || Many glaciers will have melted by 2050
+f A medianoche seguiremos bailando. | At midnight[,|] we'll still be dancing || We'll still be dancing at midnight
+f ¿Habrás ahorrado bastante para entonces? | Will you have saved [enough|enough money|up enough] by then
+f El tren está a punto de salir. | The train is about to [leave|depart]
+f Cuando vuelvas, habremos pintado la cocina. | [When|By the time] you [come back|get back|return][,|] we'll have painted the kitchen
+p I'll have finished ___ the end of the week. | by / until / on | Límite: **by**.
+p She'll be working ___ night all month. | at / in / on | *At night*.
+p ___ ten years' time, cash will have disappeared. | In / On / At | *In ten years' time*.
+p We'll be on air ___ less than a minute. | in / at / on | *In* + plazo.
+p They'll be travelling ___ sea. | by / on / in | Medio: *by sea*, *by train*.
+
+@ 26
+f Paré a echar gasolina cerca de Albacete. | I stopped to [get|buy] petrol near Albacete || I stopped to fill up near Albacete || I stopped for petrol near Albacete
+f Deja de echarme la culpa. | Stop blaming me
+f Acuérdate de regar los tomates. | Remember to water the tomatoes || Don't forget to water the tomatoes
+f Recuerdo haber cruzado este puente de niño. | I remember crossing this bridge [as a child|as a kid|when I was a child|when I was little]
+f Intenté abrir la ventana, pero estaba atascada. | I tried to open the window[,|] but it was [stuck|jammed]
+f Si no se enciende, prueba a cambiar las pilas. | If it doesn't [turn|switch|come] on[,|] try changing the batteries
+f Lamento informarle de que su vuelo se ha cancelado. | I regret to inform you that your flight has been cancelled
+f Se arrepiente de haber dejado la carrera. | [He|She] regrets [leaving|dropping out of|quitting|having left] [university|his degree|her degree|uni]
+f Olvidé cerrar el gas. | I forgot to turn [off the gas|the gas off]
+f Siguió leyendo como si nada. | [He|She] [went on|carried on|kept|kept on] reading as if nothing had happened
+p She stopped to look ___ the shop window. | in / on to / of | *Look in* (o *at*) *the shop window*.
+p He dreams ___ opening a bakery. | of / with / in | *Dream of* + -ing.
+p There's no point ___ arguing. | in / on / for | *There's no point **in***.
+p I'm thinking ___ changing jobs. | of / in / to | *Think of* + -ing.
+p Don't give up ___ your ambitions. | on / with / in | *Give up on* algo o alguien.
+
+@ 27
+f Me he cortado el pelo en una peluquería nueva. | I've had my hair cut at a new [hairdresser's|hairdresser|salon|barber's|hair salon]
+f Tenemos que hacer revisar la caldera. | We [have|need] to [have|get] the boiler [checked|serviced|inspected]
+f Le robaron la cartera en el metro. | [He|She] had [his|her] [wallet|purse|bag] stolen on the [underground|metro|tube|subway]
+f ¿Dónde te imprimieron las invitaciones? | Where did you [have|get] the invitations printed
+f Se está construyendo una casa en el campo. | [He|She] is [having|getting] a house built in the [country|countryside]
+f Nunca me he teñido el pelo. | I've never [had my hair dyed|dyed my hair]
+f Haré que te envíen los documentos. | I'll have the documents sent to you || I'll [get|have] them [to |]send you the documents
+f Nos van a instalar placas solares en marzo. | We're [having|getting] solar panels [installed|fitted|put in] in March || We're going to [have|get] solar panels [installed|fitted|put in] in March
+f Conseguí que mi abuelo usara auriculares. | I got my grandfather to [use|wear] [headphones|earphones]
+f Hazte mirar esa rodilla. | [Have|Get] that knee [looked at|checked|seen to|examined]
+p I had my passport stolen ___ the airport. | at / on / to | *At the airport*.
+p She had her portrait painted ___ a friend. | by / from / of | Agente: **by**.
+p We got the car fixed ___ under fifty euros. | for / at / with | Precio de un trabajo: **for**.
+p He's having the suit made ___ Italy. | in / at / to | País: **in**.
+p I'm having the sofa delivered ___ my new address. | to / at / in | Destino: **to**.
+
+@ 28
+f La mayoría de los pingüinos vive en el hemisferio sur. | Most penguins live in the [southern hemisphere|Southern Hemisphere|southern Hemisphere]
+f Ninguno de mis primos sabe nadar. | None of my cousins can swim || None of my cousins [know|knows] how to swim
+f Los ricos no siempre son felices. | The rich [aren't|are not] always happy || Rich people [aren't|are not] always happy
+f Cada habitación tiene su propia terraza. | [Each|Every] room has its own [terrace|balcony]
+f Me dieron un consejo útil. | They gave me [some useful advice|a useful piece of advice|a piece of useful advice] || I was given [some useful advice|a useful piece of advice]
+f La naturaleza siempre encuentra un camino. | Nature always finds a way
+f Ambos candidatos mintieron. | Both candidates lied || Both of the candidates lied
+f Queda poca esperanza de encontrarlos. | There's little hope [left |]of finding them
+f Tengo bastantes amigos en Bilbao. | I have [quite a few|quite a lot of|several|a fair number of|plenty of] friends in Bilbao || I've got [quite a few|quite a lot of|several] friends in Bilbao
+f No me gusta ninguno de los dos cuadros. | I don't like either of the [paintings|two paintings|pictures|two pictures] || I like neither of the [paintings|pictures]
+p A large number ___ students failed. | of / in / from | *A number of*.
+p Neither ___ us could remember the password. | of / from / in | *Neither of us*.
+p There's been a rise ___ unemployment. | in / of / on | *A rise **in*** algo.
+p The cause ___ the fire is unknown. | of / for / to | *The cause of*, pero *the reason for*.
+p There's no need ___ panic. | for / to / of | *A need for* + sustantivo.
+
+@ 29
+f Las muestras analizadas ayer estaban contaminadas. | The samples [analysed|tested] yesterday were contaminated || The samples [which|that] were [analysed|tested] yesterday were contaminated
+f El hombre sentado junto al piloto es el dueño. | The man sitting [next to|beside|by] the pilot is the owner
+f Entrevistaron a treinta personas, la mayoría jubiladas. | They interviewed thirty people, most of whom were retired
+f Fue la primera mujer en cruzar el canal a nado. | She was the first woman to swim across the [channel|Channel] || She was the first woman to swim the [channel|Channel]
+f Quien lo encuentre recibirá una recompensa. | [Whoever|Anyone who] finds it will [receive|get|be given] a reward
+f Hay tres rutas, ninguna de las cuales es fácil. | There are three routes, none of which [is|are] easy
+f Los residuos generados por la fábrica acaban en el río. | The waste [generated|produced] by the factory ends up in the river
+f No es algo de lo que esté orgulloso. | It's not something [that |]I'm proud of || It isn't something [that |]I'm proud of
+f El día en que nos mudamos hubo una huelga. | There was a strike [on |]the day we moved [house|in|] || On the day [when |that |]we moved[,|] there was a strike
+f Los que lleguen tarde se quedarán fuera. | [Those|People|Anyone] who [arrive|come|are] late will [be left|stay|be] outside || Anyone who [arrives|comes|is] late will [be left|stay|be] outside
+p The degree ___ which they agree is surprising. | to / in / at | *To … extent*.
+p He's someone ___ whom I have great respect. | for / to / by | *Respect **for***.
+p The speed ___ which it spread shocked experts. | at / in / with | *At a speed*.
+p The way ___ which it was handled was poor. | in / at / on | *In a way*.
+p There are cases ___ which the rule doesn't apply. | in / at / on | *In some cases*.
+
+@ 30
+f Rara vez se equivoca la jueza. | Rarely does the judge [make mistakes|make a mistake|get it wrong] || Seldom does the judge [make mistakes|make a mistake|get it wrong] || The judge [rarely|seldom] [makes mistakes|makes a mistake|gets it wrong]
+f Solo entonces comprendí lo que había firmado. | Only then did I [understand|realise] what I had signed
+f Bajo ningún concepto debe abrirse esta puerta. | Under no circumstances [should|must] this door be opened || On no account [should|must] this door be opened
+f No solo perdió el juicio, sino también la reputación. | Not only did [he|she] lose the [case|trial][,|] but also [his|her] reputation || Not only did [he|she] lose the [case|trial][,|] but [he|she] also lost [his|her] reputation
+f Nunca había sentido tanta vergüenza. | Never had I felt so [embarrassed|ashamed] || Never had I felt such [embarrassment|shame] || I had never felt so [embarrassed|ashamed]
+f Hasta que no lo vi, no me lo creí. | Not until I saw it did I believe it || Only when I saw it did I believe it || I didn't believe it until I saw it
+f En ningún momento nos informaron del riesgo. | At no [time|point] [did they inform us|were we informed] [of|about] the risk
+f Tan fuerte era el viento que arrancó el tejado. | So strong was the wind that it [tore|ripped|blew] [off the roof|the roof off] || The wind was so strong that it [tore|ripped|blew] [off the roof|the roof off]
+f Apenas empezó a hablar, se cayó el micrófono. | Hardly had [he|she] [started|begun] [speaking|to speak] when the microphone fell || No sooner had [he|she] [started|begun] [speaking|to speak] than the microphone fell
+f Solo leyendo la letra pequeña se descubre el truco. | Only by reading the small print [do you|can you|will you] [discover|find|spot] the [catch|trick]
+p Not ___ any account should you reply. | on / in / at | *Not on any account*.
+p ___ no point did he apologise. | At / In / On | *At no point*.
+p ___ no way does this reflect our values. | In / At / On | *In no way*.
+p Only ___ rare occasions does it snow here. | on / in / at | *On … occasions*.
+p Little did they know what lay ___ store. | in / on / at | *In store* = lo que les esperaba.
+
+@ 31
+f Tras perder el móvil, compró un mapa de papel. | Having lost [his|her] phone[,|] [he|she] bought a paper map || After losing [his|her] phone[,|] [he|she] bought a paper map
+f Vista desde el aire, la isla parece un corazón. | Seen from the air[,|] the island looks like a heart
+f Sin saber qué decir, me encogí de hombros. | Not knowing what to say[,|] I shrugged[| my shoulders]
+f Construida en 1890, la fábrica es hoy un museo. | Built in 1890[,|] the factory is now a museum
+f Al darse cuenta de su error, enrojeció. | Realising [his|her] mistake[,|] [he|she] [blushed|went red|turned red] || On realising [his|her] mistake[,|] [he|she] [blushed|went red|turned red]
+f Habiendo crecido en una granja, no le asustan los toros. | Having grown up on a farm[,|] [he|she] [isn't|is not] [afraid|scared|frightened] of bulls
+f Mezclado con agua, el polvo se vuelve azul. | [When mixed|Mixed] with water[,|] the powder [turns|goes|becomes] blue
+f Siendo hijo único, aprendí a entretenerme solo. | Being an only child[,|] I learnt to [entertain|amuse] myself || Being an only child[,|] I learned to [entertain|amuse] myself
+f Entró en la sala cojeando. | [He|She] came limping into the room || [He|She] limped into the [room|hall] || [He|She] [entered|walked into|came into] the room limping
+f No habiendo recibido respuesta, volvimos a escribir. | Not having received [a reply|an answer|a response|any reply][,|] we wrote again || Having received no [reply|answer|response][,|] we wrote again
+p Judging ___ his tone, he wasn't pleased. | by / of / to | *Judging by* (o *from*).
+p Faced ___ rising costs, the firm closed. | with / to / at | *Faced with*.
+p Compared ___ her sister, she's calm. | to / of / at | *Compared to* (o *with*).
+p Based ___ a true story, the film moved everyone. | on / in / from | *Based on*.
+p Generally speaking, she's opposed ___ change. | to / against / of | *Opposed to*.
+
+@ 32
+f Propuso que contratáramos a un detective. | [He|She] suggested [that |]we [should |][hire|hired] a detective || [He|She] suggested hiring a detective
+f Exijo que se me devuelva el dinero. | I [demand|insist] that my money be [returned|refunded] || I [demand|insist] that my money should be [returned|refunded] || I demand that I be [refunded|given my money back]
+f Es fundamental que el paciente no coma nada antes. | It's [essential|vital|crucial] that the patient [not eat|should not eat|does not eat|doesn't eat] anything beforehand || It's [essential|vital|crucial] that the patient [not eat|should not eat|does not eat|doesn't eat] anything before
+f El abogado recomendó que guardáramos silencio. | The lawyer recommended [that |]we [should |][remain|remained|keep|kept|stay|stayed] [silent|quiet] || The lawyer advised us to [remain|keep|stay] [silent|quiet]
+f Insistió en que nos quedáramos a cenar. | [He|She] insisted [that |]we [should |][stay|stayed] for dinner || [He|She] insisted on us staying for dinner || [He|She] insisted on our staying for dinner
+f Sugiero dejarlo para otro momento. | I suggest [leaving|doing] it [for |]another time || I suggest [that |]we leave it for another time
+f Pidieron que el juicio se celebrara a puerta cerrada. | They [asked|requested] that the trial [be|should be] held behind closed doors
+f Es importante que todos firmen la hoja. | It's important that [everyone|everybody] [sign|signs|should sign] the sheet || It's important for [everyone|everybody] to sign the sheet
+f Nos aconsejó no beber agua del grifo. | [He|She] advised us not to drink [the |]tap water || [He|She] advised against drinking [the |]tap water
+f Pase lo que pase, estaré de tu parte. | Whatever happens[,|] I'll be on your side || Come what may[,|] I'll be on your side
+p The doctor advised ___ lifting anything heavy. | against / from / off | *Advise against* + -ing.
+p I object ___ being filmed. | to / at / of | *Object to* + -ing.
+p They're calling ___ the minister to resign. | on / to / at | *Call on* alguien *to do*.
+p There's a demand ___ cheaper housing. | for / of / to | *A demand **for***.
+p I'm ___ favour of the proposal. | in / on / at | *In favour of*.
+
+@ 33
+f Se dice que el castillo está embrujado. | [It's|It is] said that the castle is haunted || The castle is said to be haunted || They say [that |]the castle is haunted
+f Se cree que el cuadro fue robado durante la guerra. | The painting is [believed|thought] to have been stolen during the war || [It's|It is] [believed|thought] that the painting was stolen during the war
+f Se espera que la ministra dimita hoy. | The minister is expected to [resign|step down] today || [It's|It is] expected that the minister will [resign|step down] today
+f Se calcula que hay dos millones de afectados. | [It's|It is] estimated that two million people [are|have been] affected || Two million people are estimated to [be|have been] affected || There are estimated to be two million people affected
+f Al parecer, los fósiles son falsos. | [Apparently|It seems][,|] the fossils are fake || It [seems|appears] [that |]the fossils are fake || The fossils [seem|appear] to be fake
+f Se sabe que las ballenas cantan. | Whales are known to sing || [It's|It is] known that whales sing
+f Se rumorea que la banda se separa. | [It's|It is] rumoured that the band is [splitting|breaking] up || The band is rumoured to be [splitting|breaking] up
+f Se supone que tenías que vigilar la puerta. | You were supposed to [watch|guard|be watching|be guarding|keep an eye on] the door
+f Se dice que ha vivido en catorce países. | [He|She] is said to have lived in fourteen countries || [It's|It is] said that [he|she] has lived in fourteen countries
+f Se considera que es la mejor violinista de su generación. | She is considered [to be |]the best violinist of her generation || She is [regarded|seen] as the best violinist of her generation
+p He's thought to be involved ___ the fraud. | in / on / at | *Involved in*.
+p The region is known ___ its cheese. | for / by / of | *Known for* = famoso por.
+p She's regarded ___ a genius. | as / like / for | *Regarded as*.
+p They are alleged to have lied ___ oath. | under / in / at | *Under oath* = bajo juramento.
+p The virus is believed to have originated ___ bats. | in / on / of | *Originate in*.
+
+@ 34
+f Lo que necesitas es dormir ocho horas. | What you need is [to sleep eight hours|eight hours' sleep|eight hours of sleep|to sleep for eight hours]
+f Fue mi abuela quien fundó el periódico. | It was my grandmother [who|that] [founded|started|set up] the newspaper
+f Lo único que pido es un poco de respeto. | All [that |]I ask [for |]is a little respect || All [that |]I'm asking for is [a bit of|a little] respect || The only thing [that |]I ask for is a little respect
+f Sí que cerré la puerta. | I did [close|shut|lock] the door
+f Fue en Ginebra donde se conocieron. | It was in Geneva [that|where] they met
+f Lo que me preocupa es su silencio. | What [worries|concerns] me is [his|her] silence
+f No fue hasta el lunes cuando nos lo dijeron. | It [wasn't|was not] until Monday that they told us || Not until Monday did they tell us
+f Lo que pasó es que nadie cargó la cámara. | What happened was [that |][nobody|no one] charged the camera || What happened is [that |][nobody|no one] charged the camera
+f La razón por la que dimitió fue la falta de apoyo. | The reason [why |that |][he|she] [resigned|quit] was the lack of support
+f Es la incertidumbre lo que agota. | It's the uncertainty that [is exhausting|exhausts you|wears you out|is tiring|is draining]
+p What I admire is her commitment ___ the cause. | to / with / for the | *Commitment to*.
+p It was ___ accident that they discovered it. | by / on / for | *By accident*, *by chance*.
+p What matters is your attitude ___ learning. | to / of / in | *Attitude to* (o *towards*).
+p It's the lack ___ sleep that affects him. | of / in / from | *Lack of*.
+p What they need is access ___ clean water. | to / of / at | *Access to*.
+
+@ 35
+f Los adolescentes suelen acostarse tarde. | Teenagers tend to go to bed late
+f Es probable que suban los alquileres. | Rents are likely to [go up|rise|increase] || [It's|It is] likely that rents will [go up|rise|increase]
+f Seguro que alguien se queja. | [Someone|Somebody] is [bound|sure|certain] to complain
+f Es poco probable que lleguemos antes de las ocho. | [We're|We are] unlikely to [arrive|get there] before eight || [It's|It is] unlikely that we'll [arrive|get there] before eight
+f Parece que hay cierta confusión. | There [seems|appears] to be some confusion
+f En cierto modo, los dos tenéis razón. | In a [way|sense][,|] you're both right || You're both right in a [way|sense]
+f Podría decirse que fue su mejor disco. | It was arguably [his|her|their] best [album|record] || [It could be said|You could say|It could be argued] that it was [his|her|their] best [album|record]
+f Los datos sugieren que la dieta influye poco. | The data [suggest|suggests] that diet has little [influence|effect|impact]
+f Hasta cierto punto, comparto tu preocupación. | To [some|a certain] [extent|degree][,|] I share your [concern|worry]
+f Tiende a exagerar cuando está nerviosa. | She tends to exaggerate when she's nervous
+p The results are, ___ some extent, misleading. | to / in / at | *To some extent*.
+p ___ average, users spend two hours a day online. | On / In / At | *On average*.
+p ___ theory, the method should work. | In / On / By | *In theory*.
+p There's a tendency ___ people to blame others. | for / at / on | *A tendency **for** alguien to…*
+p ___ the whole, the reviews were positive. | On / In / At | *On the whole*.
+
+@ 36
+f Si necesita ayuda, no dude en llamarnos. | Should you need [any |]help[,|] [don't|do not] hesitate to [call|contact|ring] us || If you need [any |]help[,|] [don't|do not] hesitate to [call|contact|ring] us
+f De haberlo sabido, habría votado en contra. | Had I known[,|] I would have voted against [it|him|her|them] || Had I known[,|] I would have voted against || If I had known[,|] I would have voted against it
+f Puedes quedártelo siempre que lo cuides. | You can keep it [as long as|provided|provided that|providing|so long as] you [look after|take care of] it
+f Sin tu apoyo, habría abandonado. | Without your support[,|] I would have [given up|quit|dropped out] || But for your support[,|] I would have [given up|quit|dropped out]
+f Imagina que ganas la lotería, ¿qué harías? | [Suppose|Supposing|Imagine|Say] you won the lottery[,|.|:] what would you do
+f Te lo cuento con la condición de que guardes el secreto. | I'll tell you on condition [that |]you keep [it a secret|it secret|the secret|it to yourself] || I'll tell you on the condition [that |]you keep [it a secret|it secret|the secret|it to yourself]
+f Si no fuera por la gravedad, flotaríamos. | [Were it not|If it weren't|If it wasn't] for gravity[,|] we would float || But for gravity[,|] we would float
+f Llueva o no, el desfile saldrá. | Whether it rains or not[,|] the parade will go ahead || Whether or not it rains[,|] the parade will go ahead
+f Coge el cargador; si no, te quedarás sin batería. | Take the charger[;|,|.] otherwise you'll run out of battery || Take the charger or you'll run out of battery
+f Si aceptaran nuestra oferta, firmaríamos hoy. | Were they to accept our offer[,|] we would sign today || If they accepted our offer[,|] we would sign today
+p The deal is subject ___ approval. | to / of / for | *Subject to* = sujeto a.
+p ___ the event of fire, use the stairs. | In / On / At | *In the event of*.
+p But ___ your warning, we'd have invested. | for / of / with | *But for* = de no ser por.
+p He agreed ___ condition that he stayed anonymous. | on / in / with | *On condition that*.
+p It's all right ___ principle, but not in practice. | in / on / by | *In principle*.
+
+@ 37
+f Cuanto más leo, menos seguro estoy. | The more I read, the less [sure|certain] I am || The more I read, the less [sure|certain] I [feel|become]
+f Es, con diferencia, el candidato más preparado. | He's by far the [best-prepared|best prepared|most qualified|best qualified] candidate || He's [easily|far and away] the [best-prepared|best prepared|most qualified] candidate
+f El nuevo motor consume la mitad que el antiguo. | The new engine [uses|consumes] half as much [fuel |]as the old one
+f No es tanto un problema técnico como político. | [It's|It is] not so much a technical problem as a political one
+f La demanda superó con creces la oferta. | Demand far [exceeded|outstripped] supply
+f La situación es cada vez más tensa. | The situation is [getting|becoming] [more and more|increasingly] tense
+f Tomó una decisión precipitada. | [He|She] [made|took] a [hasty|rash|rushed] decision
+f Las dos versiones no podrían ser más distintas. | The two versions couldn't be more different
+f El corredor británico es ligeramente más rápido. | The British runner is [slightly|a little|a bit|marginally] faster
+f Cuanto antes empecemos, mejor. | The sooner we [start|begin|get started][,|] the better
+p He's superior ___ his rivals in every way. | to / than / of | *Superior to*.
+p The two events bear no relation ___ each other. | to / with / of | *Bear no relation to*.
+p She drew a comparison ___ the two systems. | between / among / of | *A comparison between*.
+p Demand is ___ an all-time high. | at / in / on | *At an all-time high*.
+p It's twice as likely to occur ___ men as in women. | in / on / at | *Occur in*.
+
+@ 38
+f Me cuesta expresar lo que quiero decir. | I [find it hard|find it difficult|struggle] to express what I [mean|want to say] || I have [trouble|difficulty] expressing what I [mean|want to say]
+f Por mucho que lo intento, no logro convencerla. | [However hard|No matter how hard|However much|No matter how much] I try[,|] I can't [convince|persuade] her || Try as I might[,|] I can't [convince|persuade] her
+f El informe no menciona en absoluto los costes. | The report [doesn't mention|does not mention|makes no mention of] the costs at all || The report makes no mention whatsoever of the costs
+f Más vale prevenir que curar. | [Prevention is better than cure|Better safe than sorry|It's better to be safe than sorry]
+f Este asunto merece ser tratado con cuidado. | This [matter|issue] deserves to be [handled|treated|dealt with] [carefully|with care]
+f Nada más aterrizar, encendió el teléfono. | [As soon as|The moment] [he|she] landed[,|] [he|she] [turned|switched] on [his|her] phone || No sooner had [he|she] landed than [he|she] [turned|switched] on [his|her] phone || On landing[,|] [he|she] [turned|switched] on [his|her] phone
+f Tarde o temprano se sabrá la verdad. | Sooner or later[,|] the truth will [come out|be known|emerge] || The truth will [come out|be known|emerge] sooner or later
+f No tiene sentido seguir discutiendo. | [There's|There is] no point [in |][arguing any further|continuing to argue|arguing any more|carrying on arguing|going on arguing] || It [makes no|doesn't make] sense to [keep|carry on|go on] arguing
+f Dieron por hecho que yo pagaría. | They took it for granted [that |]I would pay || They [assumed|took for granted] [that |]I would pay
+f Se me da mejor escuchar que hablar. | I'm better at listening than [at |][speaking|talking]
+p The article raises doubts ___ the study. | about / to / in | *Doubts about*.
+p We must come to terms ___ the result. | with / to / of | *Come to terms with* = aceptar.
+p I'd like to draw your attention ___ page six. | to / on / at | *Draw attention to*.
+p ___ the long run, it will pay off. | In / On / At | *In the long run*.
+p He is ___ no means the only expert. | by / in / at | *By no means*.

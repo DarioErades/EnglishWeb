@@ -37,8 +37,10 @@ Edita `fuente/bloques-*.txt` (temas) o `fuente/examen-*.txt` (material de examen
 
 En `examen-*.txt`, `@ 5` abre una unidad y `@ c3` un control: `M`, `C`, `F` y `t` son las partes 1 a 4 de Use of English; `E2` y `E3`, listenings; `R5` a `R8`, lecturas; `S` y `W`, consignas con su parte. En `M` la primera opción es la correcta.
 
+`extra-*.txt` guarda, por unidad (`@ 5`), frases `f` y huecos `p` de reserva: lo ya acertado no se vuelve a preguntar (`vistos` en `curso.js`) y, cuando la reserva baja, Claude inventa más.
+
 En las frases, `[a|b]` son alternativas, `[|a]` es opcional y ` || ` separa traducciones distintas.
 
 ## Pruebas
 
-Con Playwright instalado: `node fuente/probar-prueba.js`, `node fuente/probar-curso.js`, `node fuente/probar-examen.js` y `node fuente/probar-recarga.js`.
+Con Playwright instalado: `node fuente/probar-prueba.js`, `node fuente/probar-curso.js`, `node fuente/probar-examen.js`, `node fuente/probar-repeticion.js` y `node fuente/probar-recarga.js`.

@@ -1,0 +1,237 @@
+@ 4
+f Tranquilo, ya lo recojo yo. | Don't worry[,|] I'll [pick it up|clean it up|get it|tidy it up]
+f Vamos a montar una empresa este otoño. | We're going to [start|set up] a [business|company] this autumn
+f Algún día los robots harán la cama. | [One day|Some day|Someday] robots will make the bed || Robots will make the bed [one day|some day|someday]
+f No le voy a pedir perdón. | I'm not going to [apologise to|say sorry to] [him|her] || I won't apologise to [him|her]
+f ¿Me harás una foto? | Will you take a [photo|picture] of me || Will you take my [photo|picture]
+f Cuidado, vas a tirar el vaso. | [Careful|Be careful|Watch out][,|] you're going to [knock over the glass|knock the glass over|drop the glass|spill the glass]
+f Seguro que ganas el torneo. | I'm sure you'll win the tournament || You'll definitely win the tournament
+f Esta noche voy a estrenar los altavoces. | I'm going to try out [the|my] new speakers tonight || I'm going to use [the|my] new speakers for the first time tonight
+f Me ha entrado hambre; pediré una pizza. | I'm hungry[,|] I'll order a pizza || I've got hungry[,|] so I'll order a pizza || I'm hungry[,|] so I'll order a pizza
+f ¿Quién va a cuidar del gato en agosto? | Who's going to [look after|take care of] the cat in August
+p We're moving house ___ the spring. | in / on / at | Estaciones: **in**.
+p I'll see you ___ lunchtime. | at / on / in | *At lunchtime*, *at midday*.
+p The exam results come out ___ 3 July. | on / in / at | Fecha concreta: **on**.
+p She'll be back ___ ten minutes. | in / on / at | Dentro de un plazo: **in**.
+p They're getting married ___ a beach in Cádiz. | on / at / over | Superficie: **on** a beach.
+
+@ 5
+f Avísame cuando esté lista la comida. | [Tell me|Let me know] when [the food|lunch|the meal] is ready
+f El concierto empieza a las nueve en punto. | The concert [starts|begins] at nine [o'clock |][sharp|exactly|on the dot]
+f Mañana opero de la rodilla a dos pacientes. | I'm operating on two patients' knees tomorrow || Tomorrow I'm operating on two patients' knees
+f Antes de que te vayas, firma aquí. | Before you [go|leave][,|] sign here
+f En cuanto cargue el móvil, te paso la foto. | As soon as I charge my phone[,|] I'll send you the [photo|picture] || As soon as my phone [charges|is charged][,|] I'll send you the [photo|picture]
+f El domingo jugamos contra el líder. | [We're|We are] playing [against |]the [leaders|league leaders|top team] on Sunday || On Sunday we're playing [against |]the leaders
+f No abras la caja hasta que yo vuelva. | Don't open the box until I [come back|get back|return|'m back]
+f ¿A qué hora cierra la farmacia los sábados? | What time does the [pharmacy|chemist's|chemist] close on Saturdays || When does the [pharmacy|chemist's|chemist] close on Saturdays
+f Mis suegros llegan el jueves por la tarde. | My [in-laws|parents-in-law] are [arriving|coming] on Thursday [afternoon|evening] || My [in-laws|parents-in-law] arrive on Thursday [afternoon|evening]
+f Cuando sea mayor, viviré cerca de la montaña. | When I'm [older|old|grown up][,|] I'll live near the mountains || When I grow up[,|] I'll live near the mountains
+p The dentist can see you ___ Wednesday morning. | on / in / at | Día + parte del día: **on**.
+p The shop is closed ___ the moment. | at / in / on | *At the moment*.
+p My flight lands ___ midnight. | at / in / on | Hora: **at**.
+p We're meeting ___ the entrance of the stadium. | at / on / in | Punto de encuentro: **at**.
+p The course runs ___ September to June. | from / since / at | *From… to…*
+
+@ 6
+f Los socios no tienen que pagar entrada. | Members don't [have|need] to pay [to get in|an entrance fee|for admission|for entry|an entry fee|for a ticket]
+f ¿Tuviste que repetir el examen de conducir? | Did you have to [retake|repeat|take] your driving test[| again] || Did you have to [retake|repeat] the driving test
+f Hay que apagar el horno antes de salir. | You have to [turn|switch] off the oven before [leaving|you leave|going out|you go out] || You have to [turn|switch] the oven off before [leaving|you leave|going out|you go out]
+f Los niños no deben jugar con cerillas. | Children [mustn't|must not|shouldn't] play with matches
+f Mi compañero tiene que hablar japonés en el trabajo. | My [colleague|workmate|flatmate] has to speak Japanese at work
+f No tuvimos que hacer cola en el museo. | We didn't have to [queue|wait in line|queue up|stand in line] at the museum
+f Tendrás que convencer a tu hermana. | You'll have to [convince|persuade] your sister
+f ¿Por qué tiene que ser siempre tan difícil? | Why does it always have to be so [difficult|hard]
+f Debo reconocer que tenías razón. | I [must|have to] admit [that |]you were right
+f No hace falta que lo decidas hoy. | You don't [have|need] to decide today || You don't [have|need] to decide [it|that] today || You needn't decide today
+p You have to hand the keys in ___ reception. | at / in / to | Punto de servicio: **at** reception.
+p Employees must wear a badge ___ their shirt. | on / in / at | Sobre la ropa: **on**.
+p You mustn't leave your bike ___ front of the door. | in / on / at | *In front of*.
+p We have to be home ___ midnight at the latest. | by / until / on | Límite: **by**.
+p The rules are written ___ the wall. | on / in / at | Superficie vertical: **on**.
+
+@ 7
+f Deberías beber más agua. | You [should|ought to] drink more water
+f Mi sobrina sabe programar desde los diez años. | My niece has been able to [code|program] since she was ten || My niece has known how to [code|program] since she was ten
+f ¿Podemos pagar por separado? | [Can|Could] we pay separately || [Can|Could] we split the bill
+f Nadie pudo abrir la caja fuerte. | [Nobody|No one] [could|was able to|managed to] open the safe
+f No deberías haber creído todo lo que dijo. | You shouldn't have believed everything [he|she] said
+f Algún día podrás tocar esta canción sin mirar. | [One day|Some day|Someday] you'll be able to play this song without looking
+f ¿Debería enviar el currículum en inglés? | Should I send my [CV|résumé|resume] in English
+f Conseguí terminar la maratón, pero no podía andar. | I managed to finish the marathon[,|] but I couldn't walk || I was able to finish the marathon[,|] but I couldn't walk
+f Mejor que no le digas nada al entrenador. | You'd better not [tell|say anything to] the coach || You'd better not tell the coach anything
+f Mi abuela no sabía leer. | My grandmother [couldn't|didn't know how to|wasn't able to] read
+p You should apply ___ the scholarship. | for / to / at | *Apply for*.
+p I couldn't concentrate ___ the lecture. | on / in / at | *Concentrate on*.
+p You should ask ___ help. | for / to / about | *Ask for* algo.
+p He managed to arrive just ___ time for the kick-off. | in / on / at | *In time* = con tiempo suficiente.
+p You can pay ___ card. | by / with a / on | *By card*, *in cash*.
+
+@ 8
+f Este portátil pesa menos que mi mochila. | This laptop weighs less than my [backpack|rucksack|bag]
+f Es la decisión más difícil de mi vida. | It's the [hardest|most difficult] decision of my life || It's the [hardest|most difficult] decision [I've ever made|in my life]
+f Cocinas tan bien como mi madre. | You cook as well as my [mother|mum]
+f Tu perro es mucho más listo que el mío. | Your dog is [much|a lot|far] [cleverer|smarter] than mine
+f Había menos turistas que el verano pasado. | There were fewer tourists than last summer
+f Esta es la peor película que he visto. | This is the worst [film|movie] I've [ever |]seen
+f Gasto demasiado en comida a domicilio. | I spend too much [money |]on [takeaways|takeaway|takeaway food|food delivery|takeout|delivery food]
+f ¿Cuál es el planeta más grande? | [What's|Which is|What is] the [biggest|largest] planet
+f Los apuntes de Sara son mejores que los míos. | Sara's notes are better than mine
+f Queda muy poca leche en la nevera. | There's very little milk [left |]in the fridge || There's hardly any milk left in the fridge
+p The new model is similar ___ the old one. | to / than / with | *Similar to*.
+p Her accent is different ___ mine. | from / as / of | *Different from*.
+p It's the tallest building ___ Europe. | in / of / at | Con lugares: *the tallest **in***.
+p House prices have gone up ___ ten per cent. | by / in / at | Diferencia: **by**.
+p He's the youngest ___ the three brothers. | of / in / from | Con un grupo: **of**.
+
+@ 9
+f ¿Has montado alguna vez en globo? | Have you ever [been|flown|travelled] in a [hot-air |hot air |]balloon || Have you ever ridden in a hot air balloon
+f Mi jefa ha dimitido esta mañana. | My boss [has resigned|resigned|has quit|quit] this morning
+f Todavía no han arreglado el ascensor. | They [haven't|still haven't] [fixed|repaired] the lift[| yet] || The lift hasn't been [fixed|repaired] yet
+f Hemos vendido el sofá por internet. | We've sold the sofa [online|on the internet|on the Internet]
+f Aprendí a bucear hace cuatro veranos. | I learnt to [dive|scuba dive] four summers ago || I learned how to [dive|scuba dive] four summers ago
+f ¿Ya has elegido el tema del proyecto? | Have you [chosen|picked] the [topic|subject] [of|for] [the|your] project yet || Have you already [chosen|picked] the [topic|subject] [of|for] [the|your] project
+f Se me ha roto la pantalla del móvil. | My phone screen has [broken|cracked] || I've broken my phone screen || The screen of my phone has broken || My phone screen is broken
+f Mozart escribió su primera sinfonía a los ocho años. | Mozart wrote his first symphony [when he was eight|at the age of eight|at eight]
+f Es la primera vez que pruebo el sushi. | It's the first time I've [tried|eaten|had] sushi || This is the first time I've [tried|eaten|had] sushi
+f Nunca hemos discutido por dinero. | We've never [argued|fought|had an argument] [about|over] money
+p I've never been ___ South America. | to / in / at | *Been **to***.
+p She has worked in this office ___ two years. | for / since / during | Duración: **for**.
+p We arrived ___ Lisbon late at night. | in / to / at | *Arrive in* una ciudad.
+p He's been on holiday ___ Monday. | since / for / from | Punto de inicio: **since**.
+p I've just read about it ___ the newspaper. | in / on / at | *In the newspaper*.
+
+@ 10
+f ¿Desde cuándo sabes que está embarazada? | How long have you known [that |]she's pregnant || Since when have you known [that |]she's pregnant
+f Llevamos toda la mañana montando este armario. | We've been [assembling|building|putting together] this [wardrobe|cupboard] all morning || We've spent all morning [assembling|building|putting together] this [wardrobe|cupboard]
+f Mi equipo no gana desde octubre. | My team hasn't won since October
+f Tengo este tatuaje desde los dieciocho. | I've had this tattoo since I was eighteen
+f Lleva dos semanas sin contestar a mis correos. | [He|She] hasn't [answered|replied to] my emails for two weeks || [He|She] hasn't been answering my emails for two weeks
+f He estado pensando en lo que dijiste. | I've been thinking about what you said
+f ¿Cuántos años llevas dando clase? | How many years have you been teaching || How long have you been teaching
+f Trabajo desde casa desde la pandemia. | I've [worked|been working] from home since the pandemic
+f Están de obras en mi calle desde enero. | They've been doing [roadworks|building work|construction work] [in|on] my street since January || There have been roadworks [in|on] my street since January
+f Conozco a mi dentista desde pequeño. | I've known my dentist since I was [little|a child|small|a kid|young]
+p They've been together ___ ages. | for / since / in | *For ages*.
+p I've been waiting ___ the phone to ring. | for / to / at | *Wait for*.
+p He's been living ___ his own since March. | on / by / in | *On his own*.
+p She's been interested ___ astronomy since she was six. | in / on / about | *Interested in*.
+p Prices have been rising ___ the last decade. | over / on / at | *Over the last decade*.
+
+@ 11
+f Si aprietas ese botón, se reinicia todo. | If you press that button[,|] everything [restarts|will restart|reboots]
+f Si fuera más alto, jugaría al baloncesto. | If I [were|was] taller[,|] I'd play basketball
+f Te devolveré el libro si me prometes leerlo otra vez. | I'll give [you the book back|you back the book] if you promise [me |]to read it again
+f ¿Qué dirías si te ofrecieran el puesto? | What would you say if they offered you the [job|position|post] || What would you say if you were offered the [job|position|post]
+f Si no te gusta el picante, no pruebes esto. | If you don't like spicy food[,|] don't try this
+f Compraríamos un piso si no fueran tan caros. | We'd buy a flat if they weren't so expensive
+f A menos que mejore, no jugará la final. | Unless [he|she] [improves|gets better][,|] [he|she] won't play [in |]the final
+f Si tienes frío, coge mi chaqueta. | If you're cold[,|] [take|grab|use|have|borrow] my jacket
+f Si supiera cocinar, no comería siempre fuera. | If I [could|knew how to] cook[,|] I wouldn't [always eat out|eat out all the time]
+f ¿Adónde irías si pudieras teletransportarte? | Where would you go if you could teleport
+p If I were you, I'd complain ___ the manager. | to / at / with | *Complain **to*** alguien *about* algo.
+p If you get lost, ask a police officer ___ directions. | for / about the / to | *Ask for directions*.
+p I'd lend you my car if you were better ___ parking. | at / in / on | *Good at*, *better at*.
+p If you spend less ___ clothes, you'll save more. | on / in / for | *Spend money **on***.
+p It depends ___ the price. | on / of / from | *Depend on*.
+
+@ 12
+f La vecina que me riega las plantas es bióloga. | The neighbour [who|that] waters my plants is a biologist
+f No es el tipo de persona que pide ayuda. | [He's|She's] not the [kind|type|sort] of person [who|that] asks for help
+f Hemos encontrado un bar donde ponen jazz. | We've found a bar where they play jazz || We've found a bar that plays jazz
+f El chico cuyo dibujo ganó tiene seis años. | The boy whose [drawing|picture] won is six[| years old]
+f ¿Dónde está el cable que había aquí? | Where's the cable [that|which] was here
+f Lo que más me gusta es el silencio. | What I like [most|best] is the silence || The thing I like [most|best] is the silence
+f Es un juego que se puede aprender en cinco minutos. | It's a game [that |which |]you can learn in five minutes || It's a game [that|which] can be learnt in five minutes
+f La profesora con la que hice el proyecto se jubila. | The teacher [who |that |]I did the project with is retiring || The teacher with whom I did the project is retiring
+f Todo lo que cocinó estaba buenísimo. | Everything [that |][he|she] cooked was [delicious|great|really good|amazing]
+f Aprobé a la primera, lo que sorprendió a todos. | I passed first time, which surprised [everyone|everybody] || I passed [on|at] the first [attempt|try], which surprised [everyone|everybody]
+p The company she works ___ is based in Oslo. | for / to / at | *Work for* una empresa.
+p Is this the song you were talking ___? | about / of it / on | *Talk about*.
+p The man standing ___ the back is my uncle. | at / on / to | *At the back*.
+p That's the hotel we stayed ___. | at / to / on | *Stay at* (o *in*) un hotel.
+p The people we share the garden ___ are lovely. | with / to / by | *Share something **with***.
+
+@ 13
+f Evito mirar el móvil en la cama. | I avoid [looking at|checking|using] my phone in bed
+f Mi hermana ha decidido no presentarse. | My sister has decided not to [take it|take the exam|sit the exam|take part|stand|run]
+f No soporto esperar sin saber nada. | I can't [stand|bear] waiting without knowing anything || I hate waiting without knowing anything
+f ¿Te apetece dar una vuelta? | Do you [fancy|feel like] going for a [walk|stroll|ride|drive|spin] || Would you like to go for a [walk|stroll]
+f Se ofreció a llevarnos al hospital. | [He|She] offered to [take|drive] us to the hospital || [He|She] offered us a lift to the hospital
+f Merece la pena visitar el castillo de noche. | It's worth visiting the castle at night || The castle is worth visiting at night
+f Fingí no haberla visto. | I pretended not to have seen her || I pretended [that |]I hadn't seen her
+f Necesito practicar más antes del concierto. | I need to practise more before the concert
+f Admitió haber copiado en el examen. | [He|She] admitted [to |]cheating [in|on] the exam || [He|She] admitted having cheated [in|on] the exam
+f Uso esta aplicación para aprender recetas. | I use this app to learn recipes
+p I'm tired ___ explaining the same thing. | of / to / for | *Tired of* + -ing.
+p She apologised ___ being rude. | for / of / about | *Apologise for*.
+p He insisted ___ paying for dinner. | on / in / to | *Insist on*.
+p We succeeded ___ convincing them. | in / on / to | *Succeed in*.
+p I'm not used ___ driving on the left. | to / with / of | *Used to* + -ing.
+
+@ 14
+f Mi entrenadora quiere que descanse dos días. | My [coach|trainer] wants me to rest for two days || My [coach|trainer] wants me to [take|have] two days off
+f ¿A qué hora quieres que te recoja? | What time do you want me to [pick you up|collect you] || What time would you like me to [pick you up|collect you]
+f Mis padres nunca me dejaron tener un perro. | My parents never [let me have|allowed me to have] a dog
+f Le pedimos al camarero que bajara la música. | We asked the waiter to turn [down the music|the music down]
+f No me hagas reír, que me duele la barriga. | Don't make me laugh[,|] my [stomach|tummy|belly] hurts || Don't make me laugh[,|] I've got a [stomach ache|stomachache]
+f Me recordaron que llevara el pasaporte. | They reminded me to [take|bring] my passport
+f Quiero que esto quede entre nosotros. | I want this to stay between us || I want this to stay between you and me
+f La lesión la obligó a retirarse. | The injury forced her to [retire|withdraw|pull out]
+f ¿Quién te enseñó a hacer malabares? | Who taught you [how |]to juggle
+f Espera que todos trabajen gratis. | [He|She] expects [everyone|everybody] to work for [free|nothing]
+p My parents don't approve ___ my plans. | of / with / to | *Approve of*.
+p She helped me ___ my application. | with / in / at | *Help with* algo.
+p He warned us ___ the dog. | about / for / to | *Warn about*.
+p I borrowed this drill ___ my neighbour. | from / to / of | *Borrow from*.
+p They blamed me ___ the mistake. | for / of / about | *Blame someone **for***.
+
+@ 15
+f Este puente fue diseñado por una mujer. | This bridge was designed by a woman
+f Se han vendido todas las entradas. | All the tickets have been sold || The tickets have [all been sold|sold out]
+f Los paquetes se entregan antes de las diez. | [The parcels|Parcels|Packages|The packages] are delivered before ten
+f La exposición será inaugurada por el alcalde. | The exhibition will be opened by the mayor
+f Me están siguiendo. | I'm being followed || [Someone|Somebody] is following me
+f Este videojuego fue creado por dos estudiantes. | This video game was [created|made] by two students
+f El oro se encontró en el fondo del lago. | The gold was found at the bottom of the lake
+f Todavía no se ha tomado ninguna decisión. | No decision has been [made|taken] yet || A decision hasn't been [made|taken] yet
+f Aquí no se puede aparcar los martes. | You can't park here on Tuesdays || Parking [isn't|is not] allowed here on Tuesdays
+f Le dieron un premio por salvar a un niño. | [He|She] was given [a prize|an award] for saving a child || They gave [him|her] [a prize|an award] for saving a child
+p The chair is made ___ wood. | of / by / with a | Material reconocible: *made of*.
+p The novel was translated ___ Polish. | into / to be / at | *Translate into*.
+p The castle is surrounded ___ water. | by / from / of | *Surrounded by*.
+p The meeting has been moved ___ Room 4. | to / at / on | Movimiento: **to**.
+p The streets were covered ___ snow. | in / on / of | *Covered in* (o *with*).
+
+@ 16
+f Me dijeron que el piso ya estaba alquilado. | They told me [that |]the flat [was already|had already been] [rented|let|rented out]
+f Le pregunté si había dormido bien. | I asked [him|her] [if|whether] [he|she] had slept well
+f La policía nos dijo que nos alejáramos. | The police told us to [move away|stay away|stay back|move back|keep away]
+f Prometió que nos escribiría desde Perú. | [He|She] promised [that |][he'd|she'd|he would|she would] write to us from Peru || [He|She] promised to write to us from Peru
+f Quería saber cuánto costaba la reparación. | [I|He|She] wanted to know how much the repair [cost|would cost]
+f Negó haber roto la ventana. | [He|She] denied [breaking|having broken] the window || [He|She] denied [that |][he|she] had broken the window
+f El médico me preguntó cuánto dormía. | The doctor asked me how much I slept || The doctor asked me how [long|many hours] I slept
+f Dijo que vendría al día siguiente. | [He|She] said [that |][he'd|she'd|he would|she would] come the [next|following] day
+f ¿Sabes a qué hora abre la biblioteca? | Do you know what time the library opens || Do you know when the library opens
+f Me aconsejó que no firmara nada. | [He|She] advised me not to sign anything
+p Can you explain the rules ___ my cousin? | to / at / for | *Explain something **to** someone*.
+p They accused her ___ lying. | of / for / about | *Accuse of*.
+p She congratulated us ___ winning. | on / for the / of | *Congratulate on*.
+p I heard ___ the accident on the radio. | about / to / at | *Hear about*.
+p He told me ___ secret. | in / on / at | *In secret*.
+
+@ 17
+f De pequeño le tenía miedo a los payasos. | [When I was|As a] [little|a child|child|a kid|kid|small][,|] I [was|used to be] [afraid|scared] of clowns || I used to be [afraid|scared] of clowns [when I was|as a] [little|a child|child|a kid|kid]
+f Antes escribía a mano, pero ya no. | I used to write by hand[,|] but [not any more|not anymore|I don't any more|I don't anymore|not now]
+f ¿Te has acostumbrado ya al horario nuevo? | Have you got used to the new [timetable|schedule|hours] yet
+f Mi abuelo nos contaba chistes malísimos. | My grandfather [used to tell|would tell|told] us [terrible|awful|really bad] jokes
+f Los pilotos están acostumbrados a dormir poco. | Pilots are used to [sleeping very little|not sleeping much|sleeping little|getting little sleep]
+f Aquí antes solo venían pescadores. | Only fishermen used to come here
+f No solía importarme el ruido. | [Noise|The noise] didn't use to bother me || I didn't use to mind the noise || I never used to mind the noise
+f Cuesta acostumbrarse a vivir sin coche. | It's [hard|difficult] to get used to living without a car
+f ¿A qué jugabais en el recreo? | What did you use to play at break[| time] || What did you use to play [at|during] [playtime|break|recess]
+f Antes éramos vecinos; ahora somos socios. | We used to be neighbours[;|,|.] now we're [partners|business partners]
+p We used to live ___ the seaside. | by / on / in | Junto al mar: *by the seaside*.
+p My gran used to sing ___ the kitchen. | in / at / on | Dentro de una habitación: **in**.
+p As a boy, he was afraid ___ thunder. | of / to / from | *Afraid of*.
+p She's used ___ getting up at dawn. | to / with / at | *Be used to* + -ing.
+p There used to be a cinema ___ this corner. | on / in / to | Esquina de la calle: **on** (o *at*).

@@ -36,11 +36,11 @@ for (const f of fs.readdirSync(__dirname).filter(x => /^examen-\d+\.txt$/.test(x
   const [, clave, resto] = linea.match(/^(\S+)\s+(.*)$/), c = partir(resto, ' | ');
   const mal = m => avisos.push(`${f} @${u}: ${m}: ${linea.slice(0, 160)}`);
   const huecos = () => { if ((c[1]?.match(/\{/g) ?? []).length !== 8) mal('no son 8 huecos'); return { titulo: c[0], texto: c[1] }; };
-  if (clave === '@') { u = resto; const esControl = u[0] === 'c', i = +u.replace('c', ''); donde = esControl ? controles[i] : semanas[i]; nivel = (esControl ? i : Math.floor(i / 3)) < 7 ? 'b2' : 'c1'; donde.x = {}; }
+  if (clave === '@') { u = resto; const esControl = u[0] === 'c', i = +u.replace('c', ''); donde = esControl ? controles[i] : semanas[i]; nivel = (esControl ? i : Math.floor(i / 3)) < 7 ? 'b2' : 'c1'; donde.x ??= {}; }
   else if (clave === 'M') donde.x.M = { ...dentro(c[0], c[1], mal), parte: nivel + '-u1' };
   else if (clave === 'C') donde.x.C = { ...huecos(), parte: nivel + '-u2' };
   else if (clave === 'F') { donde.x.F = { ...huecos(), parte: nivel + '-u3' }; for (const [, r, raiz] of c[1].matchAll(/\{(.+?):(.+?)\}/g)) if (!/^[A-Z]+$/.test(raiz) || r.toUpperCase() === raiz) mal('raíz ' + raiz); if ((c[1].match(/\{[^}]+:[A-Z]+\}/g) ?? []).length !== 8) mal('raíces'); }
-  else if (clave === 't') { const r = partir(c[3] ?? '', ' / '), [min, max] = nivel === 'b2' ? [2, 5] : [3, 6]; if (c.length !== 4 || !c[2].includes('___')) mal('transformación'); for (const x of r) { const n = x.replace(/n't/g, ' not').replace(/'(ll|ve|re|d|m)\b/g, ' $1').split(' ').length; if (!x.toLowerCase().split(' ').some(p => [c[1].toLowerCase(), c[1].toLowerCase() + "n't"].includes(p))) mal('falta la clave en ' + x); if (n < min || n > max) mal(`${n} palabras en ${x}`); } donde.t.push({ a: c[0], k: c[1], q: c[2], r }); }
+  else if (clave === 't') { const r = partir(c[3] ?? '', ' / '), [min, max] = nivel === 'b2' ? [2, 5] : [3, 6]; if (c.length !== 4 || !c[2].includes('___')) mal('transformación'); for (const x of r) { const n = x.replace(/n't/g, ' not').replace(/'(ll|ve|re|d|m)\b/g, ' $1').split(' ').length; if (!x.toLowerCase().split(' ').some(p => [c[1].toLowerCase(), c[1].toLowerCase() + "n't"].includes(p))) mal('falta la clave en ' + x); if (n < min || n > max) mal(`${n} palabras en ${x}`); } (donde.t ??= []).push({ a: c[0], k: c[1], q: c[2], r }); }
   else if (/^[ABC]:$/.test(clave)) ultimo.lineas.push([clave[0], resto]);
   else if (clave === 'E2') donde.x.E = ultimo = { t: 'cloze', titulo: c[0], situacion: c[1], lineas: [], frases: [], parte: nivel + '-l2' };
   else if (clave === 'E3') donde.x.E = ultimo = { t: 'relaciona', titulo: c[0], situacion: c[1], lineas: [], tareas: [{ q: c[2], o: [], items: [] }, ...(c[3] ? [{ q: c[3], o: [], items: [] }] : [])], parte: nivel + (nivel === 'b2' ? '-l3' : '-l4') };
@@ -58,6 +58,17 @@ for (const f of fs.readdirSync(__dirname).filter(x => /^examen-\d+\.txt$/.test(x
   else if (clave === 'W') donde.x.W = { genero: c[0], consigna: c.slice(1).join(' | '), parte: `${nivel}-w${c[0] === 'Essay' ? 1 : 2}` };
   else mal('línea desconocida');
 }
+/* extra-*.txt: reserva por unidad para no repetir ejercicios ya vistos. */
+for (const f of fs.readdirSync(__dirname).filter(x => /^extra-\d+\.txt$/.test(x)).sort()) for (const linea of fs.readFileSync(path.join(__dirname, f), 'utf8').split('\n')) {
+  if (!linea.trim()) continue;
+  const c = partir(linea.slice(1).trim(), ' | '), mal = m => avisos.push(`${f}: ${m}: ${linea}`);
+  if (linea[0] === '@') { donde = semanas[+c[0]]; donde.bf = []; donde.bp = []; }
+  else if (linea[0] === 'f') { const r = partir(c[1] ?? '', ' || '); if (!c[1] || (c[1].match(/\[/g) ?? []).length !== (c[1].match(/\]/g) ?? []).length) mal('frase'); if (r.flatMap(expandir).length > 400) mal('demasiadas variantes'); donde.bf.push({ es: c[0], r, x: c[2] ?? '' }); }
+  else if (linea[0] === 'p') { const o = partir(c[1] ?? '', ' / '); if (o.length !== 3 || new Set(o).size !== 3 || !c[0].includes('___')) mal('opciones'); donde.bp.push({ t: 'op', q: c[0], o, x: c[2] ?? '' }); }
+  else mal('línea desconocida');
+}
+const enunciados = semanas.flatMap(s => [...s.f, ...(s.bf ?? [])].map(f => f.es).concat([...s.p, ...(s.bp ?? [])].map(p => p.q)));
+enunciados.filter((e, i) => enunciados.indexOf(e) !== i).forEach(e => avisos.push('enunciado repetido: ' + e));
 for (const [i, s] of [...semanas.entries(), ...controles.map((c, i) => ['c' + i, c])]) {
   const x = s.x; if (!x) continue;
   const mal = m => avisos.push(`@${i}: ${m}`), E = x.E, R = x.R;

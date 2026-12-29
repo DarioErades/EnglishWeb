@@ -87,16 +87,16 @@ const paginas = {
   },
   practicar() {
     if (!hayCurso()) return this.plan();
-    const hasta = curso.semanas.slice(0, vistasHasta()), pendientes = vencidas().length, malos = Object.entries(tarjetas().c).filter(([, c]) => c[2] > 0 && c[1] < '9999');
+    const oidos = Array.from({ length: vistasHasta() }, (_, i) => i), pendientes = vencidas().length, malos = Object.entries(tarjetas().c).filter(c => c[1][2] > 0 && !superada(c));
     const ia = 'Lo crea Claude al momento, a tu nivel.', medias = abiertas.leer('practica');
     const lista = [
       ...(medias ? [['Seguir donde lo dejaste', `${esc(medias.titulo)}: paso ${medias.i + 1} de ${medias.pasos.length}.`, null, false, () => practicar(medias.titulo, medias.pasos, medias, medias.limite)]] : []),
-      ['Repaso pendiente', pendientes ? `${pendientes} tarjetas te esperan.` : 'Estás al día.', () => repaso(20), !pendientes],
-      ['Sprint in, on, at', '15 huecos seguidos con las preposiciones que más confundes.', () => muestra(hasta.flatMap(s => s.p).concat(curso.semanas.slice(0, 9).flatMap(s => s.p)).filter((p, i, a) => a.indexOf(p) === i), 15)],
-      ['Will, have to y compañía', 'Futuros, obligación, modales y condicionales.', () => muestra(curso.semanas.filter(s => ['futuro', 'obligacion', 'modales', 'condicionales'].includes(s.tema)).slice(0, 6).flatMap(s => [...s.g, ...s.f]), 12)],
-      ['Formar frases', '10 frases del español al inglés.', () => muestra(hasta.flatMap(s => s.f), 10)],
-      ['Dictado', '6 frases de los listenings que ya has oído.', () => dictados(hasta, 6)],
-      ['Pronunciación', '6 frases para escuchar y repetir.', () => dictados(hasta, 6).map(d => ({ ...d, t: 'repite' }))],
+      ['Repaso pendiente', pendientes ? `${pendientes} ejercicios fallados o palabras nuevas te esperan.` : 'Estás al día.', () => repaso(20), !pendientes],
+      ['Sprint in, on, at', '15 huecos nuevos con las preposiciones que más confundes.', () => conNuevas('op', nuevas(prepsHasta(vistasHasta() - 1), 15), 15)],
+      ['Will, have to y compañía', 'Futuros, obligación, modales y condicionales.', () => nuevas(curso.semanas.filter(s => ['futuro', 'obligacion', 'modales', 'condicionales'].includes(s.tema)).slice(0, 6).flatMap(s => [...s.g, ...s.f, ...(s.bf ?? [])]), 12, 99)],
+      ['Formar frases', '10 frases nuevas del español al inglés.', () => conNuevas('frase', nuevas(frasesHasta(vistasHasta() - 1), 10), 10)],
+      ['Dictado', '6 frases de los listenings que ya has oído.', () => dictados(oidos, 6)],
+      ['Pronunciación', '6 frases para escuchar y repetir.', () => dictados(oidos, 6).map(d => ({ ...d, t: 'repite' }))],
       ['Mis fallos', malos.length ? `${malos.length} ejercicios que se te han resistido.` : 'Todavía no tienes fallos guardados.', () => muestra(malos.map(([id]) => paso(id)).filter(Boolean), 12), !malos.length],
       ['Listening nuevo', ia, () => generar('listening')],
       ['Reading nuevo', ia, () => generar('reading')],
@@ -165,7 +165,7 @@ const paginas = {
     const barras = (mapa, nombres, minimo) => Object.entries(mapa).filter(([, [, n]]) => n >= minimo).map(([k, [ok, n]]) => [nombres[k] ?? k, Math.round(100 * ok / n)]).sort((a, b) => a[1] - b[1])
       .map(([k, v]) => `<li class="${v < 75 ? 'flojo' : ''}"><span>${esc(k)}</span><span class="pista"><i style="width:${v}%"></i></span><b>${v} %</b></li>`).join('');
     const lunes = (deISO(hoy).getDay() + 6) % 7, habs = barras(e.habilidades, HABILIDADES, 1), temas = barras(e.temas, TEMAS, 4);
-    vista.innerHTML = banda('campo', `<h1>Tu progreso</h1><div class="cifras"><div><b>${Math.max(0, e.leccion - e.base)}</b>lecciones avanzadas</div><div><b>${minutosTotales()}</b>minutos</div><div><b>${mazo.filter(([k, c]) => k[0] === 'v' && c[0] >= 3).length}</b>palabras asentadas</div><div><b>${p.resultado ? nombreNivel(p.resultado.global) : '–'}</b>última prueba</div></div>`)
+    vista.innerHTML = banda('campo', `<h1>Tu progreso</h1><div class="cifras"><div><b>${Math.max(0, e.leccion - e.base)}</b>lecciones avanzadas</div><div><b>${minutosTotales()}</b>minutos</div><div><b>${mazo.filter(([k, c]) => k[0] === 'v' && superada([k, c])).length}</b>palabras aprendidas</div><div><b>${p.resultado ? nombreNivel(p.resultado.global) : '–'}</b>última prueba</div></div>`)
       + banda('', `<h2>Constancia</h2><div class="calor" role="img" aria-label="Días con práctica en las últimas 26 semanas">${Array.from({ length: 175 + lunes + 1 }, (_, i) => { const s = d[sumarDias(hoy, i - 175 - lunes)]?.s ?? 0; return `<i class="${s >= 600 ? 'b' : s > 0 ? 'a' : ''}"></i>`; }).join('')}</div><p class="nota">Cada columna es una semana. Azul fuerte: 10 minutos o más.</p>`)
       + banda('tono', `<div class="dos" style="align-items:start"><div><h2>Aciertos por habilidad</h2>${habs ? `<ul class="barras">${habs}</ul>` : '<p>Aparecerán con tu primera lección.</p>'}</div><div><h2>Aciertos por tema</h2>${temas ? `<ul class="barras">${temas}</ul><p class="nota">Lo naranja vuelve más a menudo en las lecciones de repaso.</p>` : '<p>Hacen falta unos cuantos ejercicios por tema.</p>'}</div></div>`)
       + banda('', `<h2>Pruebas de nivel</h2>${p.historial?.length ? `<ul class="ejemplos">${p.historial.map(h => `<li><b>${nombreNivel(h.global)}</b><span>${etiquetaFecha(h.fecha)}</span></li>`).join('')}</ul>` : '<p>Todavía no has hecho ninguna.</p>'}<p style="margin-top:14px"><a class="boton" href="#prueba">${p.resultado ? 'Ver o repetir la prueba' : 'Hacer la prueba'}</a></p>`)
@@ -210,8 +210,9 @@ const avanzarA = leccion => { abiertas.quitar('leccion'); const e = estado(); al
 /* Media de lecciones diarias en los últimos siete días naturales. */
 const ritmo = () => { const d = almacen.leer('dias', { d: {} }).d, hoy = fechaISO(), dias = Math.min(7, diasEntre(estado().inicio ?? hoy, hoy) + 1); return Array.from({ length: dias }, (_, i) => d[sumarDias(hoy, -i)]?.l ?? 0).reduce((a, x) => a + x, 0) / dias; };
 const demostrarUnidad = ({ semana, n }) => {
-  const s = curso.semanas[n], otros = [...muestra(s.t, 4), ...muestra(s.f, 4)];
-  const pasos = [...otros, ...barajar(s.g).sort((a, b) => (a.t === 'op') - (b.t === 'op')).slice(0, 12 - otros.length)];
+  const s = curso.semanas[n], otros = [...nuevas(s.t, 4), ...nuevas([...s.f, ...(s.bf ?? [])], 4)];
+  const delTema = [...barajar(sinVer(s.g)), ...sinVer(s.bf ?? []), ...barajar(s.g)].filter((e, i, l) => l.indexOf(e) === i && !otros.includes(e));
+  const pasos = [...otros, ...delTema.slice(0, 12 - otros.length)];
   let bien = 0;
   abrirSesion({
     titulo: 'el examen de la unidad', pasos: barajar(pasos).map(x => ({ ...x, repetida: false })), alPaso: r => { anotarResultado(r); if (!r.repetida && r.ok) bien++; },
@@ -234,6 +235,7 @@ const resumen = (registro, segundos) => {
   return { ok, total, texto: `${total ? `${ok} de ${total} a la primera, en` : 'En'} ${Math.max(1, Math.round(segundos / 60))} min.` };
 };
 const empezarLeccion = (indice, previa) => {
+  rellenarReserva();
   const { control, dia, bloque } = situar(indice);
   abrirSesion({
     titulo: 'la lección', pasos: previa?.pasos ?? componer(indice).partes.flatMap(p => p.pasos.map(x => ({ ...x }))), previa, alPaso: anotarResultado,
@@ -260,6 +262,33 @@ const practicar = (titulo, pasos, previa, limite) => {
     alAvanzar: foto => { abiertas.guardar('practica', { titulo, limite: limite ?? null }, foto); abiertas.marcar('practica'); },
     alTerminar: x => { abiertas.quitar('practica'); cerrar(x); },
   });
+};
+/* Claude rellena la reserva con frases distintas de las que ya han salido. */
+const inventar = async tipo => {
+  const n = vistasHasta() - 1, nivel = nivelUnidad(n) === 'c1' ? 'C1' : 'B2', previas = tipo === 'frase' ? frasesHasta(n).map(f => f.es) : prepsHasta(n).map(p => p.q), ambientes = muestra(['un taller', 'un hospital', 'la universidad', 'un viaje en barco', 'una granja', 'un rodaje', 'un laboratorio', 'una mudanza', 'un juicio', 'un restaurante', 'una boda', 'un equipo deportivo', 'una empresa pequeña', 'una avería', 'un museo', 'una herencia', 'animales', 'tecnología', 'dinero', 'música', 'vecinos', 'ciencia', 'historia', 'emociones'], 6).join(', ');
+  const evita = `No repitas ni imites estas: ${JSON.stringify(muestra(previas, 60))}.`;
+  const pedido = tipo === 'frase'
+    ? `Inventa 12 frases en español para traducir al inglés, nivel ${nivel}, para un alumno que prepara el ${nivel === 'C1' ? 'C1 Advanced' : 'B2 First'}. Repártelas entre estos temas: ${muestra(curso.semanas.slice(Math.max(0, n - 5), n + 1).map(s => s.titulo), 4).join('; ')}. Sitúalas en ambientes distintos: ${ambientes}. Cada una con su propia situación y verbo, de 6 a 14 palabras, español de España y sin ambigüedad. ${evita} Responde solo JSON [{"es":"frase","r":["traducción principal en inglés británico","otra traducción válida","otra si existe"],"x":"explicación breve en español"}].`
+    : `Inventa 12 frases en inglés británico, nivel ${nivel}, con un hueco de preposición escrito ___ para un alumno español. La mitad con in, on o at, y el resto con preposiciones que dependen de un verbo, un adjetivo o un nombre. Ambientes: ${ambientes}. Solo una de las tres opciones puede ser correcta. ${evita} Responde solo JSON [{"q":"frase con ___","o":["la correcta SIEMPRE primero","incorrecta","incorrecta"],"x":"explicación breve en español"}].`;
+  const r = await servicios.sample.json(pedido, { cache: false }), limpio = x => String(x).replace(/[\[\]|]/g, ''), yaEsta = new Set(previas);
+  const buenas = (Array.isArray(r) ? r : []).filter(e => tipo === 'frase' ? e.es && Array.isArray(e.r) && e.r.length && !yaEsta.has(e.es) : e.q?.split('___').length === 2 && Array.isArray(e.o) && new Set(e.o).size === 3 && !yaEsta.has(e.q));
+  const nuevasIa = Object.fromEntries(buenas.map((e, i) => [`ia:${Date.now()}:${i}`, tipo === 'frase' ? { t: 'frase', es: String(e.es), r: e.r.map(limpio), x: limpio(e.x ?? '') } : { t: 'op', q: String(e.q), o: e.o.map(String), x: limpio(e.x ?? ''), hab: 'preposiciones', etiqueta: 'Preposiciones', tema: 'preposiciones' }]));
+  const v = vistos().c, mazo = tarjetas().c, vivas = Object.entries(reserva()).filter(([id]) => !v[id] || mazo[id] && !superada([id, mazo[id]]));
+  almacen.guardar('reserva', { c: { ...Object.fromEntries(vivas), ...nuevasIa } });
+  return paraPasos(nuevasIa);
+};
+const paraPasos = mapa => Object.entries(mapa).map(([id, e]) => ({ ...e, id }));
+const conNuevas = async (tipo, lista, n) => lista.length >= n || !servicios.sample ? lista : [...lista, ...(await inventar(tipo).catch(e => { if (lista.length) return []; throw e; }))].slice(0, n);
+let inventando = false;
+const rellenarReserva = async () => {
+  if (inventando || !servicios.sample || !hayCurso()) return;
+  inventando = true;
+  const n = vistasHasta() - 1;
+  try {
+    if (sinVer(frasesHasta(n)).length < 25) await inventar('frase');
+    if (sinVer(prepsHasta(n)).length < 15) await inventar('op');
+  } catch {}
+  inventando = false;
 };
 const generar = async tipo => {
   const nivel = nivelActual({ listening: 'listening', reading: 'lectura' }[tipo]), asuntos = ['viajes', 'deporte', 'tecnología', 'trabajo', 'ciencia', 'comida', 'ciudades', 'cine', 'medio ambiente', 'psicología', 'historia', 'dinero', 'estudios', 'salud'], asunto = muestra(asuntos, 1)[0];
