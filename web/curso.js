@@ -21,6 +21,7 @@ const curso = {
       alta('t', s.t, { t: 'transf', tema: s.tema }); alta('e', s.e, { t: 'error', tema: s.tema });
       s.v.forEach((v, i) => { v.id = `v:${n}:${i}`; this.catalogo[v.id] = v; });
       s.L.id = 'L:' + n; s.R.id = 'R:' + n; this.altaDictados(s.L.lineas, n);
+      s.L.t = 'escucha'; this.catalogo[s.L.id] = s.L;
       if (n >= PRIMERA_EXAMEN) { s.L.parte = nivelUnidad(n) + (n < 21 ? '-l4' : '-l1'); s.t.forEach(t => { t.parte = nivelUnidad(n) + '-u4'; almacenExamen.alta(t, n); }); almacenExamen.alta({ ...s.L, t: 'escucha' }, n); }
       this.altaExamen(s.x, n, n);
     });
@@ -58,11 +59,15 @@ const propias = () => almacen.leer('propias', { c: {} });
 
 const muestra = (lista, n) => barajar(lista).slice(0, n);
 
+/* Listenings y dictados que se saltan: 1 pendiente, 0 hecho, para que al fusionar dispositivos no revivan. */
+const audiosPendientes = () => Object.entries(almacen.leer('audios', { c: {} }).c).filter(([id, v]) => v && curso.catalogo[id]).map(([id]) => id);
+const marcarAudio = (id, valor) => almacen.guardar('audios', { c: { ...almacen.leer('audios', { c: {} }).c, [id]: valor } });
+
 /* Lo ya preguntado no vuelve a salir; lo fallado vuelve por las tarjetas de repaso. */
 const vistos = () => {
-  const d = almacen.leer('vistos', { c: {} }), base = d.base ?? estado().leccion;
+  const d = almacen.leer('vistos', { c: {} }), dejados = almacen.leer('audios', { c: {} }).c, base = d.base ?? estado().leccion;
   return { base, c: d.c, tiene(id) {
-    if (d.c[id] || tarjetas().c[id]) return true;
+    if (d.c[id] || dejados[id] || tarjetas().c[id]) return true;
     if (!base) return false;
     /* Antes de llevar la cuenta, las prácticas ya mezclaban todas las unidades recorridas. */
     const [tipo, unidad] = id.split(':'), { semana, bloque, dia, n } = situar(Math.min(base, LECCIONES - 1)), hechas = n + (dia > 2 || semana % 4 === 3 ? 1 : 0);
@@ -92,7 +97,7 @@ const ocultar = v => {
 };
 /* Una palabra nueva se pregunta una vez; lo fallado y lo corregido en tus textos, hasta acertarlo dos. */
 const superada = ([id, [caja, , fallos]]) => caja >= (fallos || id.startsWith('yo:') ? 2 : 1);
-const vencidas = () => { const hoy = fechaISO(); return Object.entries(tarjetas().c).filter(c => !superada(c) && c[1][1] <= hoy).sort((a, b) => a[1][1] < b[1][1] ? -1 : 1).map(([id]) => id); };
+const vencidas = () => { const hoy = fechaISO(), dejados = almacen.leer('audios', { c: {} }).c; return Object.entries(tarjetas().c).filter(c => !superada(c) && c[1][1] <= hoy && !dejados[c[0]]).sort((a, b) => a[1][1] < b[1][1] ? -1 : 1).map(([id]) => id); };
 const repaso = n => vencidas().map(paso).filter(Boolean).slice(0, n);
 const vistasHasta = () => Math.max(1, Math.min(curso.semanas.length, situar(Math.min(estado().leccion, LECCIONES - 1)).n + 1));
 const flojosPrueba = () => Object.entries(almacen.leer('prueba').resultado?.temas ?? {}).filter(([t, [ok, n]]) => ok / n <= .5 && !((estado().temas[t]?.[1] ?? 0) >= 4) && !['in-on-at', 'preposiciones'].includes(t)).map(([t]) => t);
@@ -202,6 +207,7 @@ const sumarMarca = (mapa, clave, ok, total) => {
 const anotarResultado = r => {
   almacenExamen.anotar(r);
   if (r.id && !['palabra', 'regla', 'tarjeta'].includes(r.t)) anotarVisto(r.id);
+  if (r.id && r.t !== 'repite' && almacen.leer('audios', { c: {} }).c[r.id]) marcarAudio(r.id, 0);
   const hoy = fechaISO(), mazo = tarjetas().c, previa = r.id && mazo[r.id];
   if (r.vista) { if (!previa) almacen.guardar('tarjetas', { c: { ...mazo, [r.id]: [0, sumarDias(hoy, 1), 0] } }); return; }
   if (r.ok === undefined) {

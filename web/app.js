@@ -15,16 +15,18 @@ const paginas = {
     if (!e.inicio) return this.bienvenida(prueba);
     if (e.leccion >= LECCIONES) return vista.innerHTML = banda('campo', '<h1>Has terminado el curso</h1><p>Repite la prueba de nivel y sigue con los simulacros de Examen hasta el día del examen.</p><a class="boton fuerte" href="#prueba">Repetir la prueba</a>');
     const sitio = situar(e.leccion), leccion = componer(e.leccion), hechas = e.leccion - e.base, minutos = leccion.partes.reduce((a, p) => a + p.min, 0);
-    const medias = abiertas.leer('leccion'), nivel = nivelBloque(sitio.bloque), examen = sitio.n >= PRIMERA_EXAMEN ? EXAMENES[nivelUnidad(sitio.n)].nombre : nivel, puedeSaltar = !sitio.control && !medias;
+    const medias = abiertas.leer('leccion'), nivel = nivelBloque(sitio.bloque), examen = sitio.n >= PRIMERA_EXAMEN ? EXAMENES[nivelUnidad(sitio.n)].nombre : nivel, puedeSaltar = !sitio.control && !medias, dejados = audiosPendientes().length;
     vista.innerHTML = banda('campo', `<div class="dos"><div><h1>${esc(leccion.titulo)}</h1>
       <p>Unidad ${sitio.semana + 1} de 52, lección ${sitio.dia + 1} de 7: ${esc(leccion.tipo)}. Haz las que quieras seguidas y déjalo cuando te canses.</p>
       <div class="fila"><button type="button" class="fuerte" id="empezar">${medias ? `Seguir la lección (paso ${medias.i + 1} de ${medias.pasos.length})` : 'Empezar la lección'}</button>${medias ? '<button type="button" id="denuevo">Empezarla de nuevo</button>' : '<button type="button" id="saltar">Saltar esta lección</button>'}</div>
+      ${dejados ? `<p style="margin-top:22px">${cuantosAudios(dejados)}.</p><button type="button" id="pendientes">Hacer los pendientes</button>` : ''}
       ${puedeSaltar ? '<p style="margin-top:22px">¿Esta unidad ya te la sabes? Haz 12 preguntas y, si aciertas 10, pasas a la siguiente.</p><button type="button" id="demostrar">Examinarme de la unidad</button>' : ''}</div>
       ${billete({ de: nivelBloque(0), a: 'C1', porcentaje: 100 * e.leccion / LECCIONES, tira: [`Lección ${e.leccion + 1}`, examen], datos: [['Bloque', `${sitio.bloque + 1} de 13`], ['Nivel', nivel], ['Duración', `unos ${minutos} min`]], pie: `<ul>${leccion.partes.map(p => `<li><span>${esc(p.nombre)}</span><span>${p.min} min</span></li>`).join('')}</ul>` })}</div>`)
       + banda('', `<h2>Esta unidad</h2><ul class="semana">${TIPOS_LECCION.map((nombre, i) => `<li class="${i < sitio.dia ? 'hecho' : i === sitio.dia ? 'hoy' : ''}"><b>${i + 1}</b><span class="largo">${nombre}</span><span class="corto">${['Gram.', 'Oír', 'Use of', 'Leer', 'Hablar', 'Escr.', 'Rep.'][i]}</span></li>`).join('')}</ul>`)
       + banda('tono', `<div class="cifras"><div><b>${hechas}</b>${hechas === 1 ? 'lección avanzada' : 'lecciones avanzadas'}</div><div><b>${minutosTotales()}</b>minutos en total</div><div><b>${vencidas().length}</b>repasos pendientes</div><div><b>${LECCIONES - e.leccion}</b>lecciones hasta el final</div></div><p class="nota" style="margin-top:14px">${avisoGuardado()}</p>`);
-    $('#empezar').onclick = () => empezarLeccion(e.leccion, medias);
-    if (medias) $('#denuevo').onclick = () => empezarLeccion(e.leccion);
+    $('#empezar').onclick = () => medias ? empezarLeccion(e.leccion, medias) : iniciarLeccion(e.leccion);
+    if ($('#pendientes')) $('#pendientes').onclick = hacerPendientes;
+    if (medias) $('#denuevo').onclick = () => iniciarLeccion(e.leccion);
     else dosToques($('#saltar'), 'Pulsa otra vez para saltarla', () => avanzarA(e.leccion + 1));
     if (puedeSaltar) $('#demostrar').onclick = () => demostrarUnidad(sitio);
   },
@@ -97,6 +99,7 @@ const paginas = {
       ['Formar frases', '10 frases nuevas del español al inglés.', () => conNuevas('frase', nuevas(frasesHasta(vistasHasta() - 1), 10), 10)],
       ['Dictado', '6 frases de los listenings que ya has oído.', () => dictados(oidos, 6)],
       ['Pronunciación', '6 frases para escuchar y repetir.', () => dictados(oidos, 6).map(d => ({ ...d, t: 'repite' }))],
+      ['Listenings pendientes', audiosPendientes().length ? `${cuantosAudios(audiosPendientes().length)}.` : 'No has dejado ninguno.', pasosPendientes, !audiosPendientes().length],
       ['Mis fallos', malos.length ? `${malos.length} ejercicios que se te han resistido.` : 'Todavía no tienes fallos guardados.', () => muestra(malos.map(([id]) => paso(id)).filter(Boolean), 12), !malos.length],
       ['Listening nuevo', ia, () => generar('listening')],
       ['Reading nuevo', ia, () => generar('reading')],
@@ -234,11 +237,22 @@ const resumen = (registro, segundos) => {
   const notas = registro.filter(r => r.ok !== undefined && !r.repetida), ok = notas.reduce((a, r) => a + (r.parciales ? r.parciales.filter(p => p.ok).length : +r.ok), 0), total = notas.reduce((a, r) => a + (r.parciales?.length ?? 1), 0);
   return { ok, total, texto: `${total ? `${ok} de ${total} a la primera, en` : 'En'} ${Math.max(1, Math.round(segundos / 60))} min.` };
 };
+const cuantosAudios = n => n === 1 ? 'Tienes 1 listening pendiente' : `Tienes ${n} listenings pendientes`;
+const pasosPendientes = () => audiosPendientes().map(id => curso.catalogo[id]);
+const hacerPendientes = () => practicar('Listenings pendientes', pasosPendientes());
+const iniciarLeccion = indice => {
+  const pasos = pasosPendientes();
+  if (!pasos.length) return empezarLeccion(indice);
+  vista.innerHTML = banda('campo', `<h1>${cuantosAudios(pasos.length)}</h1><ul class="dejados">${pasos.map(e => `<li>${e.t === 'dictado' ? 'Dictado de una frase' : `<span lang="en">${esc(e.titulo)}</span>`}</li>`).join('')}</ul><div class="fila"><button type="button" class="fuerte" id="pendientes">Hacerlos ahora</button><button type="button" id="fin">Empezar la lección ${indice + 1}</button></div>`);
+  $('#pendientes').onclick = hacerPendientes;
+  $('#fin').onclick = () => empezarLeccion(indice);
+  scrollTo(0, 0);
+};
 const empezarLeccion = (indice, previa) => {
   rellenarReserva();
   const { control, dia, bloque } = situar(indice);
   abrirSesion({
-    titulo: 'la lección', pasos: previa?.pasos ?? componer(indice).partes.flatMap(p => p.pasos.map(x => ({ ...x }))), previa, alPaso: anotarResultado,
+    titulo: 'la lección', pasos: previa?.pasos ?? componer(indice).partes.flatMap(p => p.pasos.map(x => ({ ...x }))), previa, alPaso: anotarResultado, alDejar: id => marcarAudio(id, 1),
     alAvanzar: foto => { abiertas.guardar('leccion', { indice }, foto); abiertas.marcar('leccion'); },
     alCerrar: ({ registro, segundos }) => { abiertas.marcar(null); if (registro.length) sumarTiempo(segundos); pintar(); },
     alTerminar: ({ registro, segundos, total }) => {
@@ -248,7 +262,7 @@ const empezarLeccion = (indice, previa) => {
       sumarTiempo(segundos, { leccion: true });
       const pct = r.total ? r.ok / r.total : 1;
       vista.innerHTML = banda('campo', `<h1>Lección ${indice + 1} completada</h1><p>${r.texto}</p>${control && dia === 6 ? `<p>${pct >= .7 ? 'Bloque superado. Puedes pasar al siguiente.' : 'Por debajo del 70 %. Antes de seguir, dedica un par de ratos a Mis fallos y a las unidades de este bloque.'}</p>` : ''}<div class="fila">${indice + 1 < LECCIONES ? `<button type="button" class="fuerte" id="siguiente">Siguiente: ${esc(componer(indice + 1).tipo)}</button>` : ''}<a class="boton" style="color:#fff;border-color:#fff;background:none" href="#hoy" id="fin">Dejarlo por ahora</a></div>`);
-      if ($('#siguiente')) $('#siguiente').onclick = () => empezarLeccion(estado().leccion);
+      if ($('#siguiente')) $('#siguiente').onclick = () => iniciarLeccion(estado().leccion);
       $('#fin').onclick = ev => { ev.preventDefault(); location.hash === '#hoy' ? pintar() : location.hash = '#hoy'; };
       scrollTo(0, 0);
     },
@@ -258,7 +272,7 @@ const practicar = (titulo, pasos, previa, limite) => {
   const cerrar = ({ registro, segundos, total }) => { abiertas.marcar(null); if (registro.length) sumarTiempo(segundos); pintar(); const r = resumen(registro, total); if ($('#estado') && registro.length) $('#estado').textContent = `${titulo}: ${r.texto}`; };
   if (!pasos.length) { pintar(); if ($('#estado')) $('#estado').textContent = 'No hay ejercicios para esta práctica todavía.'; return; }
   abrirSesion({
-    titulo, pasos: pasos.map(x => ({ ...x })), previa, limite, alPaso: anotarResultado, alCerrar: cerrar,
+    titulo, pasos: pasos.map(x => ({ ...x })), previa, limite, alPaso: anotarResultado, alDejar: id => marcarAudio(id, 1), alCerrar: cerrar,
     alAvanzar: foto => { abiertas.guardar('practica', { titulo, limite: limite ?? null }, foto); abiertas.marcar('practica'); },
     alTerminar: x => { abiertas.quitar('practica'); cerrar(x); },
   });

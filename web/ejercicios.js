@@ -259,7 +259,7 @@ const conectarCorreccion = (e, c, campo, tipo) => {
   return actualizar;
 };
 
-const abrirSesion = ({ titulo, pasos, prueba = false, desde = 0, limite, previa, alAvanzar, alPaso, alTerminar, alCerrar }) => {
+const abrirSesion = ({ titulo, pasos, prueba = false, desde = 0, limite, previa, alAvanzar, alPaso, alDejar, alTerminar, alCerrar }) => {
   const raiz = $('#sesion'), cola = [...pasos], registro = [...previa?.registro ?? []], antes = previa?.antes ?? 0;
   let i = previa?.i ?? desde, activo = previa?.activo ?? 0, ultima = Date.now(), contexto = {}, repetidos = previa?.repetidos ?? 0;
   /* «activo» es tiempo aún sin sumar al progreso; «antes», el que ya se sumó al salir otras veces. */
@@ -291,6 +291,7 @@ const abrirSesion = ({ titulo, pasos, prueba = false, desde = 0, limite, previa,
     const boton = (texto, accion, habilitado = true) => { principal.textContent = texto; principal.disabled = !habilitado; principal.onclick = accion; };
     const botonExtra = (texto, accion) => { extra.textContent = texto; extra.hidden = !texto; extra.onclick = accion; };
     const avisar = (ok, cabecera, html) => {
+      $('#dejar', caja)?.remove();
       aviso.hidden = false; aviso.className = ok ? 'bien' : 'mal'; $('div', aviso).innerHTML = `<strong>${cabecera}</strong>${html}`;
       botonExtra(''); boton('Continuar', () => seguir()); principal.focus();
     };
@@ -328,6 +329,10 @@ const abrirSesion = ({ titulo, pasos, prueba = false, desde = 0, limite, previa,
       },
     };
     vistas[e.t](e, contexto);
+    if (alDejar && e.id && (e.lineas || e.t === 'dictado')) {
+      $('.reproductor', caja).insertAdjacentHTML('afterend', '<button type="button" id="dejar">Saltar y dejarlo pendiente</button>');
+      $('#dejar', caja).onclick = () => { alDejar(e.id); seguir(); };
+    }
     if (!caja.contains(document.activeElement)) $('#paso').focus({ preventScroll: true });
   };
   mostrar();

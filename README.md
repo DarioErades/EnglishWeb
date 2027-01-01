@@ -39,6 +39,8 @@ En `examen-*.txt`, `@ 5` abre una unidad y `@ c3` un control: `M`, `C`, `F` y `t
 
 `extra-*.txt` guarda, por unidad (`@ 5`), frases `f` y huecos `p` de reserva: lo ya acertado no se vuelve a preguntar (`vistos` en `curso.js`) y, cuando la reserva baja, Claude inventa más.
 
+Los listenings y dictados se pueden saltar: quedan en `audios` y se recuerdan al empezar cada lección (`fuente/probar-pendientes.js`).
+
 En las frases, `[a|b]` son alternativas, `[|a]` es opcional y ` || ` separa traducciones distintas.
 
 ## Pruebas
