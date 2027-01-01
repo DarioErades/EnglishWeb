@@ -127,8 +127,10 @@ const normalizar = texto => texto.toLowerCase().replace(/[’‘`´]/g, "'").rep
 /* Solo en frases por traducir: palabras intercambiables que no hace falta repetir en cada patrón. */
 const EQUIVALENTES = { everybody: 'everyone', somebody: 'someone', anybody: 'anyone', nobody: 'no one', movie: 'film', movies: 'films', television: 'tv', telly: 'tv', father: 'dad', mother: 'mum', till: 'until', bicycle: 'bike', cellphone: 'phone', smartphone: 'phone', mobile: 'phone', holidays: 'holiday', vacation: 'holiday', vacations: 'holiday', perhaps: 'maybe', apartment: 'flat', soccer: 'football', kids: 'children', kid: 'child', elevator: 'lift', gasoline: 'petrol', gas: 'petrol', refrigerator: 'fridge', trash: 'rubbish', garbage: 'rubbish', sneakers: 'trainers', large: 'big', round: 'around', each: 'every', sick: 'ill', unwell: 'ill', poorly: 'ill', supper: 'dinner', shut: 'close', closed: 'close', begin: 'start', begins: 'starts', beginning: 'starting', stores: 'shops', store: 'shop', though: 'although', whom: 'who', lots: 'a lot', granddad: 'grandfather', grandad: 'grandfather', grandpa: 'grandfather', grandma: 'grandmother', granny: 'grandmother' };
 const MOMENTOS = '(?:yesterday|tomorrow|today|tonight|nowadays|(?:yesterday|tomorrow) (?:morning|afternoon|evening|night)|(?:last|next|this) (?:night|week|weekend|month|year|summer|winter|spring|autumn|morning|afternoon|evening|monday|tuesday|wednesday|thursday|friday|saturday|sunday)|(?:on|in|by) (?:monday|tuesday|wednesday|thursday|friday|saturday|sunday|january|february|march|april|may|june|july|august|september|october|november|december))';
+/* many solo equivale a «a lot of» delante de un plural: «many work» sigue siendo un error. */
+const PLURAL = '(?!(?:is|was|has|does|news|always|as|this|us)\\b)(?:\\w+s|people|children|men|women|feet|teeth|mice|sheep|fish|police)\\b', NO_CONTABLE = '(?:time|money|work|water|food|traffic|noise|sleep|space|help|information|experience|luck|rain|snow|sugar|milk|coffee|attention|patience|homework|furniture|advice|news)\\b';
 const FORMULAS = [
-  [/\b(mobile|cell) phone\b/g, 'phone'], [/\b(lots|plenty|loads|tons|a great deal) of\b/g, 'a lot of'], [/\beven though\b/g, 'although'], [/\bas though\b/g, 'as if'], [/\b(in order|so as) to\b/g, 'to'],
+  [/\b(mobile|cell) phone\b/g, 'phone'], [/\b(lots|plenty|loads|tons|a great deal) of\b/g, 'a lot of'], [new RegExp(`(?<!\\b(?:how|so|too|as|not|very|that) )\\bmany (?=(?:\\w+ )?${PLURAL})`, 'g'), 'a lot of '], [new RegExp(`\\bnot many (?=(?:\\w+ )?${PLURAL})`, 'g'), 'not a lot of '], [new RegExp(`\\b(not (?:\\w+ )?)much (?=${NO_CONTABLE})`, 'g'), '$1a lot of '], [/\beven though\b/g, 'although'], [/\bas though\b/g, 'as if'], [/\b(in order|so as) to\b/g, 'to'],
   [/\b(i|we) shall\b/g, '$1 will'], [/\b(have|has) not got\b/g, (_, v) => v === 'has' ? 'does not have' : 'do not have'], [/\b(have|has) got\b/g, '$1'], [/\bon the weekend\b/g, 'at the weekend'], [/\bdifferent (to|than)\b/g, 'different from'],
   [/\b(on my own|by myself|on your own|by yourself|on his own|by himself|on her own|by herself|on our own|by ourselves|on their own|by themselves)\b/g, 'alone'],
   [/\b(is|are|was|were|am|be|been|so|not) really\b/g, '$1 very'], [/\beveryday\b/g, 'every day'], [/\b(right now|at the moment|currently)\b/g, 'now'],
@@ -179,6 +181,9 @@ const corregir = (respuesta, patrones, libre = false) => {
     const d = distancia(mias[0].split(' '), suyas[0].split(' ')) + distancia(mias[0], suyas[0]) / 1000;
     if (d < menor) { menor = d; mejor = v; }
   }
+  /* Al enseñar la respuesta se respeta la forma válida que eligió el alumno. */
+  if (libre && /\bmany\b/i.test(respuesta)) { const suya = mejor.replace(/\b(a lot|lots|plenty|loads) of\b/i, 'many'); if (leer(suya)[0] === leer(mejor)[0]) mejor = suya; }
+  else if (libre && /\ba lot of\b/i.test(respuesta)) { const suya = mejor.replace(/\b(many|much)\b/i, 'a lot of'); if (leer(suya)[0] === leer(mejor)[0]) mejor = suya; }
   return { ok: mias.some(m => leer(mejor).some(s => esErrata(m, s))), errata: true, cercana: mejor };
 };
 const compararPalabras = (mia, buena) => {
